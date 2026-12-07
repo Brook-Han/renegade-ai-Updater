@@ -1,16 +1,51 @@
 {
-  "timestamp": 1786324012.2117162,
+  "timestamp": 1796649109.1780164,
   "source": "semantic_scholar",
   "query": "token pricing AI inference cost",
   "results": [
     {
+      "id": "4ceb8132bd40650bc2204c2f71991b31c0019495",
+      "title": "Spot Markets for AI Inference: Dynamic Capacity Allocation and Pricing on a Shared Accelerator Fleet",
+      "summary": "Inference providers size their accelerator fleets for the interactive peak and sell spare capacity through fixed discounts, such as batch tiers at half price. However, inference differs from conventional cloud capacity in four respects: capacity depends on the latency tier through batching, moving weights between models is slow and costly, spot demand can wait until its deadline, and power can bind. In this paper, we develop a framework for dynamic capacity allocation and pricing of AI inference on a shared accelerator fleet. We consider a provider that serves several models under a power cap and sells each model in an interactive tier with a speed promise and in a spot tier for preemptible work with a deadline. In each period, the provider chooses how many replicas of each model to keep loaded and what spot price to quote. We show that one interactive token displaces a fixed number $\\rho_m>1$ of spot tokens, and that the optimal spot price lies midway between the interactive price and the effective cost of capacity in the deadline window, which is close to the prevailing half price only when the fleet is slack. We further show that a spot tier raises the optimal reliability of the interactive tier, and that placement should follow persistent demand shifts while prices absorb transients. Building on these results, we design a model predictive controller based on a linear program with explicit approximation bounds, which solves each period in milliseconds. Numerical experiments on a simulated week with a measured daily demand profile, a flash crowd, and a grid curtailment show that the controller raises profit by 7.4% over fixed half-price practice, captures 93% of the gain available with perfect forecasts, keeps the interactive promise through both events, and leaves spot buyers better off.",
+      "published": "2026",
+      "url": "https://www.semanticscholar.org/paper/4ceb8132bd40650bc2204c2f71991b31c0019495",
+      "authors": [
+        "Quan-Yan Zhu"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
       "id": "7a8610d29b3fd9b153033e3f85e14db5772dc9c8",
-      "title": "Memory Scarcity, Open Models, and the Restructuring of the AI Industry, 2026-2030 -- A quantitative scenario analysis of inference economics, training-cost divergence, and infrastructure solvency",
+      "title": "Memory Scarcity, Open Models, and the Restructuring of the AI Industry, 2026-2030 - A quantitative scenario analysis of inference economics, training-cost divergence, and infrastructure solvency",
       "summary": "We analyze how four forces restructure the AI industry over 2026-2030: the DRAM/HBM price surge, frontier-capable open-weight models (GLM-5.2), rapid inference-efficiency gains (near-Shannon-limit KV-cache compression, lightweight local runtimes), and the entry of Meta and xAI into compute resale on fleets bought before the memory repricing. Formulating inference economics in dollars per petabyte of bandwidth delivered (\\$/PB) -- model-agnostic for bandwidth-bound decode -- we show the entrant-incumbent cost gap never closes: a depreciation conveyor delivers newly amortized fleets to incumbents faster than hardware prices normalize (3.2x in 2026, 1.9x in 2027, re-widening to 3-4x by 2029-30). Training bifurcates into a luxury tier (\\$18-38B per frontier run by 2030) and a mass tier (previous-frontier parity via RL/distillation falling toward \\$5M). Solvency of the announced buildout is confined to a corridor requiring roughly 2x annual token-demand growth for four years with sticky premium pricing; a measurement critique shows public token trackers overstate monetizable demand, and all pre-Q2-2026 projections predate the industry's shift from token maximization to token minimization. A vintage-breakeven analysis finds 2026 and 2028-29 capacity each fatally exposed to one pricing regime, with only the 2027 vintage robust. A greenfield custom-silicon entrant removes the merchant margin but not the memory premium (central outcome: 25% success/34% mediocre/41% loss, improvable via staged go/no-go gates). China's LineShine LX2 -- domestic HBM on a standard ISA -- decouples its cost curve from the memory crisis. Scenario probabilities: Rotating Landlord Oligopoly 25%, Commoditization Crash 25%, Jevons Absorption 20%, System-Layer Re-differentiation 18%, Geopolitical Bifurcation 12%. Solvency now depends on monetized bandwidth demand, premium stickiness, and vintage ownership.",
       "published": "2026",
       "url": "https://www.semanticscholar.org/paper/7a8610d29b3fd9b153033e3f85e14db5772dc9c8",
       "authors": [
         "Satoshi Matsuoka"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "id": "0792d9b53c94379a07b73555de7992bbc19a3476",
+      "title": "MENAP: multimodal efficiency-constrained news-augmented asset pricing via cost-aware preference optimization",
+      "summary": "Multimodal financial signals spanning textual news, market/macro factors, and auxiliary metadata—offer complementary views of investor attention and risk, but exploiting them at scale increasingly relies on large language model (LLM) agents whose multi-step reasoning and verbose generations can be prohibitively costly. We present MENAP (Multimodal Efficiency-constrained News-Augmented Pricing), a cost-aware preference-efficient framework that integrates multimodal inputs into the canonical “news-to-state-to-pricing-to-portfolio” pipeline while explicitly optimizing the news interpretation agent for both signal quality and inference efficiency. MENAP treats each daily multimodal interpretation as a trajectory and performs offline preference optimization, where preferred trajectories are further regularized by efficiency rewards that penalize total token usage and the number of refinement steps, encouraging concise yet informative multimodal summaries. Crucially, the downstream mixed pricing network and evaluation protocol remain unchanged, enabling fair comparisons and straightforward deployment. Experiments follow a standard construction: 2 years of Wall Street Journal news (2021-09-29 to 2023-09-29) aligned with daily returns from CRSP, market and risk-free rates from the Ken French library, and macroeconomic factors following Jensen et al., with a fixed split of 9 months for training, 3 months for validation, and 1 year for testing. We evaluate MENAP on both portfolio performance (Sharpe ratio and maximum drawdown for TP/EW/VW portfolios) and pricing accuracy (average absolute alpha, t-statistics, and the GRS test on 78 anomaly portfolios), and additionally report LLM efficiency metrics (tokens and steps). The results show that MENAP delivers a superior effectiveness–efficiency trade-off, reducing inference cost while maintaining or improving economic outcomes.",
+      "published": "2026",
+      "url": "https://doi.org/10.1007/s40747-026-02433-x",
+      "authors": [
+        "Yu-Kai Su",
+        "Hui Chen",
+        "Lai-Long Luo"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "id": "e9fa0e4a374319cc6c36f8a2b6401f638b1b3c7e",
+      "title": "The Impact of AI Token Trading Replacing Traditional Currency in AI Technology Enterprises on Corporate Performance",
+      "summary": "The intangible, instantly delivered, and continuously consumed nature of AI compute services exposes three inherent frictions in fiat-based settlement: temporal mismatches, coarse pricing granularity, and cross-border delays. This study investigates whether AI-Token—the atomic unit of model inference and training—can serve as a more efficient medium of exchange than fiat currency in B2B AI transactions, and how such a shift affects firm performance. Integrating transaction cost economics, agency theory, and corporate finance, it constructs a three-layer framework that traces how Token's roles as a means of payment, cost item, and asset class generate distinct causal pathways to revenue-side, cost-side, and asset-side performance. Employing theoretical synthesis and deductive analysis, this paper provides a unified conceptual architecture for future empirical research on programmable settlement media in the digital economy.",
+      "published": "2026",
+      "url": "https://aemps.ewapub.com/article/view/36959.pdf",
+      "authors": [
+        "Jing-Wen Yang"
       ],
       "source": "semantic_scholar"
     },
@@ -23,41 +58,6 @@
       "authors": [
         "Happy Bhati",
         "Twinkll Sisodia"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "id": "e1e4670bb51dc0df3794a2183fa56acea5b44bd6",
-      "title": "Tiered Super-Moore's Law: Price Evolution, Production Frontiers, and Market Competition in Large Language Model Inference Services",
-      "summary": "This paper provides the first systematic economic analysis of token pricing in the large language model (LLM) inference market. Assembling a novel dataset integrating OpenRouter API data (318 models), Epoch AI records (3,237 models), and 62 cross-validated milestone observations spanning 2020-2026, we document an approximately 600-fold decline in token prices and propose the\"Tiered Super-Moore\"hypothesis. Economy-tier models exhibit a price half-life of 1.10 years and mid-tier models 1.55 years -- both significantly faster than Moore's Law's two-year benchmark -- while flagship models display near-zero exponential fit (R^2 = 0.031) due to a reasoning premium averaging 31.5 times non-reasoning prices. A Chow structural break test identifies May 2024 as the critical market inflection point (F = 5.74, p = 0.005), marking a transition from technology-driven to competition-driven price acceleration. Cost decomposition reveals that total factor productivity residuals account for approximately 103.7% of cost reduction, with GPU hardware contributing only -0.9%, confirming that software and architectural innovation -- not hardware advances -- drive the decline. Data Envelopment Analysis shows a Malmquist Productivity Index peaking at 4.11 during 2024Q1-Q4, with technological frontier shift (TC = 4.13) as the dominant driver. Training cost-inference pricing elasticity is 0.432, and the 63-fold training cost gap between U.S. and Chinese firms is statistically attributable to architectural innovation ($/FLOP difference insignificant, p = 0.228) rather than factor price differentials. Market concentration declined sharply, with HHI falling from 4,558 to 2,086 over three years. These findings establish token economics as a distinct subfield of digital goods pricing and carry implications for competition policy, AI accessibility, and international technology governance.",
-      "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/e1e4670bb51dc0df3794a2183fa56acea5b44bd6",
-      "authors": [
-        "Ming Du"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "id": "f9a9dd25aa7a6dbabb593dac964cb089996921ee",
-      "title": "Token Management in Multi-Tenant AI Inference Platforms",
-      "summary": "Multi-tenant AI inference platforms must balance resource utilization against service-level guarantees under variable demand. Conventional approaches fail to achieve this balance: dedicated endpoints strand capacity on idle models, while rate limits ignore the heterogeneous cost of inference requests. We introduce \\emph{token pools}, a control-plane abstraction that represents inference capacity as explicit entitlements expressed in inference-native units (token throughput, KV cache, concurrency). Unlike rate limits, which govern request admission without regard to execution cost, token pools authorize both admission and autoscaling from the same capacity model, ensuring consistency between what is promised and what is provisioned. The abstraction captures burst modes across multiple dimensions invisible to conventional throttling. Dynamic per-entitlement limits on each burst dimension enable fine-grained control over resource consumption while permitting work-conserving backfill by low-priority traffic. The design supports priority-aware allocation, service tiers with differentiated guarantees, and debt-based fairness mechanisms, all without modifying the underlying inference runtime or cluster scheduler. In experiments on a Kubernetes cluster with vLLM backends, token pools maintain a bounded P99 latency for guaranteed workloads during overload by selectively throttling spot traffic, while a baseline without admission control experiences unbounded latency degradation across all workloads. A second experiment demonstrates debt-based fair-share convergence among elastic workloads with heterogeneous SLO requirements during capacity scarcity.",
-      "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/f9a9dd25aa7a6dbabb593dac964cb089996921ee",
-      "authors": [
-        "W. Cunningham"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "id": "dbdf593bf37cfefe34ae3e991cb67b3953ce263d",
-      "title": "Token Arena: A Continuous Benchmark Unifying Energy and Cognition in AI Inference",
-      "summary": "Public inference benchmarks compare AI systems at the model and provider level, but the unit at which deployment decisions are actually made is the endpoint: the (provider, model, stock-keeping-unit) tuple at which a specific quantization, decoding strategy, region, and serving stack is exposed. We introduce TokenArena, a continuous benchmark that measures inference at endpoint granularity along five core axes (output speed, time to first token, workload-blended price, effective context, and quality on the live endpoint) and synthesizes them, together with a modeled energy estimate, into three headline composites: joules per correct answer, dollars per correct answer, and endpoint fidelity (output-distribution similarity to a first-party reference). The framework's novelty is empirical and methodological. Across 78 endpoints serving 12 model families, the same model on different endpoints differs in mean accuracy by up to 12.5 points on math and code, in fingerprint similarity to first party by up to 12 points, in tail latency by an order of magnitude, and in modeled joules per correct answer by a factor of 6.2. We further show that workload-aware blended pricing reorders the leaderboard substantially: 7 of 10 top-ranked endpoints under the chat preset (3:1 input:output) fall out of the top 10 under the retrieval-augmented preset (20:1), and the reasoning preset (1:5) elevates frontier closed models that the chat preset penalizes on price. We release the framework, schema, probe and eval harness, and a v1.0 leaderboard snapshot under CC BY 4.0. TokenArena is a methodology, not a single ranking; we publish full provenance and limitations and welcome external replication.",
-      "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/dbdf593bf37cfefe34ae3e991cb67b3953ce263d",
-      "authors": [
-        "Yuxuan Gao",
-        "Megan Wang",
-        "Yixu Yu"
       ],
       "source": "semantic_scholar"
     }

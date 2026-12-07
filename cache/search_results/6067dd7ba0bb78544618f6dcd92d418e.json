@@ -1,5 +1,5 @@
 {
-  "timestamp": 1786323648.8174322,
+  "timestamp": 1796648627.8026001,
   "source": "semantic_scholar",
   "query": "compute egalitarianism open source model",
   "results": [
@@ -10,14 +10,25 @@
       "published": "2026",
       "url": "https://www.mdpi.com/2313-433X/12/3/135/pdf?version=1773825010",
       "authors": [
-        "Hendrik Erenstein",
-        "J. V. D. Broeck",
-        "A. V. D. Heij-Meijer",
-        "Wim P. Krijnen",
-        "Aldo Scafoglieri",
+        "H. Erenstein",
+        "J. Van den Broeck",
+        "A. van der Heij-Meijer",
+        "W. Krijnen",
+        "A. Scafoglieri",
         "H. Jager-Wittenaar",
-        "Martine J Sealy",
-        "P. V. Ooijen"
+        "M. Sealy",
+        "P. V. van Ooijen"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "id": "720b9de956ee718de4bf648b1c3e62f296ba3d91",
+      "title": "Ankhdjet: An Open-Source Compiler for Mask-Programmed Ternary Compute-in-ROM on an Open PDK",
+      "summary": "Large-language-model inference is dominated by weight movement: every generated token re-reads every weight. Ternary quantization (BitNet b1.58) shrinks each weight to 1.58 bits with reported parity at the 2B-parameter scale, small enough that hardwiring the weights into a read-only mask becomes plausible, and a commercial chip (Taalas HC1) has validated hardwired weights on an advanced node behind closed tooling. This paper asks whether model-specific silicon can be made reproducible with entirely open infrastructure. We present Ankhdjet, an open-source compiler that lowers a HuggingFace ternary checkpoint (BitNet b1.58 and its kin) to a via-mask program of a fixed compute-in-ROM macro on the open SKY130 PDK, verified end to end with open tools. We defend two claims: (1) the first open-source weights-to-mask compute-in-ROM compiler on a fabricable open PDK, taken through full open-toolchain signoff (KLayout DRC zero, netgen LVS zero, clean timing) twice with two different weight matrices through an identical flow in which only the mask differs; and (2) the first compute-in-ROM macro submitted for fabrication on an open PDK (TinyTapeout/ChipFoundry SKY130 shuttle ttsky26c, silicon expected 2027). The compiler's read is fully digital (full-swing bitline sampling into standard cells, so the emission ports to any node by synthesis); an analog comparator readout of the same machine is retained as a measured variant, replaced by the digital readout at one eighth the area. We additionally report the per-level adversarial verification methodology that caught three DRC-invisible silent shorts, a negative result on storing two ternary weights per transistor at 130 nm, and which analog sense techniques survive at which nodes. Read energy is from extracted-parasitic simulation (0.98-1.73 pJ per sensed weight); no energy measurements are claimed, and the fabricated vehicles are demonstrators.",
+      "published": "2026",
+      "url": "https://www.semanticscholar.org/paper/720b9de956ee718de4bf648b1c3e62f296ba3d91",
+      "authors": [
+        "Mohnish Pai"
       ],
       "source": "semantic_scholar"
     },
@@ -28,29 +39,29 @@
       "published": "2026",
       "url": "https://www.semanticscholar.org/paper/d4f78e10ae9608ffe124a81cabd0b7089d5fc27e",
       "authors": [
-        "Kaidong Zhang",
+        "Kai-Dong Zhang",
         "Jian Zhang",
-        "Rongtao Xu",
+        "Rong-Tao Xu",
         "Yu Sun",
-        "Shuoshuo Xue",
-        "Youpeng Wen",
-        "Xiaoyu Guo",
-        "Minghao Guo",
+        "Shuo-Shuo Xue",
+        "You-Peng Wen",
+        "Xiao-Yu Guo",
+        "Ming-Hao Guo",
         "Weijia Liufu",
-        "Liu Zihou",
+        "Zi-Hou Liu",
         "Kang-Yu Ji",
-        "Yang Zhang",
-        "Jiarun Zhu",
-        "Jingzhi Liu",
-        "Zihang Li",
+        "Yang-Song Zhang",
+        "Jia-Run Zhu",
+        "Jing-Zhi Liu",
+        "Zi-Hang Li",
         "Rui Chen",
         "Meng Cao",
-        "Jingming Zhang",
+        "Jing-Min Zhang",
         "Shen Zhao",
-        "Xiaojun Chang",
+        "Xiao-Jun Chang",
         "Feng Zheng",
-        "Ivan Laptev",
-        "Xiaodan Liang"
+        "I. Laptev",
+        "Xiao-Dan Liang"
       ],
       "source": "semantic_scholar"
     },
@@ -61,9 +72,9 @@
       "published": "2026",
       "url": "https://www.semanticscholar.org/paper/b4009008f1fd8fec8ba2475594c63c048934b78d",
       "authors": [
-        "Marc L'eobet",
+        "M. Léobet",
         "P. Lavallée",
-        "Jean-Pierre Lorr'e"
+        "Jean-Pierre Lorré"
       ],
       "source": "semantic_scholar"
     },
@@ -75,23 +86,6 @@
       "url": "https://doi.org/10.1002/aiv2.70004",
       "authors": [
         "O. Shonubi"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "id": "1557d547e5e1d4ac7bb60987fe42bea8dadf6a1d",
-      "title": "pyHB: an open-source automatic-differentiation-enhanced semi-analytical solver for nonlinear dynamics",
-      "summary": "The Harmonic Balance (HB) method is widely used to compute and analyze the periodic responses of nonlinear systems. However, its application to high-dimensional complex systems is limited by the burden of handling the partial derivatives of the nonlinearities. This work presents pyHB, an open-source, automatic-differentiation-enhanced semi-analytical framework that integrates the complete HB workflow for general user-defined nonlinear systems. The proposed formulation exploits localized nonlinearities and applies PyTorch-based automatic differentiation (AD) only to the reduced nonlinear force, thereby avoiding the need for user-supplied derivatives of the nonlinear force and maintaining controllable GPU memory usage. Weighted arc-length continuation, sparse matrix assembly, a blocked solution strategy for the augmented continuation equations, and Floquet-based stability analysis are incorporated within a modular architecture that separates model definition from reusable numerical procedures. Hence, pyHB can provide a complete landscape of the nonlinear system's periodic response based solely on the user-defined dynamical equations. Four examples, including a quasi-zero-stiffness isolator, a nonlinear piezoelectric energy harvester, a 284 degrees of freedom (DOFs) aeroengine model, and a 2000 DOFs Bernoulli beam, demonstrate the ability of pyHB to trace stable and unstable solution branches and capture subharmonic resonance, combination resonance, and mixed-order electromechanical responses. Notably, in the Bernoulli beam example with 202000 HB unknowns, the AD-enhanced solver requires approximately 0.44s per continuation point, achieving several-hundred-fold speedup compared to the Newmark-$\\beta$ method and remaining 637.8MB of additional RAM and 243.5MB of GPU memory. The proposed pyHB provides a general, one-stop benchmark platform for HB-based nonlinear dynamics analysis.",
-      "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/1557d547e5e1d4ac7bb60987fe42bea8dadf6a1d",
-      "authors": [
-        "Yuhong Jin",
-        "Qi Liu",
-        "Lei Hou",
-        "Yi Chen",
-        "Qingye Meng",
-        "Jun Xu",
-        "Hongyuan Fang"
       ],
       "source": "semantic_scholar"
     }

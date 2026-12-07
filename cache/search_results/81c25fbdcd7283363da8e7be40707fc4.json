@@ -1,152 +1,139 @@
 {
-  "timestamp": 1786323128.597038,
+  "timestamp": 1796648281.3541863,
   "source": "arxiv",
   "query": "LLM sycophancy user satisfaction optimization",
   "results": [
     {
-      "id": "http://arxiv.org/abs/2608.06377v1",
-      "title": "Learning When to Trust via Selective Context Preference Optimization",
-      "summary": "Language models increasingly condition their answers on external signals, and a single misleading one can turn a correct answer wrong. The obvious remedy, training models to resist such signals, hides a failure mode: a model that ignores all context looks robust yet is useless when the context is worth trusting. We recast the problem as selective trust and introduce MIST, a human-annotated benchmark that renders each reasoning item under four matched conditions (clean, misleading, correct-context, and irrelevant-context), together with SC2W, a paired metric counting how often a misleading signal flips a clean-correct answer to wrong. Across a comprehensive benchmark study, we observe that such a susceptibility is universal. We then propose SCOPE, which mines clean-correct/misleading-wrong failures and optimizes a standard Direct Preference Optimization (DPO) objective over matched preference pairs balanced equally across all four conditions, rather than over misleading items alone. Our approach substantially reduces SC2W on popular open-sourced models while preserving accuracy when the added context is clean, correct, or irrelevant. With this work, we argue that models should be judged on selective trust, not on resistance alone.",
-      "published": "2026-08-06T17:59:58+00:00",
-      "url": "https://arxiv.org/pdf/2608.06377v1",
+      "id": "http://arxiv.org/abs/2612.07983v1",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
+      "published": "2026-12-04T18:59:52+00:00",
+      "url": "https://arxiv.org/pdf/2612.07983v1",
       "authors": [
-        "Xian Sun",
-        "Wei Chow",
-        "Yingshuo Wang",
-        "Junhao Liu",
-        "Wei Gao",
-        "Qing Wu",
-        "Lingdong Kong"
+        "Jaehyeok Kim",
+        "Dan Xu"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06370v1",
-      "title": "The Bitter Lesson of Tool Calling",
-      "summary": "Tool use transforms LLMs into agents that act beyond their training data, and for code-capable models, programmatic tool calling extends this further by replacing rigid JSON calls with scripts that chain and parallelize naturally. However, a systematic evaluation of tools as code on an established benchmark across current and prior model generations under real-world task conditions has not been conducted. In this work, we empirically compare programmatic tool calling (PTC) to native JSON tool calling across 14 language models on BFCL v4. In the programmatic tool calling paradigm, tools are exposed as typed Python stubs that the model invokes through code, with execution and results handled in a single agent turn. Programmatic tool calling matches or exceeds native JSON tool calling in 11 of 14 models on BFCL v4, with the GPT-5.6 family achieving a 10.6% improvement over the JSON tool calling baseline. Further, it matches or outperforms baseline in 13 of 14 models under parallel fan-out, and holds stable under context rot conditions where baseline degrades 2.3% on average. Our results demonstrate that programmatic tool calling is a viable and robust alternative to JSON tool calling, with performance tracking model capability across release generations.",
-      "published": "2026-08-06T17:58:32+00:00",
-      "url": "https://arxiv.org/pdf/2608.06370v1",
+      "id": "http://arxiv.org/abs/2612.07981v1",
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
+      "published": "2026-12-04T18:59:46+00:00",
+      "url": "https://arxiv.org/pdf/2612.07981v1",
       "authors": [
-        "Ishan Patel",
-        "Sahil Sen",
-        "Elias Lumer",
-        "Vamse Kumar Subbiah"
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu",
+        "Aleksei Timofeev",
+        "Zhe Gan",
+        "Yu-Xiong Wang",
+        "Liang-Yan Gui"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06366v1",
-      "title": "Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering",
-      "summary": "Electronic health record (EHR) feature engineering is a major bottleneck in clinical research and AI, accounting for 39-45% of data scientists' workload. This is especially pronounced in heart failure, which affects an estimated 6.7 million U.S. adults and requires integrating fragmented EHR data with disease-specific, guideline-based clinical reasoning. Existing rule-based and large language model (LLM)-based approaches offer only partial automation with limited maintainability and evidence traceability. We developed the Nimblemind Multi-Agent System (nMAS), an evidence-linked, rubric-grounded pipeline for automated heart-failure feature engineering, and evaluated it on 500 dummy patient records from nine EHR source tables. nMAS generated 132 structured and 70 rubric-scored aggregated features, verified for structural integrity, rubric compliance, and provenance, and audited by a restricted LLM. Adding the aggregated features improved held-out AUROC from 0.895 to 0.963 for HFrEF and 0.870 to 0.910 for HFpEF phenotyping, and an independent LLM-based rubric assessment of evidence support and methodological soundness scored the features at 81.5% of maximum points. These results demonstrate the feasibility of automated, auditable feature engineering for complex cardiovascular EHR data, though evaluation was limited to a single-institution cohort and external validation is needed.",
-      "published": "2026-08-06T17:57:37+00:00",
-      "url": "https://arxiv.org/pdf/2608.06366v1",
+      "id": "http://arxiv.org/abs/2612.07979v1",
+      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+      "summary": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
+      "published": "2026-12-04T18:59:38+00:00",
+      "url": "https://arxiv.org/pdf/2612.07979v1",
       "authors": [
-        "Soorya Ram Shimgekar",
-        "Michelle Hu",
-        "Dorisa Shehi",
-        "Daniel Kang",
-        "Roy Ka-Wei Lee",
-        "Koustuv Saha",
-        "Christian Poellabauer",
-        "Christopher Lee",
-        "Sajeev Singh",
-        "Piyum Zonooz",
-        "Navin Kumar",
-        "Zeeshan Ahmed",
-        "Priyadarshini Kachroo"
+        "Roopshree Banchode",
+        "Swayam Mohta",
+        "Raghunathan Ramakrishnan",
+        "Shampa Raghunathan"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06364v1",
-      "title": "Investigating Artificial Intelligence Digital Sovereignty in Mobile Shopping Apps: A Case Study of Nigeria",
-      "summary": "The use of e-commerce mobile applications is expanding in Nigeria, creating both opportunities and risks, including fraud and reduced user control over digital technologies, raising concerns about digital sovereignty. This research examines how Artificial Intelligence (AI) in Nigerian mobile applications affects digital sovereignty, examined through platform transparency as a key indicator of user awareness and control. Using an interpretive approach, the research combines the forensic analysis of selected Android applications with contextual document analysis to identify AI features and evaluate disclosure practices. The findings show that AI is widely implemented in the applications, yet transparency about its use remains limited. A socio-economic analysis of Nigeria further shows an increasing dependence on consumer digital platforms, moderate AI awareness, and uneven patterns of interaction. By providing empirical evidence on AI transparency and platform practices, this study advances understanding of individual digital sovereignty and highlights challenges for protecting user control in AI-driven digital environments.",
-      "published": "2026-08-06T17:57:28+00:00",
-      "url": "https://arxiv.org/pdf/2608.06364v1",
+      "id": "http://arxiv.org/abs/2612.07975v1",
+      "title": "Optimal Bilinear Complexity for Thin Rectangular Matrix Multiplication",
+      "summary": "We prove that multiplying an $N\\times N$ matrix by an $N\\times\\lfloor N^α\\rfloor$ matrix has bilinear rank $Θ_α(N^2)$ over any field, for any fixed $0\\leα<α_0=2/(5\\log 5)\\approx 0.172$. At the endpoint $α=α_0$, Coppersmith's 1982 algorithm gives an $O(N^2\\log^2 N)$ rank bound over fields with at least $N$ elements, while later papers have focused on increasing the width of the second matrix under an $O(N^{2+\\varepsilon})$ rank bound for every $\\varepsilon>0$. For any fixed $0\\leα<α_0$, we remove Coppersmith's $\\log^2 N$ factor at width $\\lfloor N^α\\rfloor$, matching the $N^2$ lower bound from matrix--vector multiplication, up to a constant factor depending only on $α$.",
+      "published": "2026-12-04T18:58:18+00:00",
+      "url": "https://arxiv.org/pdf/2612.07975v1",
       "authors": [
-        "George Grispos",
-        "Sajda Qureshi"
+        "Keewoo Lee"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06363v1",
-      "title": "An Optimal Agnostic PAC Algorithm",
-      "summary": "Let $H\\subseteq\\{-1,+1\\}^X$ be a class of finite VC dimension $d\\ge1$. Writing $L$ for the binary risk and $L^*=\\min_{h\\in H}L(h)$, we construct a learner achieving the statistically optimal risk bound: from an i.i.d.\\ sample of size $n$, for every $0<δ\\le 1/2$, with probability at least $1-δ$, \\[   L(\\widehat h)   \\le L^*+ 7\\cdot10^8\\left(   \\sqrt{\\frac{L^*(d+\\log(1/δ))}{n}}   +\\frac{d+\\log(1/δ)}{n}   \\right). \\] This settles the sample complexity of agnostic PAC learning up to universal constants at every fixed $L^*$, matching the lower bounds of Devroye, Györfi, and Lugosi [A Probabilistic Theory of Pattern Recognition, Springer, 1996].",
-      "published": "2026-08-06T17:57:25+00:00",
-      "url": "https://arxiv.org/pdf/2608.06363v1",
+      "id": "http://arxiv.org/abs/2612.07974v1",
+      "title": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
+      "summary": "Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a measurement study of 127 Android dating applications, each with at least one million downloads, using an automated MobSF-based static analysis pipeline. We examine four dimensions of risk: permission declarations, manifest-level misconfigurations, cryptographic weaknesses, and third-party tracker integration. Across the corpus, we identified 964 permission declarations spanning three protection-level categories, of which 915 were classified as dangerous-level under our Android-based classification, with a mean of 7.20 and a median of 7 dangerous-level permissions per application. We also identified 708 exported-activity instances, 7 applications permitting cleartext traffic, and 12 applications using CBC encryption with PKCS padding. Applications contained an average of 2.06 trackers, with a median of zero, and most contained no MobSF-detected third-party tracker SDK. Applications with higher tracker counts declared fewer, not more, dangerous-level permissions ($ρ= -0.281$, $p = 0.001$, $n = 127$), a result inconsistent with a simple shared-SDK-integration explanation. We report findings from prior general-app tracking and dating-app studies, while noting that differences in samples, years, and analysis pipelines preclude direct statistical comparison. Overall, our findings characterize recurring security and privacy weaknesses in applications that process uniquely sensitive personal data and highlight opportunities for improved developer practices, platform review, and future user-centered research.",
+      "published": "2026-12-04T18:58:17+00:00",
+      "url": "https://arxiv.org/pdf/2612.07974v1",
       "authors": [
-        "Markus Engelund Mathiasen",
-        "Jian Qian",
-        "Nikita Zhivotovskiy"
+        "Ayush Daga",
+        "Laraib Asif",
+        "Sanchari Das"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06362v1",
-      "title": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games",
-      "summary": "Deciding which of two agents is stronger means playing games until skill outweighs luck, and every game costs money, model inference, or expert time. Since the number of games needed is unknown, fixed-budget evaluations either keep paying after the result is settled or stop before the agents can be told apart, while naive optional stopping with an ordinary confidence interval invalidates the stated level. We make such an evaluation stop as soon as its evidence suffices, with the guarantee intact. The Action-Informed Value Assessment Tool (AIVAT) reduces variance in imperfect-information games through conditional mean-zero corrections, by a median $54\\times$ across 15 LLM agent configurations spanning 71,439 paired Heads-Up No-Limit Hold'em (HUNL) hands, but does not say when to stop. We combine AIVAT with continuously monitored Confidence Sequences (CSs) into anytime-valid AIVAT (AV-AIVAT), whose online value model learns only from past games so that no game scores its own correction. At the nominal 95\\% level and a target precision of $\\pm1$ Big Blind, raw outcomes need a median $74\\times$ as many hands as AIVAT-corrected outcomes to stop under the Asymptotic CS (AsympCS). Exact finite-sample certification uses the Empirical-Bernstein CS (EB-CS), which needs an independently justified bound on corrected payoffs. We establish such a bound structurally for Leduc hold'em and characterize a width floor set by the CS's bet cap and that bound, which governs how much of a variance gain becomes earlier stopping; the descriptive HUNL EB-CS runs show a median $1.37\\times$ stopping-time ratio. AV-AIVAT turns variance reduction into efficient, auditable early stopping while separating asymptotic screening from exact certification, so an evaluation can stop the moment its evidence suffices and hand a third party everything needed to recheck the verdict at that very stopping time.",
-      "published": "2026-08-06T17:57:11+00:00",
-      "url": "https://arxiv.org/pdf/2608.06362v1",
+      "id": "http://arxiv.org/abs/2612.07972v1",
+      "title": "Geometric Graph Editing on the Line with Prescribed Proximity Counts",
+      "summary": "We study the minimum number of point insertions and deletions needed to realize prescribed geometric pair counts. On the line, for a fixed number of statistics specified by a fixed number of rational affine comparisons, we compute every profile attainable within edit budget $B$, with optimal costs and rational witnesses, in $2^{O(B)}\\mathrm{poly}(n,L)$ time. Insertions may be arbitrary real points. Our geometric ingredient is a universal finite sample, constructed by decomposing tight affine bases into anchored trees and cycles; a common interval contraction then permits exact signed-count optimization. This tractability has two independent limits: even one closed unit-proximity count is W[1]-hard by $B$ in the plane, and an input number of distance scales makes the line problem W[1]-complete jointly in the budget and number of scales. Even with four-point components, multiscale editing is strongly NP-complete and admits no PTAS unless P = NP. In contrast, for one radius on the line we give an exact-target EPTAS and establish polynomial reductions linking exact editing to prescribed-cardinality induced-edge selection and unit-interval MaxCut. The algorithm also enables exact sampling from a differentially private distribution over multiscale profiles without a public bound on dataset size.",
+      "published": "2026-12-04T18:57:09+00:00",
+      "url": "https://arxiv.org/pdf/2612.07972v1",
       "authors": [
-        "Boning Li",
-        "Yu Chen",
-        "Longbo Huang"
+        "Bodhayan Roy",
+        "Vorapong Suppakitpaisarn"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06360v1",
-      "title": "PyOMES: an open-source framework for biochemical process modelling",
-      "summary": "PyOMES is a Python-based, Open-source Modelling Environment for (bio)chemical process Simulation that aims to simplify the modelling of dynamic (including steady state) processes. This is done in a generalied, modular way to facilitate modelling a broad range of biological, chemical, and biochemical systems under a single modelling framework. PyOMES has been built to be accessible to a broad range of users - ranging from those with little modelling experience, such as experimentalists and students, through to more experienced power-users. Here, an introduction is provided to the PyOMES software including a summary of the design, architecture and vision. Use cases are then provided to demonstrate applicability of PyOMES to a number of (bio)chemical process modelling scenarios. Comparisons of predictions against existing benchmark software (i.e. PHREEQC) demonstrate the robustness of the package. Finally, a summary is provided of future directions for the PyOMES package - highlighting its establishment as a unified modelling framework and its potential for community-driven improvement as future developments.",
-      "published": "2026-08-06T17:56:40+00:00",
-      "url": "https://arxiv.org/pdf/2608.06360v1",
+      "id": "http://arxiv.org/abs/2612.07965v1",
+      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
+      "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
+      "published": "2026-12-04T18:55:48+00:00",
+      "url": "https://arxiv.org/pdf/2612.07965v1",
       "authors": [
-        "Ethan Errington",
-        "Tom Vinestock",
-        "Jaewook Lee",
-        "Miao Guo"
+        "Myron Theocharakis",
+        "Hannah Lange",
+        "Tizian Blatz",
+        "Annabelle Bohrdt"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06358v1",
-      "title": "Universality in random graphs via optimal linking systems: trees and beyond",
-      "summary": "We develop a framework for proving universality results in sparse random graphs. As a first application, we show that there exists an absolute constant $C>1$ such that, with high probability, for every fixed constant $Δ$, the binomial random graph $G(n,C\\ln n/n)$ contains every $n$-vertex tree with maximum degree at most $Δ$. This answers a question of Montgomery (Advances in Mathematics, 2019). We also determine, for every $p$ satisfying $C\\ln n/n\\leq p=n^{-1+o(1)}$, the minimum girth $\\ell$ (up to an absolute multiplicative constant) for which with high probability $G(n,p)$ contains all cycle factors of girth at least $Ω(\\ell)$. In particular, with high probability $G(n,C\\ln n/n)$ contains all cycle factors of girth at least $100\\ln n/\\ln\\ln n$, which is optimal up to a constant factor. This extends an earlier result of Ferber, Kronenberg, and Luh (Transaction of the American Mathematical Society, 2019) and significantly improves a corollary of a deep result of Kahn, Lubetzky, and Wormald (Communications on Pure and Applied Mathematics, 2017). One of the key ingredients in the proofs is establishing the optimal depth of linking systems in sparse random graphs.",
-      "published": "2026-08-06T17:55:25+00:00",
-      "url": "https://arxiv.org/pdf/2608.06358v1",
+      "id": "http://arxiv.org/abs/2612.07960v1",
+      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
+      "summary": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput, but the memory required to sustain many simultaneous searches can limit efficient use of the hardware. Here we introduce Shoal, a Python docking engine with OpenCL and CUDA backends that combines rapid pose exploration with low GPU memory use. Cooperating GPU threads refine each candidate pose with an adaptive gradient-based optimizer, using the Vina scoring function by default. Promising, geometrically distinct poses seed subsequent search rounds, while reusable receptor interaction maps and small active ligand batches limit GPU memory use. Across 102 DUD-E targets, Shoal showed mean early enrichment similar to Uni-Dock detailed, with comparable top-ranked pose recovery on CASF-2016 and Astex. In separate screening benchmarks, configurations optimized for throughput processed 5.3 to 10.1 times as many ligands per second as Uni-Dock fast, the fastest baseline at the tested settings, across three GPU models. On a single NVIDIA RTX 4090, the CUDA backend reached 463 ligands per second. Shoal also supports flexible docking by jointly optimizing ligand poses and selected receptor side chains, improving Vina-score optimization relative to QuickVina in the tested Abl1 and CDK2 systems at high receptor flexibility. Together, these results show how coordinated search and GPU execution can reduce the computational resources required for docking, creating opportunities to screen larger compound libraries and explore additional receptor conformations within a fixed computational budget.",
+      "published": "2026-12-04T18:51:28+00:00",
+      "url": "https://arxiv.org/pdf/2612.07960v1",
       "authors": [
-        "Asaf Cohen Antonir",
-        "Lyuben Lichev",
-        "Maksim Zhukovskii"
+        "AkshatKumar Nigam",
+        "Jeffry Setiadi",
+        "Christoph Gorgulla"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06349v1",
-      "title": "The Benefits of an Integrated Approach for Stability-Constrained Power System Planning",
-      "summary": "Increasing penetration of inverter-based resources in today's power systems requires substitution of the contribution from synchronous generators to dynamic voltage stability and inertial response. However, established approaches for power system planning are sequential, as stabilising measures are only considered at a later stage of the planning process. We investigate the advantages of an integrated approach for power system planning, where stabilising measures are considered simultaneously with the expansion of generation, transmission, and storage systems via simplified stability constraints on inertia and voltage stability. We find that system costs are reduced with the integrated approach and that the dual-use option of grid-forming battery energy storage systems is favoured over other stabilising measures like static synchronous compensators.",
-      "published": "2026-08-06T17:52:51+00:00",
-      "url": "https://arxiv.org/pdf/2608.06349v1",
+      "id": "http://arxiv.org/abs/2612.07952v1",
+      "title": "Efficient pretty good measurements",
+      "summary": "Optimally discriminating elements of a known set of states is a central problem in quantum information theory. When the target set of states is uniformly distributed over the orbit of a compact group acting on a reference state, the so-called pretty good measurement (PGM) is sample-complexity optimal for this task. Unfortunately, it is not known how to efficiently implement the PGM in general, nor in many cases of interest. Here we develop a new approach to implementing the PGM, showing that it may be simulated via a short sequence of weak measurements, combined with some classical post-processing. As two applications of our framework we give the first efficient implementation of Keyl's measurement for mixed state tomography, and the first efficient implementation of sample-optimal pure fermionic Gaussian state tomography.",
+      "published": "2026-12-04T18:47:10+00:00",
+      "url": "https://arxiv.org/pdf/2612.07952v1",
       "authors": [
-        "Gereon Recht",
-        "Benedikt Jahn",
-        "Oussama Alaya",
-        "Karl-Kiên Cao",
-        "Hendrik Lens"
+        "Maxwell West",
+        "Vladyslav Visnevskyi",
+        "Dmitry Grinko",
+        "Martin Larocca"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2608.06347v1",
-      "title": "RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer",
-      "summary": "Multilingual reasoning transfer is crucial for extending reasoning capabilities of large language models (LLMs) beyond high-resource languages. On-policy self-distillation (OPSD) and its variants have emerged as a promising paradigm, providing dense token-level supervision on student-generated rollouts, yet their objectives do not explicitly prioritize reasoning signals most critical to cross-lingual transfer. We characterize that target-language reasoning comprises the generation of both surface text and reasoning pivots, which are decisions that advance or redirect the reasoning process and shape subsequent inference. This motivates concentrating privileged distillation around such pivots. We therefore propose RP-OPSD, Reasoning-Pivot-guided On-Policy Self-Distillation, using the distributional shift between matched teacher views with and without an English reference solution as an operational proxy to guide privileged distillation and reference anchoring. Experiments on mathematical reasoning benchmarks covering 17 languages and multiple difficulty levels show that our method outperforms strong multilingual reasoning baselines and OPSD variants. Further analysis reveals that RP-OPSD concentrates privileged distillation on reasoning-control and problem-condistioned state-update tokens, while downweighting it for tokens that mainly support surface realization. Our code is available at https://github.com/NJUNLP/RP-OPSD.",
-      "published": "2026-08-06T17:52:06+00:00",
-      "url": "https://arxiv.org/pdf/2608.06347v1",
+      "id": "http://arxiv.org/abs/2612.07951v1",
+      "title": "Sharp exhaustive Lipschitz stability for a linearized Calderón problem",
+      "summary": "We prove sharp Lipschitz stability for a two-dimensional linearized Calderón problem at the unit conductivity, with the Neumann-to-Dirichlet data measured in the Hilbert-Schmidt norm. On the unit disk, for every $K\\in\\mathbb{N}_0$, the stability is proven for perturbations in the infinite-dimensional space $\\mathcal{W}_K$ of $L^2$ polyharmonic functions of order $K+1$, with the optimal stability constant determined by the smallest eigenvalue of a Hilbert matrix. This Lipschitz stability is exhaustive in the sense that the spaces $\\mathcal{W}_K$ are nested and have dense union in all of $L^2$. We also establish stability from finitely many Fourier measurements under an angular truncation, with explicit measurement counts and a stability constant independent of the angular cutoff. The estimates extend by conformal pullback to bounded simply connected $C^{1,α}$ domains.",
+      "published": "2026-12-04T18:44:47+00:00",
+      "url": "https://arxiv.org/pdf/2612.07951v1",
       "authors": [
-        "Xinye Wang",
-        "Junxiao Liu",
-        "Shujian Huang"
+        "Henrik Garde",
+        "Nuutti Hyvönen"
       ],
       "source": "arxiv"
     }
