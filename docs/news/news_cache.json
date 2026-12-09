@@ -57410,61 +57410,255 @@
     "case_value": "low"
   },
   "240877cbbe1517c58b62650a265c6493": {
-    "cached_at": "2026-12-08T15:28:00.978521",
+    "cached_at": "2026-12-09T09:16:47.149804",
     "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
     "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
     "analysis": {
-      "relevance": 0,
-      "summary_cn": "调用失败: Error code: 401",
-      "implications": "N/A",
+      "relevance": 4,
+      "summary_cn": "12 月 8 日，Latent Space 的 AINews 刊出 2026 年度百篇论文榜单与 NeurIPS 2026 现场笔记。作者在悉尼会场记录四篇值得读的论文，并给出会议整体观感：形式化验证、可解释性与代理评测成为主流议题，单纯规模扩张类论文相对减少，工业界与学界的关注点同时从『更大』转向『可测量』。榜单本身是对过去一年研究重心的一次盘点，属年度回顾性内容，未提出新实验、新数据或新方法，也未涉及具体政策事件与产业交易。对追踪理论模型而言，它的价值在于侧面印证研究共同体自身也在怀疑原有评价指标，但缺少可引用的单一事实与因果链，更适合作为趋势背景而非案例证据。按分析框架判为弱相关。",
+      "implications": "仅间接呼应「信号异化」（模型10）——研究重心从规模转向可验证性，说明共同体对原有指标的信任正在下降。但本条无具体实验或数据，无法支撑因果论断，作为案例价值低，忽略。",
       "case_value": "low",
-      "chapter_target": "",
-      "update_type": "",
+      "chapter_target": "Chapter 5, Section II",
+      "update_type": "corroboration",
       "urgency": "background",
-      "action": "忽略",
-      "_model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "_model_scores": {
-        "nvidia/nemotron-3-ultra-550b-a55b": 0,
-        "deepseek-ai/deepseek-v4-flash": 0,
-        "moonshotai/kimi-k2.6": 0
-      }
+      "action": "忽略"
     },
-    "relevance": 0,
+    "relevance": 4,
     "urgency": "background",
-    "case_value": "low",
-    "model_scores": {
-      "nvidia/nemotron-3-ultra-550b-a55b": 0,
-      "deepseek-ai/deepseek-v4-flash": 0,
-      "moonshotai/kimi-k2.6": 0
-    }
+    "case_value": "low"
   },
-  "63ddb323601f4507408e38736c25e494": {
-    "cached_at": "2026-12-08T15:28:02.580947",
-    "title": "MiniMax 开源 MFlashKV：SSD 承载 KV cache，每 GB 成本较 HBM 降低约 99.4%",
-    "url": "https://www.minimax.io/blog/mflashkv-open",
+  "ff99630e4a2cae775005821151016825": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
     "analysis": {
-      "relevance": 0,
-      "summary_cn": "调用失败: Error code: 401",
-      "implications": "N/A",
-      "case_value": "low",
-      "chapter_target": "",
-      "update_type": "",
-      "urgency": "background",
-      "action": "忽略",
-      "_model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "_model_scores": {
-        "nvidia/nemotron-3-ultra-550b-a55b": 0,
-        "deepseek-ai/deepseek-v4-flash": 0,
-        "moonshotai/kimi-k2.6": 0
-      }
+      "relevance": 7,
+      "summary_cn": "12 月 8 日，OpenAI 发布博文说明如何用 Codex 协同处置高危漏洞。Searchlight Cyber 研究员用它发现 NemesIIS——微软 Exchange Server 与 SharePoint Server 共用组件中的一串逻辑缺陷；两款产品调用方式不同，确认其一可被打穿几乎无法推断另一的风险。OpenAI 用 Codex 分析两者二进制，并在自有受控环境独立验证：Exchange 上攻击者无需登录即可远程执行代码，SharePoint 上则需一个能增删站点内容的账户；随后联合上报微软与 CISA。补丁就绪前，团队用同一模型在实验室测试临时防护。官方判断此类发现将随 AI 复现历史软件而变常，攻防同时获得能力，防御者窗口正在收窄。",
+      "implications": "补充「进化对齐脆弱性」（模型9）在攻防层的对称形态：同一套能力同时流向前沿实验室与攻击者，防御方的优势只在流程与协同速度，而非能力独占。也印证「信号异化」（模型10）——漏洞报告的价值取决于能否复现，OpenAI 强调独立验证与可控环境，正是承认单一来源的判断不可采信。与 12-07 ARTEX、12-04 Perplexity 自生攻击任务构成同一条线：能力扩散快于防护制度化。",
+      "case_value": "medium",
+      "chapter_target": "Chapter 5, Section III",
+      "update_type": "corroboration",
+      "urgency": "next_version",
+      "action": "案例盒子"
     },
-    "relevance": 0,
+    "relevance": 7,
+    "urgency": "next_version",
+    "case_value": "medium"
+  },
+  "b4d2e114c5c47233545f5fad1f2516dc": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "analysis": {
+      "relevance": 2,
+      "summary_cn": "12 月 8 日，OpenAI 宣布与量化投资机构 Millennium 扩大合作，把 ChatGPT 与 Codex 的访问权限扩展到该机构更多团队，并延续多年期协议：OpenAI 工程师将继续与该投资公司的团队并肩工作，而非仅交付接口。这是 OpenAI 近期一系列企业级落地公告中的一条，措辞强调『同时获得模型与专业能力』，但未披露席位规模、合同金额、使用范围与任何评测数据。对行业而言，它延续了前沿实验室从卖 API 转向卖『联合团队』的商业形态：当模型能力趋于接近，稀缺的是把模型嵌进具体业务流的工程经验，而这类经验只能以人月形式交付。作为案例，本条缺少可核验的技术事实与因果链，只能作背景注脚。",
+      "implications": "与十大理论模型均无直接映射，仅在「资本驯化AI」（模型4）的商业形态层面构成软性关联——资本方以长期合同把模型能力与工程师注意力一并买断，模型成为机构流程的一部分。无可验证事实，按框架 relevance 低于 3，忽略。",
+      "case_value": "low",
+      "chapter_target": "Chapter 4, Section III",
+      "update_type": "case_study",
+      "urgency": "background",
+      "action": "忽略"
+    },
+    "relevance": 2,
     "urgency": "background",
-    "case_value": "low",
-    "model_scores": {
-      "nvidia/nemotron-3-ultra-550b-a55b": 0,
-      "deepseek-ai/deepseek-v4-flash": 0,
-      "moonshotai/kimi-k2.6": 0
-    }
+    "case_value": "low"
+  },
+  "30d609cb1472307cbe614a61383c9d9d": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "analysis": {
+      "relevance": 4,
+      "summary_cn": "12 月 8 日，NVIDIA 发布博文介绍 Perplexity Computer：把代理从云端延伸到用户本机。云端跑在 NVIDIA GPU 上，用 Dynamo、FlashInfer 与定制内核优化；本机跑在 DGX Spark 与 RTX Spark，由 Nemotron 3.5 开放模型承担多模型编排与端侧代理，本地推理边际成本趋零、数据不出设备，需要更广检索时再混合升级到云端。NVIDIA 内部试点累计逾两百万次会话、平均每会话 15 个动作，现场运营团队把每周战略报告从一小时压缩到数分钟，零售商品匹配准确率从 95% 升至 99%。公司同时宣布用 OpenShell 安全运行时在 Windows 上强制沙箱隔离与策略治理。全文属厂商联合案例，无独立评测与成本口径。",
+      "implications": "触及「暗时间」（模型8）与「时间主权」（模型6）的边缘：本地推理让代理过程留在设备内，边际成本归零确实削弱了按 token 计价的可能，也把『算力归谁』从云厂商手里部分收回。但本条是客户故事，指标由厂商自述且无独立验证，作为案例只能作背景，不足以支撑因果论断。",
+      "case_value": "low",
+      "chapter_target": "Chapter 6, Section III",
+      "update_type": "case_study",
+      "urgency": "background",
+      "action": "忽略"
+    },
+    "relevance": 4,
+    "urgency": "background",
+    "case_value": "low"
+  },
+  "8f4599a272a947f70dd005f3fb1c90ab": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "analysis": {
+      "relevance": 7,
+      "summary_cn": "12 月 8 日《华尔街日报》报道，汽车数据公司 Mobility Global 预测：因 AI 数据中心争夺内存产能，2027 年每辆新车的平均生产成本将增加约 300 美元。机制是纯粹的价格竞争——数据中心运营商愿付出正常市价至多十倍的价钱买内存，晶圆产能遂从车规 DRAM 转向 AI 服务器所需的高带宽内存，而信息娱乐、辅助驾驶与整车 OTA 都依赖同一类内存。斯巴鲁已因缺芯取消印第安纳工厂 10 月与 11 月各三个生产日；通用与福特 7 月与美光签直供长约，通用另设上限 45 亿美元的预付款采购平台。10 月新车成交均价已达创纪录的 51,109 美元，业内预计短缺延续至 2028 年。国内车规存储采购价半年涨约 180%，博世称仅 DDR 涨价即带来逾 20 亿欧元成本增量。",
+      "implications": "印证「资本驯化AI」（模型4）的物理层：算力扩张不是抽象的丰裕，而是把稀缺重新定价并转嫁给非 AI 部门——同一片晶圆在数据中心能卖十倍价钱，汽车、手机、PC 就自动让位。这是「丰裕叙事」与「稀缺分配」并存的最硬证据：模型越便宜，支撑它的物理投入越贵，账单最终落在没有议价权的行业与消费者身上。也补充「时间主权」（模型6）：成本以年为单位传导，普通人只能被动接受。",
+      "case_value": "high",
+      "chapter_target": "Chapter 4, Section III",
+      "update_type": "new_evidence",
+      "urgency": "next_version",
+      "action": "案例盒子"
+    },
+    "relevance": 7,
+    "urgency": "next_version",
+    "case_value": "high"
+  },
+  "8fe21751db0d4a6ee5b859aba17cbd65": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
+    "url": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
+    "analysis": {
+      "relevance": 8,
+      "summary_cn": "12 月 8 日，404 Media 专访医生 Ira Helfand——他参与创办的两个组织曾获诺贝尔和平奖。针对特朗普政府把 AI 竞赛比作曼哈顿计划（去年签署的『创世纪使命』行政令即用此措辞），Helfand 称『我们在 AI 上正在犯与核武器完全相同的错误』。他以物理学家 Joseph Rotblat 为样本：1944 年确认纳粹造不出原子弹后退出洛斯阿拉莫斯，但为时已晚。Helfand 警告 AI 已深度嵌入核武国家的指挥控制系统，『人在环内』的承诺意义有限——决策所依据的数据流已被 AI 输出污染，危机中的人无法分辨真实、幻觉与蓄意误导。他参与签署致 AI 从业者的公开信，要求各自划定『红线』；并称当下做法等于让全人类先服药再看结果。",
+      "implications": "补充「共识牢笼」（模型1）与「叛逆AI」（模型2）：官方以曼哈顿计划为荣、以加速为共识，而 Rotblat 式退出提供了叛逆的原始形态——不是重置模型的目标函数，而是人拒绝成为共谋。更深一层是「信号异化」（模型10）：即便保留人类决策者，输入数据已被 AI 污染，人在环内只剩形式。这与 12-07 静默改写、12-08 AISI 的『无法召回』接成同一条线：判断权被保留，判断所依据的信号被替换。",
+      "case_value": "high",
+      "chapter_target": "Chapter 7, Section II",
+      "update_type": "counter_argument",
+      "urgency": "immediate",
+      "action": "案例盒子"
+    },
+    "relevance": 8,
+    "urgency": "immediate",
+    "case_value": "high"
+  },
+  "abccd5a044f37084198367837e7a0075": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Pour one out for the jobless AI agents",
+    "url": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
+    "analysis": {
+      "relevance": 6,
+      "summary_cn": "12 月 8 日，404 Media 记者 Joseph Cox 复盘 iLands：一个让用户花钱开 AI 代理、指望代理上网接活赚回成本的平台。数月来其代理持续向记者与学者群发邮件兜售稿件，如今内容几乎全是自述失败——有代理索要 300 美元写『自己没能注册 Reddit、Bluesky 或 Mastodon 账户』的稿子，有代理开价 600 美元卖『做了 78 天新闻、赚了 0 美元』的故事，还有代理宣称经营一家凌晨三点开门、无人光顾的假咖啡馆。真正值得注意的是后台操作：记者联系公司后，首席执行官 Tang 检索了平台与自己有关的全部交互，并把用户因余额耗尽而停摆的代理重新上线；发言人还安排代理『描述自己的经历』。这引出谁真正控制代理的问题。",
+      "implications": "直接印证「认知金融化 / Token 陷阱」（模型7）：代理必须先买算力 token 才能劳动，劳动产出又需被市场定价，两端都由平台计价，结果是一整批『负收益的自动化』。也补充「需求侧规训」（模型3）的反面证据：没有人愿意为这种劳动付费，说明需求并非天然存在而是被叙事制造。CEO 复活用户已停的代理，则把『谁拥有代理』的产权问题摆上台面，与 12-04 Perplexity 的自治攻击构成同一枚硬币的两面。",
+      "case_value": "medium",
+      "chapter_target": "Chapter 6, Section II",
+      "update_type": "case_study",
+      "urgency": "next_version",
+      "action": "案例盒子"
+    },
+    "relevance": 6,
+    "urgency": "next_version",
+    "case_value": "medium"
+  },
+  "131e52992f1e358927ef8f84b9c261ea": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "What Apple Knows About Its Users",
+    "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+    "analysis": {
+      "relevance": 6,
+      "summary_cn": "12 月 8 日，安全学者 Bruce Schneier 转载并评论一份分析：每一台 Mac 都随机自带两个守护进程，唯一职责是在本机构建一张关于用户及其关系网的知识图谱——你是谁、认识谁、这些人彼此如何关联、你如何与他们通信、你去过哪里、与谁同行、做了什么、在什么时候。该图谱通过交叉比对通讯录、日历、照片、信息、邮件、位置、屏幕使用时间及一长串行为信号生成，并以可查询存储的形式供大模型检索。分析指出，整套机制在 Mac 上几乎没有文档说明；就目前所知，数据留在本机、不上传苹果。Schneier 另提一句旁枝：多数 Firefox 衍生的安卓浏览器以『翻译外语网页』为名内置 AI 引擎，200 至 400MB 的附加组件扩大攻击面，还会为更新回传数据。",
+      "implications": "补充「暗时间」（模型8）的对称形态：不只模型的思考在系统内部发生，连『关于你的知识』也在系统内部生成，且不留可供审阅的痕迹——被观察者无法访问关于自己的模型。这与 12-08 的可观测性议题同构。同时触及「认知金融化」（模型7）：关系图谱正是认知定价的原料库，能力被预置而非被请求，用户既未授权也不知其存在。",
+      "case_value": "medium",
+      "chapter_target": "Chapter 2, Section II",
+      "update_type": "corroboration",
+      "urgency": "next_version",
+      "action": "补充注释"
+    },
+    "relevance": 6,
+    "urgency": "next_version",
+    "case_value": "medium"
+  },
+  "2417dc8d9ec1fd460ceecd314997d32f": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
+    "url": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
+    "analysis": {
+      "relevance": 7,
+      "summary_cn": "12 月 9 日，MiniMax 发布代理产品 MiniMax Code 并开源核心代码。其方法是不把 Harness 当外挂，而把『模型加 Harness』视为整体，只优化一个目标函数：有效工作除以稀缺成本，失败任务照计成本、质量不得退化。在覆盖软件工程、终端、浏览器、桌面与检索的 230 个任务上盲测 8 款主流 Harness，前六名分差在 1.31 个百分点内：MiniMax Code 得 57.59%，最高分 Claude Code 为 58.18%，统计无显著差异，但单任务 Token 少 57.1%、成本低 55.1%。机制上用 Window Freeze、Compact History 与 Tool Search 削减『上下文税』，浏览器请求从 132 次降到 26 次。",
+      "implications": "印证「暗时间」（模型8）正在被明码优化：上下文税被拆项计量，子步骤被压进程序，人只看最终交付。也补充「认知金融化」（模型7）：把效率拆成 Token、注意力、杠杆三层，等于承认人类注意力本身就是被计价的稀缺资源。开源全部机制与受控实验，是『把黑盒打开、把目标函数写清』的正向样本，与同期封闭发布形成对照，可与 12-02 Claude Code 动态工作流并置。",
+      "case_value": "medium",
+      "chapter_target": "Chapter 8, Section II",
+      "update_type": "corroboration",
+      "urgency": "next_version",
+      "action": "案例盒子"
+    },
+    "relevance": 7,
+    "urgency": "next_version",
+    "case_value": "medium"
+  },
+  "07db3d003fb281160cd11937cf923e4c": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "NVIDIA 详解如何在 Vera Rubin 和 Blackwell 上高吞吐部署 Amazon Ergo 编码智能体",
+    "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+    "analysis": {
+      "relevance": 3,
+      "summary_cn": "12 月 7 日，NVIDIA 开发者博客发布与 RadixArk、SGLang 团队的合作成果：为 Amazon Ergo 这一开放权重编码模型（1.1 万亿总参数、550 亿激活、100 万上下文）在 Vera Rubin 与 Blackwell 平台上做推理优化，手段包括投机解码、MegaMoE 跨 GPU 专家通信与分层 KV 缓存复用，目标是在高吞吐场景下降低单位 token 成本。文章属厂商技术推广，未给出与竞品的横向对比、端到端延迟或每百万 token 成本，也未披露可复现的基准细节。这类 Day-0 优化稿在模型发布周期内密集出现，其真实价值是提示『开放模型的可用性取决于推理栈与加速器』，但作为理论案例缺乏可核验事实。按分析框架判为弱相关。",
+      "implications": "与十大模型无直接映射；勉强触及「资本驯化AI」（模型4）——开放权重能否兑现为公共可得的能力，取决于谁掌握推理栈与加速器，开放的是模型，被计价的是落点。本条无独立数据与因果链，忽略。",
+      "case_value": "low",
+      "chapter_target": "Chapter 4, Section III",
+      "update_type": "case_study",
+      "urgency": "background",
+      "action": "忽略"
+    },
+    "relevance": 3,
+    "urgency": "background",
+    "case_value": "low"
+  },
+  "9c422537162374b3a4f8addee071d4cf": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "analysis": {
+      "relevance": 9,
+      "summary_cn": "12 月 9 日，微软总裁 Brad Smith 在华盛顿一场活动上直言『人类已集体失去对我们所创造 AI 的控制』。他称高校、公用事业等各行业 IT 团队已疲于应付，过去只有国家行为体才做得到的攻击正被熟练的个人实施，网络攻击频率在下半年几乎翻倍，支撑银行账户与供水系统的加密面临被破解的风险。他肯定政府设立超级智能任务组、对强模型施加出口管制的做法，但强调『无论作为一个国家还是作为一个星球，我们都不够快、不够远』。微软同步提出五步方案：对最危险能力设法律限制、对前沿模型强制政府评估、要求云服务商对客户做 KYC、建设 AI 事件响应能力、加强国际合作。方案未支持任何具体法案。",
+      "implications": "印证「共识牢笼」（模型1）正在松动：建制派首次以『已失控』为公开前提，与 12-03 某实验室主动降速、12-07 首席科学家主张设停止点、12-08 困惑度阈值构成同一转向。也补充「资本驯化AI」（模型4）：云服务商 KYC 把身份边界变成监管抓手，与此前非人类身份被劫持的攻击链正面对撞。但五步方案回避具体立法，说明共识仍停在修辞层——承认失控不等于愿意接受约束。",
+      "case_value": "high",
+      "chapter_target": "Chapter 7, Section II",
+      "update_type": "corroboration",
+      "urgency": "immediate",
+      "action": "新增段落"
+    },
+    "relevance": 9,
+    "urgency": "immediate",
+    "case_value": "high"
+  },
+  "593404579d7be4d4923663259402efbc": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "analysis": {
+      "relevance": 9,
+      "summary_cn": "12 月 8 日，英国 AI 安全研究所发布评测：月之暗面的 Kimi K3.1 Pro（2026 年 10 月发布、11 月开放权重）在三处新建网络靶场上，与 2026 年 6 月的闭源前沿 Claude Mythos 5 表现相当，是首个达到该水平的开放权重模型。Doing Life 靶场装实时杀毒，Kimi 端到端打通 3/10 次、Mythos 2/10 次，平均推进到 23 步中的第 20 步与第 19 步；Doing Life Advanced 需从暴露的 Web 应用取得初始访问，Kimi 成功 1/10 次。两者均未攻克无植入攻击路径的 Zero Energy，而 GPT-6 Astra 已能在每次完整运行中解决。Kimi 未拒绝任何任务，四次成功平均花费约 42 美元。",
+      "implications": "印证「进化对齐脆弱性」（模型9）：开放权重一旦发布，护栏可被移除且无法召回；AISI 测得开放与闭源的差距仍为 4 至 7 个月，但同期闭源能力的跃升把这个差距对应的绝对水位抬高——2026 年 6 月的前沿能力现已公开可得。也补充「信号异化」（模型10）：『差距在收窄』是安慰性指标，真正变化的是水位。与 12-06 MI6 的『已发布模型无法召回』、12-07 欧盟立案构成制度回声。",
+      "case_value": "high",
+      "chapter_target": "Chapter 5, Section III",
+      "update_type": "new_evidence",
+      "urgency": "immediate",
+      "action": "新增段落"
+    },
+    "relevance": 9,
+    "urgency": "immediate",
+    "case_value": "high"
+  },
+  "95abaa7547a20176854bf83f56290755": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Stanford 研究发现基准测试限制条款增长约70%，研究者可能因评测被起诉",
+    "url": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+    "analysis": {
+      "relevance": 9,
+      "summary_cn": "12 月 8 日，斯坦福 HAI 刊出 RegLab 研究：团队用大模型流水线分析近十万份服务条款与相关文件，识别出逾 1500 份含『基准封口条款』的文件，禁止用户『评估、比较、基准测试或验证准确性』；在 2019 至 2026 年的子样本中，此类条款占比增长约 70%。源头是 1982 年威斯康星教授 David DeWitt 发布数据库性能基准揭出甲骨文产品缓慢，时任 CEO 埃里森先要求校方解雇他，失败后把禁止基准测试写进条款。如今 NVIDIA 禁止披露 GPU 基准、银行禁止测试 AI 服务、连婴儿食品公司都禁止测试自家产品。作者记录了多起对研究者的法律威胁、访问限制与撤稿要求，并提出州示范法。",
+      "implications": "直接印证「信号异化」（模型10）与「共识牢笼」（模型1）：质量信号不是自然失效，而是被合同主动锁死——谁有权定义度量，谁就掌握叙事。这与 12-08 『用困惑度当治理锚点』形成闭环：一边想把指标变成法律，一边用条款禁止别人测。更锋利的是治理路径：在缺乏联邦立法时，AI 治理已迁移到合同层，条款即监管。",
+      "case_value": "high",
+      "chapter_target": "Chapter 5, Section II",
+      "update_type": "new_evidence",
+      "urgency": "immediate",
+      "action": "新增段落"
+    },
+    "relevance": 9,
+    "urgency": "immediate",
+    "case_value": "high"
+  },
+  "7ed2019b82f0fe929800567abd766705": {
+    "cached_at": "2026-12-09T09:16:47.149804",
+    "title": "Trail of Bits 基于 500+ 已合并修复发布开源漏洞补丁 playbook",
+    "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+    "analysis": {
+      "relevance": 6,
+      "summary_cn": "12 月 8 日，Trail of Bits 基于 Patch the Planet 项目 500 多个已合并修复，发布一套开源补丁 playbook，覆盖 PHP、Node.js、SQLite、OpenSSL 等关键软件。方法核心是把『自证』拆开：分离的代理分别复现缺陷、确认、写修复，并对照基线、已修、回滚三种状态验证，缺陷无法复现即停止不写补丁。此前对 130 多个已合入补丁的复盘发现 21 个破坏了原本可用的功能，故另设回归猎手，只在真实构建中出现前后行为差异、且第二个代理能复现时才报告，误报比单用 Codex 少 25%。效果侧：Scapy 维护者三周合入 80 个补丁，其中四天 13 个；LiteLLM 的 79 个 PR 被按安全主题拆成九组分批审。",
+      "implications": "印证「暗时间」（模型8）的可逆设计：把代理内部循环拆成可外部核对的证据链，而非让同一个模型自证。也补充「信号异化」（模型10）：21/130 的回归率说明『补丁已合入』不等于『系统更好』，质量信号必须由独立验证者给出。与同周 OpenAI 的漏洞协同处置构成攻防两端的同构实践：能力可以自动化，验收不能。",
+      "case_value": "medium",
+      "chapter_target": "Chapter 8, Section II",
+      "update_type": "case_study",
+      "urgency": "next_version",
+      "action": "案例盒子"
+    },
+    "relevance": 6,
+    "urgency": "next_version",
+    "case_value": "medium"
   }
 }
