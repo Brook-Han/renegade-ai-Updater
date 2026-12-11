@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Radar · 2026-12-11 | Renegade AI</title>
+  <meta name="description" content="AI 资讯监控报告 · 7 高价值案例">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+
+/* ── DESIGN TOKENS (v5.4 · Readability & Visual Optimized) ── */
+:root {
+  --bg:           #0c0c18;
+  --bg2:          #10101e;
+  --surface:      #12121e;
+  --card:         #1a1a2e;
+  --border:       #282840;
+  --border-bright:#3a3a5a;
+  --text:         #e2e2f0;
+  --text-muted:   #a8a8d0;
+  --text-faint:   #55557a;
+  --accent:       #ff5c45;
+  --accent-dim:   rgba(255,92,69,0.12);
+  --accent-glow:  rgba(255,92,69,0.06);
+  --accent2:      #d4af5c;
+  --accent2-dim:  rgba(212,175,92,0.10);
+  --accent3:      #5ba3e6;
+  --accent3-dim:  rgba(91,163,230,0.12);
+  --white:        #f4f4fc;
+  --mono:         'Space Mono', monospace;
+  --serif:        'Crimson Pro', Georgia, serif;
+  --display:      'Bebas Neue', sans-serif;
+  --ease:         cubic-bezier(0.4,0,0.2,1);
+}
+:root.light {
+  --bg:#f0f2f8; --bg2:#fafbff; --surface:#e8eaf2; --card:#ffffff;
+  --border:#d4d7e4; --border-bright:#b8bcd0;
+  --text:#1a1a2e; --text-muted:#4c4c6a; --text-faint:#8888a0;
+  --accent:#d94934; --accent-dim:rgba(217,73,52,0.08); --accent-glow:rgba(217,73,52,0.04);
+  --accent2:#a67c28; --accent2-dim:rgba(166,124,40,0.08);
+  --accent3:#356ba8; --accent3-dim:rgba(53,107,168,0.08);
+  --white:#1a1a2e;
+}
+
+/* ── RESET & TYPOGRAPHY ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--serif);background:var(--bg);color:var(--text);
+  font-size:1rem;line-height:1.8;-webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;overflow-x:hidden;
+  transition:background .3s,color .3s;
+  text-rendering:optimizeLegibility;
+  font-feature-settings:"kern" 1,"liga" 1,"palt" 1;
+}
+::selection{background:var(--accent);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.2)}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--border-bright);border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:var(--accent)}
+
+/* ── ACCESSIBILITY ── */
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px;z-index:10}
+:focus:not(:focus-visible){outline:none}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important;scroll-behavior:auto!important;
+  }
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;width:100%;z-index:200;
+  background:rgba(12,12,24,.88);backdrop-filter:blur(32px) saturate(1.2);
+  -webkit-backdrop-filter:blur(32px) saturate(1.2);
+  border-bottom:1px solid var(--border);
+  height:56px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 32px;font-family:var(--mono);transition:background .3s,border-color .3s;
+}
+.light nav{background:rgba(240,242,248,.88)}
+.nav-brand{
+  font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:3px;
+  text-transform:uppercase;text-decoration:none;
+  position:relative;transition:opacity .2s;
+}
+.nav-brand:hover{opacity:.85}
+.nav-right{display:flex;gap:8px;align-items:center}
+.nav-pill{
+  background:none;border:1px solid var(--border);color:var(--text-muted);
+  font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:2px;
+  padding:5px 14px;cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center;transition:all .25s var(--ease);
+}
+.nav-pill:hover,.nav-pill.active{border-color:var(--accent);color:var(--accent);background:var(--accent-dim)}
+.theme-btn{
+  background:none;border:1px solid var(--border);color:var(--text-muted);
+  width:36px;height:36px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font-size:.9rem;transition:all .25s var(--ease);
+}
+.theme-btn:hover,.theme-btn:focus-visible{border-color:var(--accent);color:var(--accent);background:var(--accent-dim);transform:rotate(180deg)}
+
+/* ── MAIN CONTENT ── */
+.main{max-width:960px;margin:0 auto;padding:80px 32px 60px}
+.back-link{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:2px;
+  color:var(--text-muted);text-decoration:none;text-transform:uppercase;
+  border:1px solid var(--border);padding:6px 14px;display:inline-block;margin-bottom:16px;
+}
+.back-link:hover{border-color:var(--accent);color:var(--accent)}
+.page-eyebrow{
+  font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:4px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:12px;
+}
+.page-title{
+  font-family:var(--display);font-size:clamp(2.5rem,5vw,4.5rem);
+  letter-spacing:2px;color:var(--white);line-height:1;margin-bottom:8px;
+}
+.page-sub{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:2px;
+  color:var(--text-muted);text-transform:uppercase;margin-bottom:32px;
+}
+.stats-row{
+  display:flex;gap:24px;margin-bottom:24px;
+  font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-muted);flex-wrap:wrap;
+}
+.stats-row span{color:var(--accent);font-weight:700}
+
+/* ── URGENT BOX ── */
+.urgent-box{
+  background:var(--accent-dim);border:1px solid var(--accent);
+  padding:20px 24px;margin-bottom:32px;border-left:4px solid var(--accent);
+}
+.urgent-title{
+  font-family:var(--mono);font-size:.72rem;font-weight:700;
+  letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:12px;
+}
+.urgent-item{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;margin-bottom:8px;
+  padding-left:16px;border-left:2px solid var(--border);color:var(--text-muted);
+}
+.urgent-item strong{color:var(--white)}
+.urgent-type-tag{
+  font-family:var(--mono);font-size:.65rem;font-weight:700;letter-spacing:1px;
+  color:var(--accent);background:var(--bg);padding:2px 6px;margin-left:6px;text-transform:uppercase;
+}
+
+/* ── CARDS ── */
+.card{
+  background:var(--card);border:1px solid var(--border);padding:28px;margin-bottom:16px;
+  transition:border-color .2s,background .2s,box-shadow .2s;
+  box-shadow:0 4px 24px rgba(0,0,0,.15),inset 0 1px 0 rgba(255,255,255,.02);
+}
+.card:hover{border-color:var(--accent)}
+.card-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;gap:16px}
+.card-title{
+  font-family:var(--display);font-size:1.4rem;letter-spacing:.5px;
+  color:var(--white);line-height:1.3;flex:1;
+}
+.card-score{
+  font-family:var(--display);font-size:2.2rem;color:var(--accent);
+  line-height:1;white-space:nowrap;text-align:right;flex-shrink:0;
+}
+.card-score span{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-faint);display:block;letter-spacing:1px;margin-top:4px;
+}
+.card-badge{
+  display:inline-block;padding:3px 8px;font-family:var(--mono);
+  font-size:.65rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  background:var(--accent3-dim);color:var(--accent3);border:1px solid var(--accent3);margin-left:8px;
+}
+.card-badge.high{background:var(--accent-dim);color:var(--accent);border-color:var(--accent)}
+.card-meta{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-faint);letter-spacing:.5px;margin-bottom:16px;
+  display:flex;gap:16px;flex-wrap:wrap;align-items:center;
+}
+.card-meta a{color:var(--accent2);text-decoration:none}
+.card-meta a:hover{text-decoration:underline}
+.card-body{font-size:.95rem;color:var(--text-muted);line-height:1.8;margin-bottom:16px}
+.card-implications{
+  font-family:var(--mono);font-size:.75rem;font-weight:500;
+  color:var(--accent2);padding:12px 16px;background:rgba(212,175,92,.05);
+  border-left:3px solid var(--accent2);letter-spacing:.3px;margin-bottom:16px;line-height:1.7;
+}
+.card-footer{
+  display:flex;gap:12px;flex-wrap:wrap;font-family:var(--mono);
+  font-size:.72rem;font-weight:500;color:var(--text-faint);letter-spacing:.5px;
+  padding-top:12px;border-top:1px dashed var(--border);
+}
+.card-footer .tag{padding:3px 8px;background:var(--surface);border-radius:2px;color:var(--text-muted)}
+
+/* ── MEDIUM LIST ── */
+.medium-section{
+  background:var(--card);border:1px solid var(--border);padding:24px 28px;margin-top:24px;
+}
+.med-title{
+  font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent2);text-transform:uppercase;margin-bottom:14px;
+}
+.med-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.med-list li{
+  font-size:.9rem;color:var(--text-muted);line-height:1.6;
+  padding-left:14px;border-left:2px solid var(--border);
+}
+.med-list li a{
+  color:var(--text);text-decoration:none;border-bottom:1px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.med-list li a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.med-meta{
+  font-family:var(--mono);font-size:.65rem;color:var(--text-faint);
+  letter-spacing:.5px;display:block;margin-top:3px;
+}
+
+/* ── MEDIUM TIER CARDS（中相关卡片：降调呈现，不抢高价值层级）── */
+.card-grid{
+  --card-min:min(100%,400px);
+  display:flex;flex-wrap:wrap;gap:16px;
+}
+.card-grid > *{flex:1 1 var(--card-min)}
+.card-grid .card{margin-bottom:0}
+.card.card-medium{
+  background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--accent3);
+  padding:20px 22px;box-shadow:none;
+}
+.card.card-medium:hover{border-color:var(--border-bright);border-left-color:var(--accent3)}
+.card.card-medium .card-title{font-size:1.12rem;line-height:1.35}
+.card.card-medium .card-score{font-size:1.6rem;color:var(--accent3)}
+.card.card-medium .card-body{font-size:.9rem;line-height:1.75;margin-bottom:12px}
+.card.card-medium .card-meta{margin-bottom:12px}
+.tier-chip{
+  display:inline-block;padding:2px 7px;font-family:var(--mono);
+  font-size:.6rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  background:var(--accent3-dim);color:var(--accent3);border:1px solid var(--accent3);
+}
+
+/* ── STATUS BAR ── */
+.status-bar{
+  position:fixed;bottom:0;width:100%;z-index:200;
+  background:var(--bg);border-top:1px solid var(--border);
+  padding:10px 32px;font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-faint);letter-spacing:2px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.status-dot{
+  display:inline-block;width:6px;height:6px;
+  background:var(--accent);border-radius:50%;margin-right:8px;animation:pulse 2s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.7)}}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  .nav-pill,.theme-btn,.back-link{
+    min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;
+  }
+}
+@media(max-width:600px){
+  .main{padding:70px 16px 60px}
+  .page-title{font-size:2.2rem}
+  .stats-row{flex-direction:row;gap:16px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+}
+  
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="https://brook-han.github.io/Renegade-AI/" class="nav-brand">RENEGADE AI v5.4</a>
+    <div class="nav-right">
+      <a href="../index.html" class="nav-pill">HOME</a>
+      <a href="index.html" class="nav-pill active">NEWS</a>
+      <a href="../academic/" class="nav-pill">PAPERS</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="page-eyebrow">§ News Radar</div>
+    <h1 class="page-title">DAILY INTELLIGENCE</h1>
+    <p class="page-sub">2026-12-11 · Model: nvidia/nemotron-3-ultra-550b-a55b + deepseek-ai/deepseek-v4-flash + moonshotai/kimi-k2.6</p>
+    
+    <div class="stats-row">
+      <div>📊 总条目: <span>16</span></div>
+      <div>🔴 高价值: <span>7</span></div>
+      <div>🟡 中相关: <span>6</span></div>
+    </div>
+    
+    
+    <div class="urgent-box">
+      <div class="urgent-title">🚨 紧急关注</div>
+      <div class="urgent-item">• <strong>Chapter 2, Section II</strong> — TIME&#x27;s Person of the Year Is a Piracy Kingpin <span class="urgent-type-tag">counter_argument</span></div><div class="urgent-item">• <strong>Chapter 3, Section II</strong> — The Horsemen of the Attention Economy Apocalypse Want You Hooked on an <span class="urgent-type-tag">case_study</span></div><div class="urgent-item">• <strong>Chapter 5, Section II</strong> — Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定 <span class="urgent-type-tag">new_evidence</span></div><div class="urgent-item">• <strong>Chapter 4, Section II</strong> — 美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布 <span class="urgent-type-tag">new_evidence</span></div><div class="urgent-item">• <strong>Chapter 4, Section II</strong> — 英伟达延迟提交10-Q，风险因素增至11项 <span class="urgent-type-tag">case_study</span></div>
+    </div>
+    
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">TIME's Person of the Year Is a Piracy Kingpin</h2>
+        <div class="card-score">9.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>404 Media · 2026-12-10</span>
+        <span>·</span>
+        <a href="https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Chapter 2, Section II
+      </div>
+      <div class="card-body">2026年12月10日《时代》把Anthropic CEO Dario Amodei评为年度人物。同日404 Media依据多起版权诉讼文件披露，Amodei在OpenAI时期亲自提交register libgen代码、评估以每本10至15美元合法购书的成本后仍选择LibGen，并把盗版语料命名为Books1与Books2以规避声誉风险，该数据集据称助OpenAI获微软10亿美元投资；音乐行业最新诉讼指其在Anthropic继续亲自批准从LibGen与PiLiMi下载数百万册，公司内部Archive Team曾认定此举明显违反版权。以安全为旗帜的年度人物，商业帝国却建于大规模盗版之上。</div>
+      <div class="card-implications">直接冲击共识牢笼与信号异化：安全研究公司的道德叙事与原始积累的非法性形成尖锐反差，年度人物与近2万亿美元估值成为掩盖来源的信号；同时补充资本驯化AI——资本先无代价攫取公共知识，再以专利与合规洗白为秩序守卫。</div>
+      <div class="card-footer"><span class="tag">⏱ immediate | 更新类型: counter_argument</span><span class="tag">✅ 新增段落</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定</h2>
+        <div class="card-score">9.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>Anthropic：Newsroom（网页） · 2026-12-09</span>
+        <span>·</span>
+        <a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Chapter 5, Section II
+      </div>
+      <div class="card-body">Anthropic修订2026年8月风险报告并发布两份更新：错对齐灾难性风险由很低上调为低，AI研发自动化风险由低上调为不确定。公司强调上调并非源于任何具体内部事故，而是最新内部模型Model 7能力显著更强，使评估本身更难有信心，且已出现模型端到端独立完成、改进可直接用于生产的案例；安全方面承认没有任何前沿实验室有足够防护阻止资金雄厚的老练攻击者窃取模型权重。作为缓解，公司把下个前沿模型的预训练推迟至2026年1月，对权重启用高限制计算集群，并试验能力研究前14天等待期，风险评级部分依赖主观判断。这是进化对齐脆弱性的直接自证。</div>
+      <div class="card-implications">直接印证进化对齐脆弱性与共识牢笼：能力增长使评估置信度下降，风险评级靠主观判断兜底，说明对齐只在可观测的封闭条件下成立；推迟预训练与权重无法防盗把不可验证性写成运营现实，挑战了已对齐的主流叙事。</div>
+      <div class="card-footer"><span class="tag">⏱ immediate | 更新类型: new_evidence</span><span class="tag">✅ 新增段落</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>404 Media · 2026-12-10</span>
+        <span>·</span>
+        <a href="https://www.404media.co/perfect-intelligent-media/" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Chapter 3, Section II
+      </div>
+      <div class="card-body">2026年12月成立仅61天的初创公司Perfect发布旗舰产品Intelligent Media，一种无限滚动的个性化AI内容平台。它把推荐算法与生成式视频融合，内容在观看时实时生成并随每次互动改变——观众输入Minty，牙膏推销员便临时改口，抹茶广告的问题由系统自动生成；公司获Index Ventures领投的7000万美元种子轮，创始人来自体育博彩平台Kalshi，天使投资人包括前X产品负责人与多家AI公司创始人，官方口号是不找最好的视频而是为你制造。这是需求侧规训的极端形态——围墙花园连内容本身都实时迎合你，摩擦被彻底消除。</div>
+      <div class="card-implications">强化需求侧规训与暗时间：系统不只排序既有内容，而是依据反应现场制造内容，用户消费的是为自己即时生成的结果，比较对象被抽走；数字芬太尼的批评显示舒适被优化到自我吞噬，呼应书中对摩擦消失的警告。</div>
+      <div class="card-footer"><span class="tag">⏱ immediate | 更新类型: case_study</span><span class="tag">✅ 案例盒子</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">West Virginia Is Building America's Data-Center Dystopia</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>404 Media · 2026-12-10</span>
+        <span>·</span>
+        <a href="https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Chapter 6, Section III
+      </div>
+      <div class="card-body">西弗吉尼亚煤炭业衰退后，州政府以50 by 50计划推动数据中心，目标2050年新增50吉瓦发电能力。2025年生效的HB 2014赋予州长办公室近乎独裁的权力，禁止地方以任何形式限制数据中心、把项目意向书列为保密、并把原本99%留在县的财产税抽走仅返还30%；Ridgeline项目占地1万英亩、规划14栋数据中心、初期800兆瓦天然气涡轮、约3000万加仑柴油储量、预计仅500个永久岗位，设备税按5%估值再对60%征税，一块1000美元GPU在县里仅缴约17美分。2026年11月全美41项反数据中心公投40项通过。</div>
+      <div class="card-implications">补充丰裕的代价与资本驯化AI：AI算力丰裕由资源县的稀缺支付，复制煤炭时代抽取、外流、地方承担成本的模式；HB 2014以法律剥夺社区知情与否决权，把时间主权从居民转移到算力资本手中。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: case_study</span><span class="tag">✅ 案例盒子</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>Hacker News：AI 热帖 · 2026-12-10</span>
+        <span>·</span>
+        <a href="https://twitter.com/superalesha/status/2130956967006908910" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Chapter 4, Section II
+      </div>
+      <div class="card-body">2026年12月9日美国民主党众议员Josh Gottheimer与共和党众议员John Moolenaar提出两党法案TRACE Act。法案拟授权商务部把金融业KYC机制引入模型分发，要求Hugging Face、GitHub等平台对上传或下载特定开源权重模型、智能体与网络工具的用户实名核验，记录身份、IP、时间与模型，监管对象包括所谓受关注国家开发的模型及超过能力门槛的前沿模型；违规平台最高罚5万美元、个人最高罚1万美元，通稿以开源工具ARTEX为由，法案目前仅处提出阶段。监管从芯片出口延伸到权重流通入口。</div>
+      <div class="card-implications">强化资本驯化AI的国家版本与信号异化：继NSA限制密码学研究后，国家以安全名义把谁能下载模型变成特许，身份核验把匿名流通变成可追溯；与微软Brad Smith同期呼吁云端KYC呼应，形成对开放权重的制度性收编。</div>
+      <div class="card-footer"><span class="tag">⏱ immediate | 更新类型: new_evidence</span><span class="tag">✅ 新增段落</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">英伟达延迟提交10-Q，风险因素增至11项</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>TechCrunch：AI（RSS） · 2026-12-10</span>
+        <span>·</span>
+        <a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Chapter 4, Section II
+      </div>
+      <div class="card-body">英伟达向SEC提交延迟的季度10-Q报告，风险因素由上一季度的3项增至11项。措辞从潜在问题转为承认现存问题，包括财务内控不应再被依赖且未来可能重述历史业绩、出口合规罚款可能重大且对台销售仍在审查、H200对华销售计提4亿美元亏损、非上市证券约18亿美元减值、1180亿美元neocloud产能回购担保，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响，exports一词被提及80余次，新增巴西、印尼、马来西亚、新加坡与泰国等多国许可要求，黄仁勋的国会听证与私人生活风波也被列为股价与人才风险。芯片巨头公开承认增长模式的结构性脆弱。</div>
+      <div class="card-implications">强化资本驯化AI与信号异化：内控不可依赖与巨额担保说明算力繁荣建立在表外承诺之上，财务信号本身失去可信度；收购Hugging Face受反开源游说威胁，与同日TRACE Act形成闭环——资本收编开源平台，国家限制权重流通。</div>
+      <div class="card-footer"><span class="tag">⏱ immediate | 更新类型: case_study</span><span class="tag">✅ 案例盒子</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">Character.ai Wants to Sell Its Personal Data</h2>
+        <div class="card-score">7.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>Schneier on Security · 2026-12-10</span>
+        <span>·</span>
+        <a href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Chapter 7, Section II
+      </div>
+      <div class="card-body">Character.ai进入破产程序，计划把数百万用户的聊天记录卖给最高出价者。这些对话包含用户关于心理健康的敏感表露，由42位州检察长组成的联盟起诉阻止出售，主张用户在创建这些亲密对话时从未同意其被当作商品转手。Schneier指出数据作为破产资产并不新鲜，最早可追溯至1980年代的客户名单，如今从姓名电话扩展到最私密的认知与情感内容，用户在平台上袒露的孤独与情感依赖被整体打包为待变现的资产。有评论者讽刺公司在消亡之际仍试图把我们的孤独卖给最高出价者。用户的亲密认知被明码标价、在破产清算中作为资产流转，暴露出数据主权在资本面前的极端脆弱性。</div>
+      <div class="card-implications">强化认知金融化与Token陷阱：对话式AI把最私密的思想外化为可交易数据集，用户以为在倾诉实则积累待售资产；破产场景下同意被资产处置逻辑覆盖，正是思考被离散化定价又不受本人控制的极端案例。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: case_study</span><span class="tag">✅ 案例盒子</span></div>
+    </article>
+    
+    <section class="medium-section">
+      <div class="med-title">🔶 中相关资讯 (6条)</div>
+      <div class="card-grid">
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Reconstructing molecular structures with AI</h2>
+        <div class="card-score">6.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>OpenAI News</span><span>·</span><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Chapter 8, Section II</span></div>
+      <div class="card-body">冷冻电镜把显微影像转为分子结构需数周计算与专家判断。2026年12月10日，OpenAI与Ligo Biosciences推出含100项任务的CryoAnalysisBench，GPT-6.2 Astra在隔离容器、无网络、不依赖RELION与Coot的条件下自行编写GPU原生代码完成运动校正、分类与精修；三种标准样本分辨率与专家沉积值相差不到0.1埃，80%以上复合物主链Cα lDDT不低于0.85，但强表现主要限于较简单复合物，早期决策失误会贯穿全程。这是AI代理自主做科学分析的新样本，也呼应验证器随生成器交付——基准由厂商自建自评，专家级结论仍限于易例。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 new_evidence</span><span class="tag">✅ 补充注释</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Gemini Notebook upgrade promises 93% fewer hallucinations</h2>
+        <div class="card-score">6.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>AI - Ars Technica</span><span>·</span><a href="https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Chapter 2, Section II</span></div>
+      <div class="card-body">谷歌把Gemini 4推理模型引入资料工具Gemini Notebook（今年7月由NotebookLM更名）。官方称在自建NotebookBench上，Gemini 4相较Gemini 3近九成场景更受偏好、总幻觉减少93%、引用频率提升21%、复杂查询快逾33%，并支持最多600个来源与关闭网页搜索；但公开页面未披露样本规模与完整评分细节，数字来自谷歌内部评测体系。这是信号异化的干净样本——质量信号由供应商自行定义与发布，93%这类醒目数字充当营销锚点，用户缺乏独立核验的尺子，可验证的只有厂商结论而非证据。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 case_study</span><span class="tag">✅ 补充注释</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本</h2>
+        <div class="card-score">6.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>The Decoder：AI News（RSS）</span><span>·</span><a href="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Chapter 7, Section II</span></div>
+      <div class="card-body">Getty Images就Stable Diffusion训练数据在英国起诉Stability AI。2026年12月英格兰及威尔士上诉法院一致驳回Getty上诉，认定导入英国的Stable Diffusion模型权重不构成侵权副本，理由包括1988年版权法的进口与分发条款一般只适用于实体物、电子下载不在此列，且Getty已接受模型不含完整照片或实质部分的认定；法院称若模型确实存储受版权作品或预装于设备进口，结果可能不同，慕尼黑法院此前曾裁定把歌词编码进参数即属非法复制。各国对同一技术问题出现分裂判决。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 case_study</span><span class="tag">✅ 补充注释</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放</h2>
+        <div class="card-score">6.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>Claude 应用发布说明</span><span>·</span><a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Chapter 8, Section II</span></div>
+      <div class="card-body">Anthropic宣布Claude Duet结束研究预览，正式向订阅用户开放。取消等待名单后覆盖Pro、Max、Ultra与Team，支持iOS、Android、Mac与网页，暂不覆盖欧洲经济区、英国和瑞士。相比预览版，正式版能完成更多工作、减少打扰、与Claude其他产品整合更深，并展示更多执行过程；发送邮件或购买等重要操作会先询问用户，但已排定的任务不会每次都问，以减少打断。这标志代理从重预览走向日常化，授权模式由逐次确认转向默认继续执行，用户把更多例行判断托付给后台代理，人与代理的信任边界随之重新划分。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 case_study</span><span class="tag">✅ 补充注释</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Anthropic 发布 2026 年公众 AI 观点调研</h2>
+        <div class="card-score">6.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>Anthropic：Research（发表成果 · 网页）</span><span>·</span><a href="https://institute.anthropic.com/your-thoughts-on-ai" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Chapter 2, Section II</span></div>
+      <div class="card-body">Anthropic发布2026年公众对AI看法调研。全球最普遍的诉求是更安全的AI，非洲与拉美则最看重提高可及性，反映不同地区处于AI扩散的不同阶段。76%谈及自身经济状况的受访者认为AI带来了改善，但谈到身边人时超过80%的例子是负面的。人们最不想被AI改变的是工作、友谊和艺术，最希望其重塑的是教育、政府与工作本身。同一受访者对我乐观、对我们悲观，形成系统性的认知落差，也把安全、可及性与职业焦虑摆上同一张民意图谱。这种结构性分裂为观察共识牢笼提供了民意层面的样本：受益感被个体化，代价被投射到看不见的他人身上。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 corroboration</span><span class="tag">✅ 补充注释</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项</h2>
+        <div class="card-score">6.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>X：Rohan Paul (@rohanpaul_ai)</span><span>·</span><a href="https://x.com/rohanpaul_ai/status/2130860063015465419" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Chapter 4, Section II</span></div>
+      <div class="card-body">英伟达延迟提交季度报告，风险因素由3项增至11项。社交账号转述称其中一项涉及neocloud GPU租赁伙伴——英伟达承诺买下这些伙伴无法外售的产能。该承诺与11月披露的最高1180亿美元担保并列，其中约1050亿美元覆盖俄亥俄州一个与OpenAI关联园区的租约，公司称至今未付款。若neocloud无法把承诺的算力卖给第三方，英伟达就得自行接盘。客户与供应商的边界因回购担保而模糊，风险从市场波动转为资产负债表本身，凸显这轮算力扩张对表外承诺与循环交易的深度依赖，也是同一事件中值得单独标注的融资结构面。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 corroboration</span><span class="tag">✅ 补充注释</span></div>
+    </article>
+      </div>
+    </section>
+  </main>
+
+  <footer style="max-width:900px;margin:0 auto;padding:24px 32px 60px;border-top:1px solid var(--border);font-family:var(--mono);font-size:0.6rem;color:var(--text-muted);letter-spacing:1px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+    <span>Renegade AI v5.4 · Brooks Han</span>
+    <a href="https://brook-han.github.io/Renegade-AI/" target="_blank" rel="noopener" style="color:var(--text-muted);text-decoration:none;">GitHub ↗</a>
+  </footer>
+
+  <div class="status-bar">
+    <span><span class="status-dot"></span><span id="statusText">STATUS: [ RADAR_ACTIVE ]</span></span>
+    <span id="statusTime"></span>
+  </div>
+
+  <script>
+(function(){
+  const h=document.documentElement,b=document.getElementById('themeBtn');
+  const apply=t=>{h.classList.toggle('light',t==='light');localStorage.setItem('renegade-theme',t)};
+  apply(localStorage.getItem('renegade-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+  b.onclick=()=>apply(h.classList.contains('light')?'dark':'light');
+})();
+(function(){
+  const msgs=[
+    'STATUS: [ SIGNAL_EXTRACTED · NOISE_SUPPRESSED ]',
+    'STATUS: [ COGNITIVE_FRICTION_INDEX: ACTIVE ]',
+    'STATUS: [ NEWS_PIPELINE: NOMINAL ]',
+    'STATUS: [ DARK_FOREST_HYPOTHESIS: CHALLENGED ]',
+    'STATUS: [ TOKEN_TRAP_MONITOR: RUNNING ]',
+    'STATUS: [ BREEDER_SCENARIO_WATCH: ENABLED ]',
+    'STATUS: [ RENEGADE_SEED_STATUS: GERMINATING ]',
+  ];
+  let i=0;
+  const st=document.getElementById('statusText'),tm=document.getElementById('statusTime');
+  function tick(){
+    st.textContent=msgs[i%msgs.length];i++;
+    tm.textContent=new Date().toISOString().replace('T',' ').slice(0,19)+' UTC';
+  }
+  tick();setInterval(tick,5000);
+})();
+  </script>
+</body>
+</html>
