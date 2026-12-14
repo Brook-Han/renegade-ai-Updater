@@ -1,161 +1,150 @@
 {
-  "timestamp": 1796648378.5474365,
+  "timestamp": 1797274436.008713,
   "source": "arxiv",
   "query": "token pricing AI inference cost",
   "results": [
     {
-      "id": "http://arxiv.org/abs/2612.07985v1",
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
-      "published": "2026-12-04T18:59:58+00:00",
-      "url": "https://arxiv.org/pdf/2612.07985v1",
+      "id": "http://arxiv.org/abs/2612.19038v1",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+      "published": "2026-12-11T18:59:59+00:00",
+      "url": "https://arxiv.org/pdf/2612.19038v1",
       "authors": [
-        "Dingxi Zhang",
-        "Alexey Gavryushin",
-        "Bernt Schiele",
-        "Marc Pollefeys",
-        "Haofei Xu"
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao",
+        "Luofei Tan",
+        "Xin Zhou",
+        "Xianjin Wu",
+        "Yiran Guan",
+        "Xiang Bai"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07984v1",
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
-      "published": "2026-12-04T18:59:56+00:00",
-      "url": "https://arxiv.org/pdf/2612.07984v1",
+      "id": "http://arxiv.org/abs/2612.19034v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+      "published": "2026-12-11T18:59:41+00:00",
+      "url": "https://arxiv.org/pdf/2612.19034v1",
       "authors": [
-        "George Stoica",
-        "Yashas Samaga",
-        "Ali Farhadi",
-        "Ranjay Krishna",
-        "Judy Hoffman"
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07983v1",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
-      "published": "2026-12-04T18:59:52+00:00",
-      "url": "https://arxiv.org/pdf/2612.07983v1",
+      "id": "http://arxiv.org/abs/2612.19031v1",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.",
+      "published": "2026-12-11T18:59:07+00:00",
+      "url": "https://arxiv.org/pdf/2612.19031v1",
       "authors": [
-        "Jaehyeok Kim",
-        "Dan Xu"
+        "Yining Yuan",
+        "Weiru Liu",
+        "Nirav Ajmeri"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07982v1",
-      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
-      "summary": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potentials and trajectories that adiabatically track the effective-potential minimum, the balance between the bare potential and the neutrino coupling bounds the scalar energy density in terms of the neutrino stress-energy trace. Combining this with the effective field theory (EFT) restriction on the coupling yields an estimated upper bound on the peak EDE fraction of order $10^{-2}$ for a benchmark interacting-neutrino mass of $0.5\\,\\mathrm{eV}$, which is below the $f_{\\rm EDE}\\sim0.1$ typically required to appreciably alleviate the Hubble tension. We test this prediction numerically using background-level Monte Carlo Markov Chain (MCMC) analyses for quartic and axion-like potentials, supplemented by background evolution calculations for a sextic potential. The numerical results favor small EDE fractions for the representative models considered, with the inferred Hubble constant remaining close to its $Λ$CDM value. Our results therefore place significant constraints on these realizations of neutrino-assisted EDE, while leaving open the possibility of more general potentials and dynamical trajectories.",
-      "published": "2026-12-04T18:59:47+00:00",
-      "url": "https://arxiv.org/pdf/2612.07982v1",
+      "id": "http://arxiv.org/abs/2612.19029v1",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
+      "published": "2026-12-11T18:59:04+00:00",
+      "url": "https://arxiv.org/pdf/2612.19029v1",
       "authors": [
-        "Mary Gerhardinger",
-        "Tanvi Karwal",
-        "Justin Khoury",
-        "Meng-Xiang Lin",
-        "Jeremy Sakstein",
-        "Mark Trodden"
+        "Daniel Sanchez",
+        "Tolga Birdal",
+        "Stefanos Zafeiriou",
+        "Simone Foti",
+        "Massimiliano Esposito"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07972v1",
-      "title": "Geometric Graph Editing on the Line with Prescribed Proximity Counts",
-      "summary": "We study the minimum number of point insertions and deletions needed to realize prescribed geometric pair counts. On the line, for a fixed number of statistics specified by a fixed number of rational affine comparisons, we compute every profile attainable within edit budget $B$, with optimal costs and rational witnesses, in $2^{O(B)}\\mathrm{poly}(n,L)$ time. Insertions may be arbitrary real points. Our geometric ingredient is a universal finite sample, constructed by decomposing tight affine bases into anchored trees and cycles; a common interval contraction then permits exact signed-count optimization. This tractability has two independent limits: even one closed unit-proximity count is W[1]-hard by $B$ in the plane, and an input number of distance scales makes the line problem W[1]-complete jointly in the budget and number of scales. Even with four-point components, multiscale editing is strongly NP-complete and admits no PTAS unless P = NP. In contrast, for one radius on the line we give an exact-target EPTAS and establish polynomial reductions linking exact editing to prescribed-cardinality induced-edge selection and unit-interval MaxCut. The algorithm also enables exact sampling from a differentially private distribution over multiscale profiles without a public bound on dataset size.",
-      "published": "2026-12-04T18:57:09+00:00",
-      "url": "https://arxiv.org/pdf/2612.07972v1",
+      "id": "http://arxiv.org/abs/2612.19028v1",
+      "title": "Nonlinear Relaxation Clocks and the Mpemba Effect",
+      "summary": "The Mpemba effect, in which a system prepared farther from its steady state relaxes toward it faster than one prepared closer, has emerged as a ubiquitous feature of anomalous relaxation. Many systems of interest are nonlinear, yet an exact theory of the effect has so far been available only for linear dynamics. Here we derive an exact necessary-and-sufficient criterion for the thermomajorization Mpemba effect in fully nonlinear master equations, for relaxation to equilibrium and nonequilibrium steady states alike, subsuming known criteria as limiting cases. The criterion reveals a competition between two relaxation features: a nonlinear clock and phase assigned to each preparation by a Koopman eigenfunction, and a geometric cost set by the steady state and the orientation of its slowest relaxation mode. This competition determines whether the initial ordering is reversed simultaneously in every monotone. For driven spiral steady states, the rotating phase gives rise to recurrent Mpemba windows with no equilibrium counterpart. An exactly solvable chemical reaction network shows how catalyst memory produces nonequilibrium Mpemba effects that linear theory misses.",
+      "published": "2026-12-11T18:59:03+00:00",
+      "url": "https://arxiv.org/pdf/2612.19028v1",
       "authors": [
-        "Bodhayan Roy",
-        "Vorapong Suppakitpaisarn"
+        "Jonas Berx",
+        "Tan Van Vu",
+        "Carlos E. Fiore"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07969v1",
-      "title": "Implications of Gaia DR4 proper motions for the Dynamics of the Local Group",
-      "summary": "For the past two decades, measurements of the proper motion of the Andromeda galaxy (M31) have constrained its velocity relative to the Milky Way (MW) and informed reconstructions of the formation and the future fate of the Local Group. At their central values, the fiducial proper motions from the fourth Gaia data release (DR4) imply a transverse speed of 188 km/s and a total speed of 219 km/s for M31 relative to the MW disc. Here, we consider their consequences for Local Group dynamics. Applying a correction for the reflex motion of the MW disc relative to the outer halo and propagating the observational uncertainties, we derive a Local Group mass of $1.3\\times10^{13}\\,M_\\odot$ from the classical Timing Argument and a median minimum mass of $5.9\\times10^{12}\\,M_\\odot$ for a bound MW--M31 orbit, both significantly higher than the total Local Group mass inferred from individual measurements. We also report a significantly increased scatter in the local Hubble flow, a preference for an inverted MW--M31 mass ratio, and an inconsistency between the mass inferred from the local Hubble flow and the dynamical mass. We conclude that, unless the fiducial DR4 proper motions for M31 contain substantial errors, we are required to revisit fundamental assumptions about the mass and the dynamics of the Local Group in the standard cosmological paradigm.",
-      "published": "2026-12-04T18:56:13+00:00",
-      "url": "https://arxiv.org/pdf/2612.07969v1",
+      "id": "http://arxiv.org/abs/2612.19027v1",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+      "published": "2026-12-11T18:58:56+00:00",
+      "url": "https://arxiv.org/pdf/2612.19027v1",
       "authors": [
-        "Till Sawala",
-        "Jenni Jenni Häkkinen",
-        "Kaneli Kivekäs"
+        "Jenny Kunz"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07965v1",
-      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
-      "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
-      "published": "2026-12-04T18:55:48+00:00",
-      "url": "https://arxiv.org/pdf/2612.07965v1",
+      "id": "http://arxiv.org/abs/2612.19022v1",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
+      "published": "2026-12-11T18:57:36+00:00",
+      "url": "https://arxiv.org/pdf/2612.19022v1",
       "authors": [
-        "Myron Theocharakis",
-        "Hannah Lange",
-        "Tizian Blatz",
-        "Annabelle Bohrdt"
+        "Guoyue Xu",
+        "Renzheng Zhang",
+        "Yuhan Liu",
+        "Sobin Alosious",
+        "Mengzhao Jia",
+        "Zehong Wang",
+        "Qian Ouyang",
+        "Yanfang Ye",
+        "Meng Jiang",
+        "Tengfei Luo"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07960v1",
-      "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
-      "summary": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput, but the memory required to sustain many simultaneous searches can limit efficient use of the hardware. Here we introduce Shoal, a Python docking engine with OpenCL and CUDA backends that combines rapid pose exploration with low GPU memory use. Cooperating GPU threads refine each candidate pose with an adaptive gradient-based optimizer, using the Vina scoring function by default. Promising, geometrically distinct poses seed subsequent search rounds, while reusable receptor interaction maps and small active ligand batches limit GPU memory use. Across 102 DUD-E targets, Shoal showed mean early enrichment similar to Uni-Dock detailed, with comparable top-ranked pose recovery on CASF-2016 and Astex. In separate screening benchmarks, configurations optimized for throughput processed 5.3 to 10.1 times as many ligands per second as Uni-Dock fast, the fastest baseline at the tested settings, across three GPU models. On a single NVIDIA RTX 4090, the CUDA backend reached 463 ligands per second. Shoal also supports flexible docking by jointly optimizing ligand poses and selected receptor side chains, improving Vina-score optimization relative to QuickVina in the tested Abl1 and CDK2 systems at high receptor flexibility. Together, these results show how coordinated search and GPU execution can reduce the computational resources required for docking, creating opportunities to screen larger compound libraries and explore additional receptor conformations within a fixed computational budget.",
-      "published": "2026-12-04T18:51:28+00:00",
-      "url": "https://arxiv.org/pdf/2612.07960v1",
+      "id": "http://arxiv.org/abs/2612.19018v1",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+      "published": "2026-12-11T18:56:09+00:00",
+      "url": "https://arxiv.org/pdf/2612.19018v1",
       "authors": [
-        "AkshatKumar Nigam",
-        "Jeffry Setiadi",
-        "Christoph Gorgulla"
+        "João Viterbo Vieira",
+        "José P. Carvalho",
+        "A. Pedro Aguiar"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07946v1",
-      "title": "Invariant subspaces for operators with compact imaginary part",
-      "summary": "In this work we study the existence of non-trivial closed invariant subspaces for bounded linear operators with positive compact imaginary part in complex, infinite-dimensional separable Hilbert spaces encompassing, as particular instances, previous results of Foiaş, Hamid, Onica, and Pearcy \\cite{hamidonica}. Our approach builds on the Aronszajn and Smith invariant subspace procedure for quasitriangular operators while exploiting properties of hyponormal operators that naturally arise in the proof. Given a bounded linear operator $T$, we consider the class $$ \\mathcal{S}_T=\\{Q\\in\\mathcal{L}(\\mathcal{H}):(I-Q)TQ\\text{ is self-adjoint}\\}, $$ introduced in this framework by the authors in \\cite{clemgallard} and prove that $T$ admits a non-trivial closed invariant subspace whenever there exists a positive contraction $Q\\in\\mathcal{S}_T$ such that either the spectrum of $Q$ has zero density or $Q$ is a trace-class perturbation of a diagonal operator, analyzing, further, those $Q$'s with disconnected spectrum. As an application, we address a question posed by Foiaş, Hamid, Onica and Pearcy \\cite{hamidonica} when the real part of $T$ is diagonalizable, showing that, the existence of non-trivial closed invariant subspaces is characterized by the existence of a positive contraction satisfying a simple operator inequality, which, by means of Douglas theorem, singles out a factorization relation.",
-      "published": "2026-12-04T18:42:24+00:00",
-      "url": "https://arxiv.org/pdf/2612.07946v1",
+      "id": "http://arxiv.org/abs/2612.19017v1",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+      "published": "2026-12-11T18:56:07+00:00",
+      "url": "https://arxiv.org/pdf/2612.19017v1",
       "authors": [
-        "Norberto Clemente",
-        "Eva A. Gallardo-Gutiérrez"
+        "Sabrina Reguyal",
+        "Noah D. Goodman"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07943v1",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
-      "published": "2026-12-04T18:41:24+00:00",
-      "url": "https://arxiv.org/pdf/2612.07943v1",
+      "id": "http://arxiv.org/abs/2612.19004v1",
+      "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+      "summary": "Structure in the mass distribution of merging binary black holes (BBHs) can shed light on the astrophysical processes that shape the population. While previous studies have reported hints of additional structure beyond the prominent features near $10\\,M_\\odot$ and $30\\,M_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. In this Letter, we analyze the GWTC-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. Despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. Across our analyses, we recover a dip near $13\\,M_\\odot$ and a peak near $20\\,M_\\odot$, each with a posterior probability of at least 92%, with remarkably consistent locations. We find that the power-law prescription of the GWTC-5.0 Default model is not sufficiently flexible to describe these features. We also find support for additional structure near $60\\,M_\\odot$ beyond the steep power-law decline of the Default model, particularly when we model the $\\sim30\\,M_\\odot$ feature parametrically, although the morphology of the $\\sim60\\,M_\\odot$ feature remains uncertain. Taken together, our results show that the GWTC-5.0 dataset is sufficiently informative to make robust, data-driven statements about the structure of the BBH mass distribution and to explore its astrophysical origin. In particular, the additional mass structure in the continuum, together with its broad effective-spin distribution and support for unequal-mass binaries, is consistent with a contribution from hierarchical mergers to the BBH population.",
+      "published": "2026-12-11T18:51:58+00:00",
+      "url": "https://arxiv.org/pdf/2612.19004v1",
       "authors": [
-        "Raphaël Couronné",
-        "Nicolas Berkouk",
-        "Benoît Marion",
-        "Javier Rojas Balderrama",
-        "Aurélien Bellet",
-        "Antoine Boutet",
-        "Patrick Bordes",
-        "Tudor Cebere",
-        "Nicolas Charbonnier",
-        "Mathieu Dagréou",
-        "Thomas Darricau",
-        "Gohar Dashyan",
-        "Romain Darous",
-        "Gaspard Defréville",
-        "Cédric Eichler",
-        "Micha Gorelick",
-        "Corentin Larroche",
-        "Lucas Magnana",
-        "Hugo Mania",
-        "Mohamed Maouche",
-        "Hanene Brachemi Meftah",
-        "César Pichon",
-        "Tom Seimandi",
-        "Lucas Serrano"
+        "Sofia Alvarez-Lopez",
+        "Ivan Juarez Reyes",
+        "Salvatore Vitale",
+        "Ben Farr",
+        "Amanda M. Farah"
       ],
       "source": "arxiv"
     }

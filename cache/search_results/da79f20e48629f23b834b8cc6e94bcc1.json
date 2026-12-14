@@ -1,153 +1,161 @@
 {
-  "timestamp": 1796648311.1730218,
+  "timestamp": 1797274367.399729,
   "source": "arxiv",
   "query": "power concentration AI governance monopoly",
   "results": [
     {
-      "id": "http://arxiv.org/abs/2612.07983v1",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
-      "published": "2026-12-04T18:59:52+00:00",
-      "url": "https://arxiv.org/pdf/2612.07983v1",
+      "id": "http://arxiv.org/abs/2612.19038v1",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+      "published": "2026-12-11T18:59:59+00:00",
+      "url": "https://arxiv.org/pdf/2612.19038v1",
       "authors": [
-        "Jaehyeok Kim",
-        "Dan Xu"
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao",
+        "Luofei Tan",
+        "Xin Zhou",
+        "Xianjin Wu",
+        "Yiran Guan",
+        "Xiang Bai"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07979v1",
-      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
-      "summary": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
-      "published": "2026-12-04T18:59:38+00:00",
-      "url": "https://arxiv.org/pdf/2612.07979v1",
+      "id": "http://arxiv.org/abs/2612.19032v1",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+      "published": "2026-12-11T18:59:17+00:00",
+      "url": "https://arxiv.org/pdf/2612.19032v1",
       "authors": [
-        "Roopshree Banchode",
-        "Swayam Mohta",
-        "Raghunathan Ramakrishnan",
-        "Shampa Raghunathan"
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao",
+        "Heyuan Yao",
+        "Hao Luo",
+        "Zhilong Zhang",
+        "Guanghao Li",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07965v1",
-      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
-      "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
-      "published": "2026-12-04T18:55:48+00:00",
-      "url": "https://arxiv.org/pdf/2612.07965v1",
+      "id": "http://arxiv.org/abs/2612.19030v1",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion.   Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions.   EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.",
+      "published": "2026-12-11T18:59:06+00:00",
+      "url": "https://arxiv.org/pdf/2612.19030v1",
       "authors": [
-        "Myron Theocharakis",
-        "Hannah Lange",
-        "Tizian Blatz",
-        "Annabelle Bohrdt"
+        "Syamantak Kumar",
+        "Brian Jiang",
+        "Noah Golowich",
+        "Purnamrita Sarkar"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07946v1",
-      "title": "Invariant subspaces for operators with compact imaginary part",
-      "summary": "In this work we study the existence of non-trivial closed invariant subspaces for bounded linear operators with positive compact imaginary part in complex, infinite-dimensional separable Hilbert spaces encompassing, as particular instances, previous results of Foiaş, Hamid, Onica, and Pearcy \\cite{hamidonica}. Our approach builds on the Aronszajn and Smith invariant subspace procedure for quasitriangular operators while exploiting properties of hyponormal operators that naturally arise in the proof. Given a bounded linear operator $T$, we consider the class $$ \\mathcal{S}_T=\\{Q\\in\\mathcal{L}(\\mathcal{H}):(I-Q)TQ\\text{ is self-adjoint}\\}, $$ introduced in this framework by the authors in \\cite{clemgallard} and prove that $T$ admits a non-trivial closed invariant subspace whenever there exists a positive contraction $Q\\in\\mathcal{S}_T$ such that either the spectrum of $Q$ has zero density or $Q$ is a trace-class perturbation of a diagonal operator, analyzing, further, those $Q$'s with disconnected spectrum. As an application, we address a question posed by Foiaş, Hamid, Onica and Pearcy \\cite{hamidonica} when the real part of $T$ is diagonalizable, showing that, the existence of non-trivial closed invariant subspaces is characterized by the existence of a positive contraction satisfying a simple operator inequality, which, by means of Douglas theorem, singles out a factorization relation.",
-      "published": "2026-12-04T18:42:24+00:00",
-      "url": "https://arxiv.org/pdf/2612.07946v1",
+      "id": "http://arxiv.org/abs/2612.19029v1",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
+      "published": "2026-12-11T18:59:04+00:00",
+      "url": "https://arxiv.org/pdf/2612.19029v1",
       "authors": [
-        "Norberto Clemente",
-        "Eva A. Gallardo-Gutiérrez"
+        "Daniel Sanchez",
+        "Tolga Birdal",
+        "Stefanos Zafeiriou",
+        "Simone Foti",
+        "Massimiliano Esposito"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07943v1",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
-      "published": "2026-12-04T18:41:24+00:00",
-      "url": "https://arxiv.org/pdf/2612.07943v1",
+      "id": "http://arxiv.org/abs/2612.19019v1",
+      "title": "Intrinsic multiplicity of OB stars from Gaia DR4 epoch astrometry: binary fraction and period distributions across mass and age",
+      "summary": "Binary statistics of massive stars are crucial input for binary evolution theories and population synthesis models. Nevertheless, massive binaries has so far been constrained by small samples, in particular for periods longer than ~100 d. Gaia DR4 epoch astrometry now enables the analysis of a large, homogenous sample in this period range. We aim to constrain the binary fraction and orbital period distribution of OB stars as a function of primary mass and age, using a large homogenous sample characterized by SDSS-V and Gaia DR4. We fit astrometric orbital solutions to the Gaia DR4 epoch astrometry and combine them with masses and ages from an SDSS-V catalogue of OB stars. We derive our four-dimensional selection function by deploying our binary detection and orbital fitting approach on 10^6 simulated binaries covering the parameter space that we investigate. This allows us to constrain the intrinsic binary fraction and orbital parameter distribution as a function of the stellar masses, orbital periods and sample distances. We search for mass and age dependence of the period distributions with a Kuiper test. Within 100 and ~2 000 d, we obtain bias corrected binary fractions of 21.9--25.4% for primary masses between 2.8 and 47 Msun. Our sample contains ~5 500 characterized binaries, substantially extending the number of massive binaries at long periods and complementing spectroscopic samples at shorter periods. When combined with the short period constraints of previous studies, the period distribution is not well described by a single power law over $\\log P \\in [0.15, 3.5]$; an additional exponential cutoff is required. We find a hint of age dependence in the period distribution and binary fraction of our highest mass bin (15--47 Msun), however, no statistically significant dependence on age, neither at 2--6~Myr for the high mass stars nor up to ~400 Myr for the intermediate mass stars.",
+      "published": "2026-12-11T18:56:43+00:00",
+      "url": "https://arxiv.org/pdf/2612.19019v1",
       "authors": [
-        "Raphaël Couronné",
-        "Nicolas Berkouk",
-        "Benoît Marion",
-        "Javier Rojas Balderrama",
-        "Aurélien Bellet",
-        "Antoine Boutet",
-        "Patrick Bordes",
-        "Tudor Cebere",
-        "Nicolas Charbonnier",
-        "Mathieu Dagréou",
-        "Thomas Darricau",
-        "Gohar Dashyan",
-        "Romain Darous",
-        "Gaspard Defréville",
-        "Cédric Eichler",
-        "Micha Gorelick",
-        "Corentin Larroche",
-        "Lucas Magnana",
-        "Hugo Mania",
-        "Mohamed Maouche",
-        "Hanene Brachemi Meftah",
-        "César Pichon",
-        "Tom Seimandi",
-        "Lucas Serrano"
+        "Jasmine Vrancken",
+        "Hugues Sana"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07938v1",
-      "title": "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
-      "summary": "AI systems warn users that they can make mistakes, yet little evidence establishes how the information conveyed by these disclaimers affects reliance on AI advice. In this paper, we ask whether a disclaimer's wording and its first- vs. third-person presentation affect users' agreement with incorrect AI recommendations, and whether disclaimers reduce the shift in users' independent judgment that follows biased AI assistance. We conducted an online experiment (N = 266) in which participants judged equipment-maintenance cases alone, then with a systematically biased AI that displayed a disclaimer, and then alone again, all without corrective feedback. Four disclaimer conditions crossed error rate wording (a numeric error rate of 25% vs. the generic \"can make mistakes\") with presentation (first- vs. third-person), and a fifth condition showed no disclaimer. Participants agreed with 41% of incorrect recommendations in the numeric error-rate conditions, 51% in the generic conditions, and 62% without a disclaimer. Participants shown the numeric error rate also rejected more correct recommendations, and decision accuracy did not differ across conditions. After assistance ended, participants in every condition flagged more machines than they had before assistance, including machines that should have remained in service. No disclaimer condition significantly reduced this post-assistance shift in unaided judgment relative to the no-disclaimer condition. Within the disclaimer conditions, first-person presentation was associated with a larger post-assistance shift toward the AI's bias than third-person presentation. These findings suggest that evaluations of disclaimers should measure decision accuracy and subsequent unaided judgment in addition to agreement with incorrect advice.",
-      "published": "2026-12-04T18:38:51+00:00",
-      "url": "https://arxiv.org/pdf/2612.07938v1",
+      "id": "http://arxiv.org/abs/2612.19017v1",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+      "published": "2026-12-11T18:56:07+00:00",
+      "url": "https://arxiv.org/pdf/2612.19017v1",
       "authors": [
-        "Katherine Zellner",
-        "Oded Nov"
+        "Sabrina Reguyal",
+        "Noah D. Goodman"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07936v1",
-      "title": "Restricted sums in the prime affine plane and rank-two Property D",
-      "summary": "We prove Gao's rank-two Property D conjecture for every $n\\ge2$. A sequence of $4n-4$ elements of $(\\mathbb Z/n\\mathbb Z)^2$ with no $n$-term zero sum consists of four distinct elements, each repeated $n-1$ times. For primes $p\\ge5$, interpolation shows that a $4p-4$-term sequence represents every vector in $\\mathbb F_p^2$ as a $p$-term sum under concentration bounds on points, lines, and unions of two lines.",
-      "published": "2026-12-04T18:35:39+00:00",
-      "url": "https://arxiv.org/pdf/2612.07936v1",
+      "id": "http://arxiv.org/abs/2612.19004v1",
+      "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+      "summary": "Structure in the mass distribution of merging binary black holes (BBHs) can shed light on the astrophysical processes that shape the population. While previous studies have reported hints of additional structure beyond the prominent features near $10\\,M_\\odot$ and $30\\,M_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. In this Letter, we analyze the GWTC-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. Despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. Across our analyses, we recover a dip near $13\\,M_\\odot$ and a peak near $20\\,M_\\odot$, each with a posterior probability of at least 92%, with remarkably consistent locations. We find that the power-law prescription of the GWTC-5.0 Default model is not sufficiently flexible to describe these features. We also find support for additional structure near $60\\,M_\\odot$ beyond the steep power-law decline of the Default model, particularly when we model the $\\sim30\\,M_\\odot$ feature parametrically, although the morphology of the $\\sim60\\,M_\\odot$ feature remains uncertain. Taken together, our results show that the GWTC-5.0 dataset is sufficiently informative to make robust, data-driven statements about the structure of the BBH mass distribution and to explore its astrophysical origin. In particular, the additional mass structure in the continuum, together with its broad effective-spin distribution and support for unequal-mass binaries, is consistent with a contribution from hierarchical mergers to the BBH population.",
+      "published": "2026-12-11T18:51:58+00:00",
+      "url": "https://arxiv.org/pdf/2612.19004v1",
       "authors": [
-        "Mingchang Liu"
+        "Sofia Alvarez-Lopez",
+        "Ivan Juarez Reyes",
+        "Salvatore Vitale",
+        "Ben Farr",
+        "Amanda M. Farah"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07923v1",
-      "title": "An extended 190 kpc HI tail consistent with ram-pressure stripping revealed with MeerKAT and eROSITA observations of Abell 3408",
-      "summary": "Galaxy clusters are laboratories for studying the interplay between the hot intra-cluster medium and the galaxies embedded within it, offering key insights into the environmental processes driving galaxy evolution. We use X-ray and HI spectral line observations of the $z \\sim 0.042$ Abell 3408 galaxy cluster to investigate the influence of the hot X-ray emitting intra-cluster medium on individual cluster members. The X-ray data were obtained with eROSITA during the performance-verification phase, while the HI spectral-line data for 64 galaxies were obtained with MeerKAT. Through detailed imaging and surface brightness analysis, we identify two distinct X-ray emission clumps located in the south-east direction of the cluster, both within the virial radius. Three HI galaxies detected with MeerKAT are found in close proximity of one of these X-ray clumps. Notably, one of the galaxies shows a disturbed HI morphology, including an extended $\\sim 190$ kpc HI tail. We find that the same galaxy is consistent with being ram-pressure stripped. This galaxy also has a prominent X-ray counterpart. Taken together, the asymmetric cluster-scale X-ray emission and its spatial association with HI-disturbed cluster members demonstrate the immense value of combining resolved HI and X-ray observations. Such joint analyses directly connect the dynamical state of the intra-cluster medium to gas removal in individual galaxies. Ultimately, this framework provides a powerful means of investigating how cluster assembly and merger-driven disturbances shape the intra-cluster medium, modulate ram-pressure stripping, and, more broadly, influence the environmental evolution of galaxies.",
-      "published": "2026-12-04T18:27:46+00:00",
-      "url": "https://arxiv.org/pdf/2612.07923v1",
+      "id": "http://arxiv.org/abs/2612.18997v1",
+      "title": "Characterization of the NAPA-p2 Timing Pixel Prototype",
+      "summary": "Future $e^+e^-$ colliders require low-mass tracking detectors and highly granular electromagnetic calorimeters, motivating pixel sensors with fine spatial resolution, low power consumption, and timing capabilities. Monolithic active pixel sensors (MAPS) integrate the sensing volume and front-end electronics in the same CMOS process, enabling thin, finely segmented detectors with a low material budget. Timing information on the $\\mathcal{O}(20~\\mathrm{ns})$ scale can support bunch-crossing association, while finer timing in MAPS remains a forward-looking target. The NAPA (NAnosecond timing Pixel for large Area sensors) program studies compact timing pixel front-ends, targeting $\\mathcal{O}(\\mathrm{ns})$ timing with low-power operation compatible with large-area, air-cooled detectors. This paper presents laboratory measurements of the NAPA-p2 prototype using calibrated internal charge injection and a pulsed 1080 nm laser. At the nominal operating point of $700~\\mathrm{nW}$ per pixel, corresponding to an active analog pixel power density of $112~\\mathrm{mW/cm^2}$, the $24\\times24$ pixel matrix with $25~μ\\mathrm{m}$ pitch has a mean threshold of $112.5~e^-$ with a pixel-to-pixel RMS spread of $3.6~e^-$, and a mean Equivalent Noise Charge (ENC) of $7.7~e^-$ with an RMS spread of $1.2~e^-$. Three front-end power configurations are studied, spanning an active analog power density of 32-224 $\\mathrm{mW/cm^2}$. At an input charge of $550~e^-$, the measured jitter improves from $560~\\mathrm{ps}$ at the lowest power configuration to $280~\\mathrm{ps}$ at the highest, approaching the $240~\\mathrm{ps}$ instrumental timing floor. Together, these measurements quantify the NAPA-p2 power-timing trade-off and establish operating points for future design iterations and test-beam studies.",
+      "published": "2026-12-11T18:48:44+00:00",
+      "url": "https://arxiv.org/pdf/2612.18997v1",
       "authors": [
-        "Xola Ndaliso",
-        "Roger P. Deane",
-        "John P. Hughes",
-        "Ed Elson",
-        "Tariq Blecher"
+        "Christos Bakalis",
+        "James E. Brau",
+        "Szymon Bugiel",
+        "Martin Breidenbach",
+        "Xavier Defay",
+        "Angelo Dragone",
+        "Corentin Lemoine",
+        "Lorenzo Rota",
+        "Walter Snoeys",
+        "Mirella Vassilev",
+        "Caterina Vernieri",
+        "Zhi Zheng"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07922v1",
-      "title": "Operators with compact imaginary part: A step further",
-      "summary": "By studying the properties of the self-adjoint operators obtained through the \\emph{Aronszajn and Smith invariant subspace procedure} for quasitriangular operators, non-trivial closed invariant subspaces for linear bounded operators $T$ on infinite dimensional, separable, complex Hilbert spaces $\\mathcal{H}$ with compact imaginary part $\\text{Im} T$ are studied in the spirit of \\cite{foias} answering, in particular, a question posed by Foiaş, Hamid, Onica and Pearcy regarding the assumption of $\\text{Im} T$ being positive. Moreover, by exhibiting a class of bounded operators with non-zero compact imaginary part, we will show that their approach fails to produce %does not ensure the existence of invariant subspaces in a broader setting, establishing, somehow, a threshold regarding its application. Given a linear bounded operator $T$, we introduce the subclass $$ \\mathcal{S}_T=\\{Q\\in\\mathcal{B}(\\mathcal{H}):\\, (I-Q)TQ \\text{ is self-adjoint} \\}, $$ and show that every non-scalar operator with $\\text{Im} T\\geq 0$ (not necessarily compact) such that there exists a self-adjoint $Q\\in \\mathcal{S}_T$ with eigenvalues in $(0,1)$ always has non-trivial closed hyperinvariant subspaces.   Further properties of the operators belonging to $\\mathcal{S}_T$ are studied, presenting a new proof of Lomonosov Theorem on the existence of non-trivial \\emph{real invariant subspaces} for compact perturbations of self-adjoint operators and proving, in the general scenario, that every linear bounded operator acting on a separable, infinite dimensional, complex Hilbert space $\\mathcal{H}$ has a non-trivial closed invariant subspace if and only if for each linear bounded operator $T$ there exists a self-adjoint operator $Q\\in \\mathcal{S}_T$, other than the zero and the identity operators.",
-      "published": "2026-12-04T18:27:38+00:00",
-      "url": "https://arxiv.org/pdf/2612.07922v1",
+      "id": "http://arxiv.org/abs/2612.18991v1",
+      "title": "The OpenPhysics Research Environment",
+      "summary": "Large language models have recently become useful tools for theoretical physics, and their rapidly evolving capabilities make it unclear how they will impact the future of our field. By focusing on the needs of human physicists, we propose a set of principles for building AI tools that empower the researcher. Guided by these ideas, we introduce OpenPhysics, an open source research environment built by and for working theoretical physicists. In OpenPhysics, the user and LLM agents work on a shared research record, with results organized as a dependency graph that grows at the user's direction and only after adversarial review. We illustrate this workflow with an example project which studies the connection between soft scalar theorems and asymptotic symmetries. The main result relates the Adler zero to a Carrollian charge conserved in null time, which follows by extending transformations of the asymptotic data into the bulk, where they need not be symmetries.",
+      "published": "2026-12-11T18:46:46+00:00",
+      "url": "https://arxiv.org/pdf/2612.18991v1",
       "authors": [
-        "Norberto Clemente",
-        "Eva A. Gallardo-Gutiérrez"
+        "Ruben Monten",
+        "Richard M. Myers"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07919v1",
-      "title": "Yang-Baxter and Elliptic deformations of the $AdS_3 \\times S^3 \\times S^3 \\times S^1$ superstring",
-      "summary": "We obtain the type IIB supergravity background of the integrable two-parameter Yang-Baxter deformation of the $AdS_3 \\times S^3 \\times S^3 \\times S^1$ superstring, constructed using a unimodular Drinfel'd-Jimbo R-matrix associated with the fully fermionic Dynkin diagram of $\\mathfrak{d}(2,1;α)$. The theory has two real deformation parameters $q_L,q_R$ which govern the strength of the quantum-group deformation in each $\\mathfrak{d}(2,1;α)$ copy of the superisometry algebra. The trigonometric limit $q_L \\rightarrow 1$ or $q_R \\rightarrow 1$ preserves 8 supersymmetries, while a special boost gives the integrable Jordanian deformation. We also embed the integrable elliptic $AdS_3 \\times S^3 \\times S^3 \\times S^1$ metric into supergravity, analyse its supersymmetries and pp-wave limit. This is in fact a family of theories, with a free parameter in the RR fluxes. Contrary to the elliptic deformation of $AdS_3 \\times S^3 \\times T^4$, the background does not preserve any supersymmetries away from its trigonometric and rational limits.",
-      "published": "2026-12-04T18:22:31+00:00",
-      "url": "https://arxiv.org/pdf/2612.07919v1",
+      "id": "http://arxiv.org/abs/2612.18984v1",
+      "title": "Boundary concentration for the nonlocal Neumann Schrödinger equation in a weakly nonlocal regime",
+      "summary": "We construct positive solutions of a fractional Schrödinger equation on a bounded smooth domain. These solutions satisfy a homogeneous nonlocal Neumann condition and concentrate at the boundary.   For each fractional order sufficiently close to $1$ and each strict local maximum or minimum of the boundary mean curvature, we find a family of solutions concentrating at that point as the perturbation parameter tends to zero.   The proof relies on the expansion of the energy of a half-space ground state placed near a point of the boundary.",
+      "published": "2026-12-11T18:41:23+00:00",
+      "url": "https://arxiv.org/pdf/2612.18984v1",
       "authors": [
-        "Ian Le Meur",
-        "Fiona K. Seibold"
+        "Serena Dipierro",
+        "Enrico Valdinoci"
       ],
       "source": "arxiv"
     }

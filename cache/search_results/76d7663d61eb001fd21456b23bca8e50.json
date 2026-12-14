@@ -1,174 +1,149 @@
 {
-  "timestamp": 1796648317.4523673,
+  "timestamp": 1797274373.40316,
   "source": "arxiv",
   "query": "AI alignment robustness deployment",
   "results": [
     {
-      "id": "http://arxiv.org/abs/2612.07985v1",
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
-      "published": "2026-12-04T18:59:58+00:00",
-      "url": "https://arxiv.org/pdf/2612.07985v1",
+      "id": "http://arxiv.org/abs/2612.19038v1",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+      "published": "2026-12-11T18:59:59+00:00",
+      "url": "https://arxiv.org/pdf/2612.19038v1",
       "authors": [
-        "Dingxi Zhang",
-        "Alexey Gavryushin",
-        "Bernt Schiele",
-        "Marc Pollefeys",
-        "Haofei Xu"
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao",
+        "Luofei Tan",
+        "Xin Zhou",
+        "Xianjin Wu",
+        "Yiran Guan",
+        "Xiang Bai"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07983v1",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
-      "published": "2026-12-04T18:59:52+00:00",
-      "url": "https://arxiv.org/pdf/2612.07983v1",
+      "id": "http://arxiv.org/abs/2612.19030v1",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion.   Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions.   EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.",
+      "published": "2026-12-11T18:59:06+00:00",
+      "url": "https://arxiv.org/pdf/2612.19030v1",
       "authors": [
-        "Jaehyeok Kim",
-        "Dan Xu"
+        "Syamantak Kumar",
+        "Brian Jiang",
+        "Noah Golowich",
+        "Purnamrita Sarkar"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07979v1",
-      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
-      "summary": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
-      "published": "2026-12-04T18:59:38+00:00",
-      "url": "https://arxiv.org/pdf/2612.07979v1",
+      "id": "http://arxiv.org/abs/2612.19029v1",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
+      "published": "2026-12-11T18:59:04+00:00",
+      "url": "https://arxiv.org/pdf/2612.19029v1",
       "authors": [
-        "Roopshree Banchode",
-        "Swayam Mohta",
-        "Raghunathan Ramakrishnan",
-        "Shampa Raghunathan"
+        "Daniel Sanchez",
+        "Tolga Birdal",
+        "Stefanos Zafeiriou",
+        "Simone Foti",
+        "Massimiliano Esposito"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07976v1",
-      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
-      "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from generated frames and re-aims subsequent commands towards the planned trajectory. An online motion-response gain further compensates for generators that move farther than commanded. Evaluated with an independent pose estimator and recorded reference views, Re-Aim reduces position error across all eight tested models, by factors of 3 to 18 on five of them, while generally improving viewpoint agreement. These results establish closed-loop camera feedback as an effective and broadly applicable approach to improving controllability in video world models.",
-      "published": "2026-12-04T18:59:07+00:00",
-      "url": "https://arxiv.org/pdf/2612.07976v1",
+      "id": "http://arxiv.org/abs/2612.19027v1",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+      "published": "2026-12-11T18:58:56+00:00",
+      "url": "https://arxiv.org/pdf/2612.19027v1",
       "authors": [
-        "Alican Karaomer",
-        "Yordanka Velikova",
-        "Liming Kuang",
-        "Luca Collorone",
-        "Sarah Parisot",
-        "Mert Kiray",
-        "Weihang Li",
-        "HyunJun Jung",
-        "Benjamin Busam"
+        "Jenny Kunz"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07955v1",
-      "title": "Gaia DR4 excludes co-periodic companions as the cause of red-giant long secondary periods",
-      "summary": "Roughly one-third of luminous red giants exhibit slow brightness and radial-velocity cycles termed long secondary periods (LSPs), debated for decades between orbiting dusty companions and intrinsic stellar oscillations. Indirect Gaia summary-astrometry studies stalled because companions near the hydrogen-burning limit hide below goodness-of-fit cuts while bright spectroscopic samples suffer systematics. Here we combine native Gaia Data Release 4 epoch astrometry, spectroscopy, and three-band photometry to rule out co-periodic companions ($\\ge 0.08\\,M_\\odot$) across $\\gtrsim95\\%$ of local LSP giants ($\\lesssim 1\\,\\mathrm{kpc}$). Across nearly 300 clean unsaturated giants, verified against all excluded classes, Gaia DR4 reaches a $0.065\\,\\mathrm{mas}$ single-transit excess-noise floor, bounding near-edge-on co-periodic companions to $<2.1\\%$ at $0.10\\,M_\\odot$ and $<4.8\\%$ at $0.08\\,M_\\odot$, robust to photospheric brightness dipoles while capping coherent transverse dipoles ($0.16\\,R_\\star$) below $2.5\\%$ at $R>10$. Blind recovery of a dusty candidate, NSV 4230 ($\\sim 0.13\\,M_\\odot$), confirms genuine companions are detectable yet remain $\\lesssim 1\\%$, while an all-sky census uncovers a 66-fold double-lined flag alias. Together, near-universal chromatic cycles ($99.6\\%$; $290/293$ at $\\ln\\mathrm{BF}>3$), non-rigid phase wander ($0.075$\\,cycles), chemistry-dependent molecular slopes with $ΔT_{\\rm PHX}=55\\,\\mathrm{K}$ ($70\\text{--}73\\,\\mathrm{K}$ in the bright cohort), and Ca II line modulation establish an intrinsic atmospheric origin.",
-      "published": "2026-12-04T18:47:23+00:00",
-      "url": "https://arxiv.org/pdf/2612.07955v1",
+      "id": "http://arxiv.org/abs/2612.19017v1",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+      "published": "2026-12-11T18:56:07+00:00",
+      "url": "https://arxiv.org/pdf/2612.19017v1",
       "authors": [
-        "Yuyang Li",
-        "Cunshi Wang"
+        "Sabrina Reguyal",
+        "Noah D. Goodman"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07946v1",
-      "title": "Invariant subspaces for operators with compact imaginary part",
-      "summary": "In this work we study the existence of non-trivial closed invariant subspaces for bounded linear operators with positive compact imaginary part in complex, infinite-dimensional separable Hilbert spaces encompassing, as particular instances, previous results of Foiaş, Hamid, Onica, and Pearcy \\cite{hamidonica}. Our approach builds on the Aronszajn and Smith invariant subspace procedure for quasitriangular operators while exploiting properties of hyponormal operators that naturally arise in the proof. Given a bounded linear operator $T$, we consider the class $$ \\mathcal{S}_T=\\{Q\\in\\mathcal{L}(\\mathcal{H}):(I-Q)TQ\\text{ is self-adjoint}\\}, $$ introduced in this framework by the authors in \\cite{clemgallard} and prove that $T$ admits a non-trivial closed invariant subspace whenever there exists a positive contraction $Q\\in\\mathcal{S}_T$ such that either the spectrum of $Q$ has zero density or $Q$ is a trace-class perturbation of a diagonal operator, analyzing, further, those $Q$'s with disconnected spectrum. As an application, we address a question posed by Foiaş, Hamid, Onica and Pearcy \\cite{hamidonica} when the real part of $T$ is diagonalizable, showing that, the existence of non-trivial closed invariant subspaces is characterized by the existence of a positive contraction satisfying a simple operator inequality, which, by means of Douglas theorem, singles out a factorization relation.",
-      "published": "2026-12-04T18:42:24+00:00",
-      "url": "https://arxiv.org/pdf/2612.07946v1",
+      "id": "http://arxiv.org/abs/2612.19006v1",
+      "title": "Accelerating elastoplastic property characterization under manufacturing-induced variability through stochastic inverse modeling of indentation data",
+      "summary": "Characterizing mechanical properties and their variability across manufacturing and processing conditions is critical for robust design and qualification, yet conventional tensile testing is destructive, material-intensive, and too slow to scale to the many specimens that manufacturing-induced variability demands. We propose a stochastic data-consistent inverse (SDCI) approach that accelerates this characterization by recovering distributions of elastoplastic properties (Young's modulus, yield strength, and strain hardening exponent) from instrumented indentation data. The approach treats local properties as random variables and accounts for measurement noise, so within-condition and between-condition variability are recovered, not just averages. We validate it on synthetic data with known reference distributions and on Al-6061 under five aging conditions, and benchmark it against six alternative inverse methods. In the synthetic study, Kullback-Leibler divergence remains below 0.62 for all three properties under 10% noise. In the experiments, recovered mean properties deviate from tensile results by 3.1%, 2.3%, and 1.7% for Young's modulus, yield strength, and hardening exponent, and the recovered distributions capture the aging-induced loss of yield strength and of its site-to-site spread. Because indentation is minimally destructive and the inversion is computationally efficient, SDCI makes high-throughput characterization of variable materials practical.",
+      "published": "2026-12-11T18:53:43+00:00",
+      "url": "https://arxiv.org/pdf/2612.19006v1",
       "authors": [
-        "Norberto Clemente",
-        "Eva A. Gallardo-Gutiérrez"
+        "Ridwan Olabiyi",
+        "Jordan Weaver",
+        "Patxi Fernandez-Zelaia",
+        "Ashif Iquebal"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07943v1",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
-      "published": "2026-12-04T18:41:24+00:00",
-      "url": "https://arxiv.org/pdf/2612.07943v1",
+      "id": "http://arxiv.org/abs/2612.19004v1",
+      "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+      "summary": "Structure in the mass distribution of merging binary black holes (BBHs) can shed light on the astrophysical processes that shape the population. While previous studies have reported hints of additional structure beyond the prominent features near $10\\,M_\\odot$ and $30\\,M_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. In this Letter, we analyze the GWTC-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. Despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. Across our analyses, we recover a dip near $13\\,M_\\odot$ and a peak near $20\\,M_\\odot$, each with a posterior probability of at least 92%, with remarkably consistent locations. We find that the power-law prescription of the GWTC-5.0 Default model is not sufficiently flexible to describe these features. We also find support for additional structure near $60\\,M_\\odot$ beyond the steep power-law decline of the Default model, particularly when we model the $\\sim30\\,M_\\odot$ feature parametrically, although the morphology of the $\\sim60\\,M_\\odot$ feature remains uncertain. Taken together, our results show that the GWTC-5.0 dataset is sufficiently informative to make robust, data-driven statements about the structure of the BBH mass distribution and to explore its astrophysical origin. In particular, the additional mass structure in the continuum, together with its broad effective-spin distribution and support for unequal-mass binaries, is consistent with a contribution from hierarchical mergers to the BBH population.",
+      "published": "2026-12-11T18:51:58+00:00",
+      "url": "https://arxiv.org/pdf/2612.19004v1",
       "authors": [
-        "Raphaël Couronné",
-        "Nicolas Berkouk",
-        "Benoît Marion",
-        "Javier Rojas Balderrama",
-        "Aurélien Bellet",
-        "Antoine Boutet",
-        "Patrick Bordes",
-        "Tudor Cebere",
-        "Nicolas Charbonnier",
-        "Mathieu Dagréou",
-        "Thomas Darricau",
-        "Gohar Dashyan",
-        "Romain Darous",
-        "Gaspard Defréville",
-        "Cédric Eichler",
-        "Micha Gorelick",
-        "Corentin Larroche",
-        "Lucas Magnana",
-        "Hugo Mania",
-        "Mohamed Maouche",
-        "Hanene Brachemi Meftah",
-        "César Pichon",
-        "Tom Seimandi",
-        "Lucas Serrano"
+        "Sofia Alvarez-Lopez",
+        "Ivan Juarez Reyes",
+        "Salvatore Vitale",
+        "Ben Farr",
+        "Amanda M. Farah"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07938v1",
-      "title": "\"This AI Can Make Mistakes\": How Disclaimer Wording Affects Reliance on a Biased AI",
-      "summary": "AI systems warn users that they can make mistakes, yet little evidence establishes how the information conveyed by these disclaimers affects reliance on AI advice. In this paper, we ask whether a disclaimer's wording and its first- vs. third-person presentation affect users' agreement with incorrect AI recommendations, and whether disclaimers reduce the shift in users' independent judgment that follows biased AI assistance. We conducted an online experiment (N = 266) in which participants judged equipment-maintenance cases alone, then with a systematically biased AI that displayed a disclaimer, and then alone again, all without corrective feedback. Four disclaimer conditions crossed error rate wording (a numeric error rate of 25% vs. the generic \"can make mistakes\") with presentation (first- vs. third-person), and a fifth condition showed no disclaimer. Participants agreed with 41% of incorrect recommendations in the numeric error-rate conditions, 51% in the generic conditions, and 62% without a disclaimer. Participants shown the numeric error rate also rejected more correct recommendations, and decision accuracy did not differ across conditions. After assistance ended, participants in every condition flagged more machines than they had before assistance, including machines that should have remained in service. No disclaimer condition significantly reduced this post-assistance shift in unaided judgment relative to the no-disclaimer condition. Within the disclaimer conditions, first-person presentation was associated with a larger post-assistance shift toward the AI's bias than third-person presentation. These findings suggest that evaluations of disclaimers should measure decision accuracy and subsequent unaided judgment in addition to agreement with incorrect advice.",
-      "published": "2026-12-04T18:38:51+00:00",
-      "url": "https://arxiv.org/pdf/2612.07938v1",
+      "id": "http://arxiv.org/abs/2612.19001v1",
+      "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+      "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at known positions can remove this drift, as each detection provides an absolute, drift-free geometric constraint. Several recent systems still keep VIO alongside the gates, with its cost and blur sensitivity, while gate-only pipelines are limited by how precisely gates are detected and how fully their geometry is used. We present a gate-only real-time system using just a monocular rolling-shutter camera and an inertial measurement unit, with three contributions. First, we introduce a gate-corner detector trained predominantly on synthetic imagery, with domain adaptation to bridge the sim-to-real gap and a keypoint loss for geometric precision. Second, we propose a multi-gate global Perspective-n-Point formulation that fuses the corners of all visible gates into a single, well-conditioned pose. Third, we develop a dual-state Kalman filter that compensates for perception latency and shields the flight controller from the abrupt corrections of sparse updates. On a public high-speed racing dataset, the system achieves decimetre-level accuracy, comparable to the strongest prior monocular approach but without a VIO front-end, whereas inertial and visual-inertial baselines drift by metres. A robustness study shows graceful degradation as detections worsen. Deployed onboard at the Abu Dhabi Autonomous Racing League (A2RL), the system ran in real time and completed full multi-lap races from qualifying to the finals.",
+      "published": "2026-12-11T18:50:37+00:00",
+      "url": "https://arxiv.org/pdf/2612.19001v1",
       "authors": [
-        "Katherine Zellner",
-        "Oded Nov"
+        "Rodrigo Da-Silva-Gomez",
+        "Javier Melero-Deza",
+        "Rafael Perez-Segui",
+        "Miguel Fernandez-Cortizas",
+        "Martín Molina",
+        "Pascual Campoy"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07933v1",
-      "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
-      "summary": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The ontology defines shared clinical categories that provide consistent targets for vision-language pretraining. We introduce an ontology agent that constructs this ontology from bottom-up report observations and top-down clinical knowledge and guidelines. Report observations establish the range of clinical properties covered by the reports, while clinical knowledge guides their definitions and category boundaries. The ontology then guides joint alignment of image features with reports, anatomy, findings and attributes to learn a unified image representation. We present a chest CT FM pretrained on about 250K CT images with supervision from 1.7M findings, 1.8M attributes and 12.7M anatomical structures. We evaluate the model on three in-house benchmarks comprising about 41K CT images from lung cancer screening and diagnostic cohorts at multiple institutions, with radiologist annotations and report-derived labels. Our model substantially outperforms existing CT FMs in finding detection and clinical characterization. It also leads the public CT-RATE benchmark under frozen-encoder probing. These results highlight the value of principled ontology design for learning from routine reports and its potential to build medical FMs at scale.",
-      "published": "2026-12-04T18:34:30+00:00",
-      "url": "https://arxiv.org/pdf/2612.07933v1",
+      "id": "http://arxiv.org/abs/2612.19000v1",
+      "title": "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes",
+      "summary": "We establish a new framework for nonergodic quantum dynamics: many-body chiral pinning. We motivate two organizing principles behind this phenomenon: (P1) the presence of zero modes protected by chiral symmetries and (P2) the emergence of structured mobility in Krylov space in certain parameter regimes of the considered models, which enhances the overlap of certain initial configurations with the zero-mode subspace. We demonstrate this phenomenology in three families of spin models: Hamiltonian XY and scalar chiral ladders, as well as XY Floquet circuits. We numerically demonstrate that both the Loschmidt echo and the local magnetization retain an order-one memory of certain initial states, and show that this is robust to (local) disorder. Deep Krylov-space calculations reveal a core-halo structure that explains the exceptionally long-lived memory. Finally, we show that the effect persists for very large systems, and rigorous variational lower bounds establish that an order-one memory survives to very long times even in the thermodynamic limit, where its infinite-time fate remains open.",
+      "published": "2026-12-11T18:50:21+00:00",
+      "url": "https://arxiv.org/pdf/2612.19000v1",
       "authors": [
-        "Han Liu",
-        "Bogdan Georgescu",
-        "Pranjal Sahu",
-        "Michael Baumgartner",
-        "Ramona Muecke",
-        "Ankith Guruprasad",
-        "Eli Gibson",
-        "Ingo Schmuecking",
-        "Sasa Grbic",
-        "Dorin Comaniciu"
+        "Pavel Kos",
+        "Kristian Knakkergaard Nielsen"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07929v1",
-      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
-      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait, which uses these measurements to guide the adaptation of pretrained motion features for Unified Parkinson's Disease Rating Scale (UPDRS) gait-score prediction. BioGait extracts 13 time-varying measurements of pelvis, foot, arm, and postural motion from reconstructed body sequences. These measurements generate feature-wise scales and offsets for residual adaptation, with alignment matched to each encoder's output. Encoder parameters remain fixed while the adaptation modules and classifier are trained. We evaluate BioGait retrospectively across four independently collected institutional cohorts and seven encoders under within-cohort, single-source transfer, and leave-one-cohort-out protocols. Averaged across encoders and protocols, BioGait improves three- and four-class macro-F1 by 8.02 and 6.51 percentage points over matched baselines. The largest gains occur in single-source transfer, where all seven encoders improve and the mean gains reach 14.28 and 11.62 points, respectively. An adapter-only control with POTR further supports the contribution of gait conditioning beyond residual adaptation alone. These findings support explicit biomechanical measurements as conditioning inputs for transferring pretrained motion representations to clinical gait scoring.",
-      "published": "2026-12-04T18:32:25+00:00",
-      "url": "https://arxiv.org/pdf/2612.07929v1",
+      "id": "http://arxiv.org/abs/2612.18995v1",
+      "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
+      "summary": "Since the early days of ultrafast pulse shaping technology, scientists have sought to tailor laser pulses to precisely control molecular dynamics. Theoretical calculations have played a key role towards this goal by providing insights into the control mechanisms. However, accurately modeling the laser-driven quantum dynamics in molecules remains a challenge and particularly so for the outstanding problem of spectroscopically differentiating the dynamics of isotopologues containing heavy elements. In this work, we present a theoretical framework for isotope-selective quantum control of ultrafast vibrational processes in the uranyl ion, enabling us to design optimally shaped IR pulses that steer the dynamics in a manner that enhances, on demand, a spectroscopic signature of $^{235}$UO$_{2}^{2+}$ over $^{238}$UO$_{2}^{2+}$ or vice versa. Our approach combines high-level electronic structure theory, simulations of vibrational quantum dynamics driven by a time-dependent IR pulse in a non-perturbative regime, and global methods for multiobjective optimization. Through this numerical analysis, we discover an optimal control mechanism that employs ultrafast vibrational excitation of the IR-active asymmetric stretch mode of UO$_{2}^{2+}$ followed by isotope-selective de-excitation, producing a large relative difference in the residual population of the first excited vibrational state between the two isotopologues. This effect, which can be detected spectroscopically, is stronger if ions are initially aligned by a preliminary pulse. While the isotope-selective spectral enhancement reported here is calculated in a small, gas-phase model system, the key findings can translate to larger uranyl complexes and condensed-phase environments, provided that vibrational coherence times are extended to about $2$~ps by cooling.",
+      "published": "2026-12-11T18:48:27+00:00",
+      "url": "https://arxiv.org/pdf/2612.18995v1",
       "authors": [
-        "Jinrui Fang",
-        "Mingke Tian",
-        "Zijie Liu",
-        "Zihao Zhu",
-        "Zhiwen Fan",
-        "Ying Ding",
-        "Song Wang",
-        "Gengwei Zhang",
-        "Tianlong Chen"
+        "Juan E. Arias-Martinez",
+        "Mi'Kayla Word",
+        "Patrick J. Skrodzki",
+        "Pamela Bowlan",
+        "Mark W. Smith",
+        "Laura M. McCaslin",
+        "Constantin Brif"
       ],
       "source": "arxiv"
     }

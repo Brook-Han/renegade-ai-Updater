@@ -1,157 +1,152 @@
 {
-  "timestamp": 1796648225.500782,
+  "timestamp": 1797274277.0852818,
   "source": "arxiv",
   "query": "RLHF cognitive effects human",
   "results": [
     {
-      "id": "http://arxiv.org/abs/2612.07982v1",
-      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
-      "summary": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potentials and trajectories that adiabatically track the effective-potential minimum, the balance between the bare potential and the neutrino coupling bounds the scalar energy density in terms of the neutrino stress-energy trace. Combining this with the effective field theory (EFT) restriction on the coupling yields an estimated upper bound on the peak EDE fraction of order $10^{-2}$ for a benchmark interacting-neutrino mass of $0.5\\,\\mathrm{eV}$, which is below the $f_{\\rm EDE}\\sim0.1$ typically required to appreciably alleviate the Hubble tension. We test this prediction numerically using background-level Monte Carlo Markov Chain (MCMC) analyses for quartic and axion-like potentials, supplemented by background evolution calculations for a sextic potential. The numerical results favor small EDE fractions for the representative models considered, with the inferred Hubble constant remaining close to its $Λ$CDM value. Our results therefore place significant constraints on these realizations of neutrino-assisted EDE, while leaving open the possibility of more general potentials and dynamical trajectories.",
-      "published": "2026-12-04T18:59:47+00:00",
-      "url": "https://arxiv.org/pdf/2612.07982v1",
+      "id": "http://arxiv.org/abs/2612.19034v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+      "published": "2026-12-11T18:59:41+00:00",
+      "url": "https://arxiv.org/pdf/2612.19034v1",
       "authors": [
-        "Mary Gerhardinger",
-        "Tanvi Karwal",
-        "Justin Khoury",
-        "Meng-Xiang Lin",
-        "Jeremy Sakstein",
-        "Mark Trodden"
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07980v1",
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
-      "published": "2026-12-04T18:59:39+00:00",
-      "url": "https://arxiv.org/pdf/2612.07980v1",
+      "id": "http://arxiv.org/abs/2612.19032v1",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+      "published": "2026-12-11T18:59:17+00:00",
+      "url": "https://arxiv.org/pdf/2612.19032v1",
       "authors": [
-        "Jaden Park",
-        "Yiqun Mei",
-        "Yong Jae Lee",
-        "Shraman Pramanick"
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao",
+        "Heyuan Yao",
+        "Hao Luo",
+        "Zhilong Zhang",
+        "Guanghao Li",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07976v1",
-      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
-      "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from generated frames and re-aims subsequent commands towards the planned trajectory. An online motion-response gain further compensates for generators that move farther than commanded. Evaluated with an independent pose estimator and recorded reference views, Re-Aim reduces position error across all eight tested models, by factors of 3 to 18 on five of them, while generally improving viewpoint agreement. These results establish closed-loop camera feedback as an effective and broadly applicable approach to improving controllability in video world models.",
-      "published": "2026-12-04T18:59:07+00:00",
-      "url": "https://arxiv.org/pdf/2612.07976v1",
+      "id": "http://arxiv.org/abs/2612.19028v1",
+      "title": "Nonlinear Relaxation Clocks and the Mpemba Effect",
+      "summary": "The Mpemba effect, in which a system prepared farther from its steady state relaxes toward it faster than one prepared closer, has emerged as a ubiquitous feature of anomalous relaxation. Many systems of interest are nonlinear, yet an exact theory of the effect has so far been available only for linear dynamics. Here we derive an exact necessary-and-sufficient criterion for the thermomajorization Mpemba effect in fully nonlinear master equations, for relaxation to equilibrium and nonequilibrium steady states alike, subsuming known criteria as limiting cases. The criterion reveals a competition between two relaxation features: a nonlinear clock and phase assigned to each preparation by a Koopman eigenfunction, and a geometric cost set by the steady state and the orientation of its slowest relaxation mode. This competition determines whether the initial ordering is reversed simultaneously in every monotone. For driven spiral steady states, the rotating phase gives rise to recurrent Mpemba windows with no equilibrium counterpart. An exactly solvable chemical reaction network shows how catalyst memory produces nonequilibrium Mpemba effects that linear theory misses.",
+      "published": "2026-12-11T18:59:03+00:00",
+      "url": "https://arxiv.org/pdf/2612.19028v1",
       "authors": [
-        "Alican Karaomer",
-        "Yordanka Velikova",
-        "Liming Kuang",
-        "Luca Collorone",
-        "Sarah Parisot",
-        "Mert Kiray",
-        "Weihang Li",
-        "HyunJun Jung",
-        "Benjamin Busam"
+        "Jonas Berx",
+        "Tan Van Vu",
+        "Carlos E. Fiore"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07971v1",
-      "title": "Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation",
-      "summary": "The solidification of a magma ocean often marks the final stage of planetary accretion, during which volatiles may outgas and the mantle chemically fractionate. In this study, a 1-D thermochemical model of a coupled atmosphere-magma ocean system is presented, with Gibbs energy minimization self-consistently providing the melt fraction, superadiabaticity, and melt-solid density contrast at every time step. The results highlight gravitational instability within the growing mushy layer as the leading heat transport mechanism, which solidifies the mantle faster than residual melt can percolate out, while vigorous mixing erases the compositional fractionation caused by melt transport. Water thus remains trapped in the interior rather than degassing, weakening the greenhouse effect and sustaining the rapid cooling that caused the trapping, forming a positive feedback. This implies a thin basal magma ocean and a water-poor surface after solidification, setting the initial conditions for subsequent planetary evolution.",
-      "published": "2026-12-04T18:56:59+00:00",
-      "url": "https://arxiv.org/pdf/2612.07971v1",
+      "id": "http://arxiv.org/abs/2612.19020v1",
+      "title": "Landau model of the electroweak phase transition",
+      "summary": "We show that Landau's theory of continuous phase transitions, developed for magnets and superconductors, describes the melting of the Higgs vacuum condensate in the hot early Universe. We take the transition temperature from lattice simulations of the Standard Model and the coefficient of the thermal Higgs mass from textbook thermal field theory. The lattice condensate between $140$ and $155$ GeV then follows the Landau law with an effective Higgs self-coupling equal to its vacuum value within a few per cent, once a constant that relates the lattice observable to the condensate is allowed for. Without further input the Landau condensate predicts that baryon-number violation stops between $130$ and $139$ GeV, in agreement with the lattice value $131.7\\pm2.3$ GeV; at the lattice value the Landau condensate gives a sphaleron barrier of $43.5$ times the temperature, in the middle of the range expected from the semiclassical rate. We explain why such a simple description is effective: the electroweak plasma screens the gauge fields, and this removes each term that would otherwise spoil the Landau form.",
+      "published": "2026-12-11T18:57:08+00:00",
+      "url": "https://arxiv.org/pdf/2612.19020v1",
       "authors": [
-        "Yoshinori Miyazaki"
+        "Johann Rafelski",
+        "Jeremiah Birrell"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07970v1",
-      "title": "Bubble hydrodynamics with a conserved particle number",
-      "summary": "The hydrodynamics of expanding bubbles in first-order phase transitions typically assumes a plasma in chemical equilibrium. We show that it changes qualitatively when the particle number is conserved during the transition, as in dark sectors with slow number-changing interactions. We construct the stationary fluid profiles for Bose, Fermi and Boltzmann gases whose particles acquire a mass inside the bubble. If these particles dominate the plasma and are sufficiently heavy, $m \\gtrsim 4 T_n$, they cannot enter the bubble. For strong phase transitions, $α> 1/3$, we then find piston-like solutions in which all the plasma is pushed ahead of the wall. This is the hydrodynamic counterpart of the filtering and trapping of dark matter. For weaker phase transitions the bubbles cannot expand steadily in this regime. In chemical equilibrium the flow through the wall persists up to masses that are orders of magnitude larger. We also consider entropy production at the wall and show that the second law of thermodynamics excludes a further range of wall velocities and masses. In contrast, we find that the kinetic energy fraction of the fluid, which sets the gravitational-wave signal, is only weakly sensitive to number conservation, with the strongest effect for bosons.",
-      "published": "2026-12-04T18:56:32+00:00",
-      "url": "https://arxiv.org/pdf/2612.07970v1",
+      "id": "http://arxiv.org/abs/2612.19014v1",
+      "title": "Dark Radiation from a Dynamical Radial Mode",
+      "summary": "In the minimal Higgs portal with one complex scalar singlet, the spontaneous breaking of a global $U(1)$ symmetry produces a massive radial excitation and a Nambu-Goldstone boson, whose populations evolve cosmologically. We solve the coupled Boltzmann equations for the momentum distributions of the Goldstone boson acting as dark radiation (DR) and the radial mode, together with the visible energy density. The competition between radial production, conversion into Goldstones, and late chemical relaxation generates a nonmonotonic dependence of the DR cosmological abundance, parametrized by $ΔN_{\\rm eff}$. Thermal effects near the electroweak (EW) crossover amplify this enhancement, whose parameter range we characterize through two optical depths. Our reference calculation gives $ΔN_{\\rm eff}=0.0804$ for a radial mass $M_K=40\\,{\\rm GeV}$, a symmetry breaking scale $v_S=10^8\\,{\\rm GeV}$, and a mixing parameter $\\sinθ=10^{-7}$, compared with $0.027$ for a single thermal Goldstone decoupling above the EW scale. A reduced transport calculation and a matched equilibrium comparison establish the importance of dynamical radial evolution. While the quantitative prediction depends on the parametrization of the plasma absorption, stronger coupling to the visible plasma can suppress DR production from an energetically subdominant mediator produced at early times.",
+      "published": "2026-12-11T18:55:21+00:00",
+      "url": "https://arxiv.org/pdf/2612.19014v1",
       "authors": [
-        "Matti Heikinheimo",
-        "Martin Vasar",
-        "Hardi Veermäe"
+        "Miriam Bulliri",
+        "Luca Visinelli"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07965v1",
-      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
-      "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
-      "published": "2026-12-04T18:55:48+00:00",
-      "url": "https://arxiv.org/pdf/2612.07965v1",
+      "id": "http://arxiv.org/abs/2612.19004v1",
+      "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+      "summary": "Structure in the mass distribution of merging binary black holes (BBHs) can shed light on the astrophysical processes that shape the population. While previous studies have reported hints of additional structure beyond the prominent features near $10\\,M_\\odot$ and $30\\,M_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. In this Letter, we analyze the GWTC-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. Despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. Across our analyses, we recover a dip near $13\\,M_\\odot$ and a peak near $20\\,M_\\odot$, each with a posterior probability of at least 92%, with remarkably consistent locations. We find that the power-law prescription of the GWTC-5.0 Default model is not sufficiently flexible to describe these features. We also find support for additional structure near $60\\,M_\\odot$ beyond the steep power-law decline of the Default model, particularly when we model the $\\sim30\\,M_\\odot$ feature parametrically, although the morphology of the $\\sim60\\,M_\\odot$ feature remains uncertain. Taken together, our results show that the GWTC-5.0 dataset is sufficiently informative to make robust, data-driven statements about the structure of the BBH mass distribution and to explore its astrophysical origin. In particular, the additional mass structure in the continuum, together with its broad effective-spin distribution and support for unequal-mass binaries, is consistent with a contribution from hierarchical mergers to the BBH population.",
+      "published": "2026-12-11T18:51:58+00:00",
+      "url": "https://arxiv.org/pdf/2612.19004v1",
       "authors": [
-        "Myron Theocharakis",
-        "Hannah Lange",
-        "Tizian Blatz",
-        "Annabelle Bohrdt"
+        "Sofia Alvarez-Lopez",
+        "Ivan Juarez Reyes",
+        "Salvatore Vitale",
+        "Ben Farr",
+        "Amanda M. Farah"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07962v1",
-      "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
-      "summary": "Debris disks trace the evolution of planetary systems and their architectures, in which the dynamical influence of planets can produce cavities and multiple belts. While most debris disks are observed at visible, near-IR and submillimeter wavelengths, the JWST now allows high-contrast imaging in the mid-IR providing new insights into these systems with potentially better sensitivity to cool planets. In this paper, we present new coronagraphic observations of HD 181327 obtained with the MIRI onboard the JWST. Our aim is to characterize the morphology of the inner regions of the debris disk by constraining its geometry and its brightness, and to search for potential planets that would explain the belt-like distribution of planetesimals. The observations were performed in the coronagraphic mode of the MIRI instrument at 11.4 $μ$m. To characterize the system surrounding HD 181327, we develop a forward modelling pipeline combining the scattered-light and thermal emission of the disk, using the pyGrater code and the STPSF coronagraphic simulator. We build a grid of models to search for the best parameters reproducing the disk image, and we subtracted the best model from the observations to search for additional structures or point-like sources hidden by the disk emission. We unveil an inner belt at 37 au, in addition to the well-known outer planetesimal belt at 88 au. This inner component was not detected in previous observations neither with ALMA nor with VLT/SPHERE, highlighting the unique capability of MIRI coronagraphy to reveal a new population of warm grains in debris disks that are otherwise inaccessible at these stellar separations. We also discuss the brightness asymmetry previously reported in the outer belt. In addition, an asymmetry is detected in the inner belt, which likely originate from an instrumental effect.",
-      "published": "2026-12-04T18:53:41+00:00",
-      "url": "https://arxiv.org/pdf/2612.07962v1",
+      "id": "http://arxiv.org/abs/2612.19003v1",
+      "title": "Summing up superstring scattering",
+      "summary": "String theory's perturbative S-matrix is defined as a sum over worldsheet geometries, yet explicit scattering amplitudes beyond tree level at finite energies had remained out of reach until recently. We build on recent methods that convert moduli-space integrals into convergent sums, making the resonance structure of string amplitudes manifest and avoiding the exponential cancellations that plague direct numerical evaluation. This allows us to compute resummed partial waves and quantify inelasticity of the resonances. As a benchmark of our understanding of string perturbation theory, we present the four-graviton amplitude in type II superstring theory with its resonance poles resummed, connecting the low-energy effective field theory regime to high energies. In the high-energy fixed-angle regime, we classify all the dominant complex saddle points which produce increasingly erratic oscillations.",
+      "published": "2026-12-11T18:51:43+00:00",
+      "url": "https://arxiv.org/pdf/2612.19003v1",
       "authors": [
-        "Margot Courtoux",
-        "Anthony Boccaletti",
-        "Eric Pantin",
-        "Clément Perrot",
-        "Daniel Rouan",
-        "Philippe Thébault",
-        "Quentin Kral",
-        "Anne-Marie Lagrange",
-        "Julien Milli",
-        "Mathilde Mâlin",
-        "Laurent Pueyo",
-        "Jonas Wehrung-Montpezat",
-        "Philippe Priolet"
+        "Lorenz Eberhardt",
+        "Sebastian Mizera"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07958v1",
-      "title": "Astrometric binary orbits of blue straggler stars from Gaia Data Release 4",
-      "summary": "Context. Blue straggler stars (BSSs) occur above the main-sequence turn-off of their parent stellar populations and are generally understood to be products of binary interactions or stellar mergers. Whether they are in a binary orbit and the properties of the orbit provide important constraints on their progenitor history. However, few orbital properties of BSSs are available. Aims. We aim to construct a catalogue of BSSs in binary orbits using Gaia Data Release 4 (DR4) astrometry, followed by the characterisation and statistical analysis of the orbital properties. Methods. We analyse Gaia epoch astrometry for a sample of 2044 blue straggler candidates and fit Keplerian orbital models to identify and characterise resolved binary systems. We assess the effects of the Gaia scanning law and temporal sampling, and perform targeted manual inspections of ambiguous systems. For the retained systems, we examine the distributions of orbital periods, eccentricities, and astrometric orbital parameters. Results. We present a catalogue of 258 binary BSSs with good astrometric orbital solutions from DR4 having periods longer than 10 d. Our analysis reveals an orbital period distribution peaking near 1000 d, while the orbital eccentricities cluster around 0.3 with a tail towards higher values. About 15% of the BSSs in our catalogue occur in a resolved astrometric binary. This is a lower limit given several known biases in the observations. Conclusions. Our catalogue provides an observational basis for investigating the binary origin of blue stragglers using Gaia astrometry. The orbital properties of the retained systems provide a reference for future spectroscopic follow-up and allow for comparisons with theoretical predictions from binary population synthesis and stellar merger models.",
-      "published": "2026-12-04T18:48:19+00:00",
-      "url": "https://arxiv.org/pdf/2612.07958v1",
+      "id": "http://arxiv.org/abs/2612.19002v1",
+      "title": "Protective-Action-Decision-Making during Rapid-Onset Hazards: Critical Decision Sequences and Concerns among Households and Small Businesses in Oklahoma",
+      "summary": "Effective risk communication and timely protective action are critical for reducing disaster risk, particularly during rapid-onset hazards such as tornadoes. This study examines protective-action decision-making during major tornado events in Oklahoma using 109 semi-structured interviews with affected household members and small-business owners. Interview transcripts were analyzed using qualitative thematic analysis to identify key behavioral, social, and contextual factors. Guided by the Protective Action Decision Model (PADM), individual behavioral decision trees were constructed for each interview and subsequently synthesized into consolidated household and small-business decision trees to capture decision pathways from warning reception through post-disaster recovery. Findings reveal that warning delays, unexpected hazard timing, shelter accessibility, household responsibilities, and physical limitations influenced the timing and sequence of protective actions. Trust and community networks supported warning verification and resource sharing played a critical role as well. While households primarily prioritized immediate safety and sheltering, small-business owners faced additional challenges related to infrastructure disruptions, operational continuity, and financial recovery. By integrating qualitative thematic analysis with decision-tree modeling, this study provides an interpretable framework for understanding how behavioral and contextual factors interact across sequential protective-action decisions. The findings offer practical insights for improving risk communication, strengthening community-based support networks, and identifying critical intervention points to enhance household and small-business disaster preparedness, response, and recovery.",
+      "published": "2026-12-11T18:51:37+00:00",
+      "url": "https://arxiv.org/pdf/2612.19002v1",
       "authors": [
-        "Haotian Wang",
-        "Kunal Deshmukh",
-        "Dario J. Fritzewski",
-        "Jasmine Vrancken",
-        "Hugues Sana",
-        "Gang Li",
-        "Joris De Ridder",
-        "Conny Aerts"
+        "Samiha Karim Subah",
+        "Richa Bhattarai",
+        "Shiko Wanjiku Gachunga",
+        "Hugh Gladwin",
+        "Arif Mohaimin Sadri"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07954v1",
-      "title": "Transverse momentum dependent distributions: phenomenology",
-      "summary": "This chapter reviews the present status of the phenomenology of transverse momentum dependent parton distribution and fragmentation functions (TMD PDFs and FFs), emphasizing their role in uncovering the three-dimensional momentum structure of hadrons in Quantum Chromodynamics (QCD). We discuss the theoretical foundations of TMD factorization and evolution, and summarize phenomenological extractions from Semi-Inclusive Deep Inelastic Scattering (SIDIS), Drell-Yan, electroweak boson production, electron-positron annihilation, and proton-proton collisions. Particular attention is devoted to spin and azimuthal asymmetries, including the Sivers, Collins, Boer-Mulders, worm-gear, and pretzelosity effects, as well as the emerging phenomenology of gluon and nuclear TMDs. We also review recent advances in high-precision global QCD analyses, the interplay between perturbative and nonperturbative dynamics, and the growing role of lattice QCD, machine learning, existing and future experimental facilities. Together, these developments establish TMD phenomenology as a central framework for understanding the emergent multidimensional structure of hadronic matter.",
-      "published": "2026-12-04T18:47:18+00:00",
-      "url": "https://arxiv.org/pdf/2612.07954v1",
+      "id": "http://arxiv.org/abs/2612.19000v1",
+      "title": "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes",
+      "summary": "We establish a new framework for nonergodic quantum dynamics: many-body chiral pinning. We motivate two organizing principles behind this phenomenon: (P1) the presence of zero modes protected by chiral symmetries and (P2) the emergence of structured mobility in Krylov space in certain parameter regimes of the considered models, which enhances the overlap of certain initial configurations with the zero-mode subspace. We demonstrate this phenomenology in three families of spin models: Hamiltonian XY and scalar chiral ladders, as well as XY Floquet circuits. We numerically demonstrate that both the Loschmidt echo and the local magnetization retain an order-one memory of certain initial states, and show that this is robust to (local) disorder. Deep Krylov-space calculations reveal a core-halo structure that explains the exceptionally long-lived memory. Finally, we show that the effect persists for very large systems, and rigorous variational lower bounds establish that an order-one memory survives to very long times even in the thermodynamic limit, where its infinite-time fate remains open.",
+      "published": "2026-12-11T18:50:21+00:00",
+      "url": "https://arxiv.org/pdf/2612.19000v1",
       "authors": [
-        "Alexei Prokudin"
+        "Pavel Kos",
+        "Kristian Knakkergaard Nielsen"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07939v1",
-      "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
-      "summary": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discretization and approximation techniques. Our solution leverages a visibility-based marching architecture with continuous analytical expressions for propagating the Reeds-Shepp distance function. We introduce a model to identify reachable and unreachable regions for Reeds-Shepp vehicles, accompanied by a comprehensive representation of the Reeds-Shepp distance function in both cases. Unlike existing approaches, our method computes locally optimal distances and smooth paths globally without discretizing vehicle orientations, motion primitives, or the PDE, and without gradient descent (GD) backtracking, ensuring both accuracy and computational efficiency. Extensive simulations in various environments demonstrate effective improvements over state-of-the-art methods, particularly in complex obstacle-rich scenarios. To facilitate adoption, we provide an open-source solver implemented in C++.",
-      "published": "2026-12-04T18:39:07+00:00",
-      "url": "https://arxiv.org/pdf/2612.07939v1",
+      "id": "http://arxiv.org/abs/2612.18995v1",
+      "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
+      "summary": "Since the early days of ultrafast pulse shaping technology, scientists have sought to tailor laser pulses to precisely control molecular dynamics. Theoretical calculations have played a key role towards this goal by providing insights into the control mechanisms. However, accurately modeling the laser-driven quantum dynamics in molecules remains a challenge and particularly so for the outstanding problem of spectroscopically differentiating the dynamics of isotopologues containing heavy elements. In this work, we present a theoretical framework for isotope-selective quantum control of ultrafast vibrational processes in the uranyl ion, enabling us to design optimally shaped IR pulses that steer the dynamics in a manner that enhances, on demand, a spectroscopic signature of $^{235}$UO$_{2}^{2+}$ over $^{238}$UO$_{2}^{2+}$ or vice versa. Our approach combines high-level electronic structure theory, simulations of vibrational quantum dynamics driven by a time-dependent IR pulse in a non-perturbative regime, and global methods for multiobjective optimization. Through this numerical analysis, we discover an optimal control mechanism that employs ultrafast vibrational excitation of the IR-active asymmetric stretch mode of UO$_{2}^{2+}$ followed by isotope-selective de-excitation, producing a large relative difference in the residual population of the first excited vibrational state between the two isotopologues. This effect, which can be detected spectroscopically, is stronger if ions are initially aligned by a preliminary pulse. While the isotope-selective spectral enhancement reported here is calculated in a small, gas-phase model system, the key findings can translate to larger uranyl complexes and condensed-phase environments, provided that vibrational coherence times are extended to about $2$~ps by cooling.",
+      "published": "2026-12-11T18:48:27+00:00",
+      "url": "https://arxiv.org/pdf/2612.18995v1",
       "authors": [
-        "Ibrahim Ibrahim",
-        "Wilm Decré",
-        "Jan Swevers"
+        "Juan E. Arias-Martinez",
+        "Mi'Kayla Word",
+        "Patrick J. Skrodzki",
+        "Pamela Bowlan",
+        "Mark W. Smith",
+        "Laura M. McCaslin",
+        "Constantin Brif"
       ],
       "source": "arxiv"
     }

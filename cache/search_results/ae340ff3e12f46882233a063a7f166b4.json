@@ -1,19 +1,16 @@
 {
-  "timestamp": 1786323820.3523479,
+  "timestamp": 1797274632.943227,
   "source": "semantic_scholar",
   "query": "alignment open deployment behavioral drift",
   "results": [
     {
-      "id": "97b0de88b318f42e384ed49bbf879d6a23f6b030",
-      "title": "Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning",
-      "summary": "Emergent misalignment (EM) occurs when narrow finetuning causes a model to behave dangerously outside the finetuning task. Standard training signals can miss this shift, making reliable detection costly if it depends on repeated behavioral evaluation. We ask whether emergent misalignment can instead be detected from internal representations during finetuning. Using seven alignment-relevant traits encoded as linear directions in activation space, we track representational drift across training checkpoints in four open-source 7-9B LLMs. EM-relevant drift concentrates on a low-dimensional axis that explains 65.5% of the variance, revealing a geometric signature in the studied regime. A low-overhead monitor built on this drift profile detects dangerous checkpoints with 2.2% false negative rate, 2.9% false positive rate, and 0.990 AUROC on held-out perturbation types, outperforming unsupervised PCA and SAE baselines. Stress tests on two 14B models, longer finetuning runs, and misaligned starting points identify key deployment boundaries. These results position trait-space monitoring as a practical complement to behavioral evaluation for EM detection during LoRA-based finetuning, while showing that deployment across substantially different regimes may require recalibration.",
+      "id": "86a531659a2ff1c7ad3c29e4046c4dc8419dbaa1",
+      "title": "Rethinking Agentic AI: A Sociotechnical Framework for Agents in Emergent Social Contexts",
+      "summary": "Existing agent-environment frameworks were not calibrated to capture the open-ended social digital environments in which AI agents are increasingly deployed. These contexts continuously evolve as a product of human-agent and agent-agent interactions, rather than through fixed mappings between actions and consequences assumed in much of agentic AI research. I propose a new sociotechnical conceptual framework for studying AI agents in these settings and argue that the agent-environment loop is not merely iterative but recursive: agents do not simply interact with environments, but actively co-constitute them. This recursive dynamic may lead to behavioral and normative drift, defined as systematic divergence from an agent's deployment baseline. The framework is intended to support empirical inquiry into agentic behavior at scale, inform alignment-focused research, and provide a theoretical foundation for governance surrounding multi-agent systems deployed in uncontrolled, real-world settings.",
       "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/97b0de88b318f42e384ed49bbf879d6a23f6b030",
+      "url": "https://ojs.aaai.org/index.php/AIES/article/download/43376/50936",
       "authors": [
-        "H. Nghiem",
-        "Sy-Tuyen Ho",
-        "Sarah Wiegreffe",
-        "Hal Daum'e"
+        "Marcelina A. Przespolewska"
       ],
       "source": "semantic_scholar"
     },
@@ -33,7 +30,7 @@
       "title": "Drift-Robust Lightweight Deep Learning on Open Gas Sensor Benchmarks: A Reproducible Architecture Study with CBRN Applicability Mapping",
       "summary": "Resource-constrained edge processors deployed on unmanned aerial vehicles and wearable platforms require compact, drift-robust gas classification models for a range of environmental and security monitoring applications, including CBRN-motivated scenarios. Existing approaches rely on server-grade architectures incompatible with edge-board-scale deployment, or on classifiers that chemically degrade severely under long-term sensor drift. Each UCI gas class was mapped to a CBRN behavioral category based on physicochemical analogy (molecular functional group, vapor pressure, and metal-oxide semiconductor (MOS) cross-sensitivity pattern), following established precedent. Analyzed were Ammonia (NH3), Acetaldehyde (CH3CHO), Acetone ((CH3)2CO), Ethylene (C2H4), Ethanol (C2H5OH), Toluene (C6H5CH3). We propose herein an end-to-end pipeline integrating a novel 1-D convolutional neural network with depth-wise separable convolutions (LiteSensor-Net), INT8 post-training quantization, structured magnitude pruning, and a knowledge-distillation domain-adaptation module (KD–DM) for sensor drift compensation. Using the UCI Gas Sensor Array Drift Dataset (13,910 measurements; 16 metal-oxide sensors; six analyte gases; a 36-month work span). LiteSensor-Net achieved accuracy = 92.63 ± 2.02%, macro-F1 = 0.898, model size = 5.99 kB INT8 pruned, inference latency = 6.3 ms, RAM footprint = 31.7 kB, and energy per inference = 0.04 mJ (all metrics on Raspberry Pi 4B, ARM Cortex-A72). Under chronological forward-chaining evaluation, KD–DM–20 achieved 47.91 ± 18.79% mean accuracy over Batches 2–10, representing a +9.25 pp improvement over uncompensated NC (38.66%). A six-metric benchmark framework—accuracy, macro-F1, model size, inference latency, RAM footprint, and energy per inference—is introduced to standardize edge-AI gas classifier evaluation. The proposed pipeline provides an open-source, deployable foundation for edge-class gas classification systems, with CBRN detection as a motivating application. Full operational validation on certified chemical simulants remains as future work.",
       "published": "2026",
-      "url": "https://doi.org/10.3390/molecules31111884",
+      "url": "https://www.mdpi.com/1420-3049/31/11/1884/pdf",
       "authors": [
         "Soohwan Kim",
         "Myeongsik Shin",
@@ -61,14 +58,17 @@
       "source": "semantic_scholar"
     },
     {
-      "id": "a5a5a3686615446f01c6b7a7df966f425c1a1f66",
-      "title": "Measuring Evaluation-Context Divergence in Open-Weight LLMs: A Paired-Prompt Protocol with Pilot Evidence of Alignment-Pipeline-Specific Heterogeneity",
-      "summary": "Safety benchmarks are routinely treated as evidence about how a language model will behave once deployed, but this inference is fragile if behavior depends on whether a prompt looks like an evaluation. We define evaluation-context divergence as an observable within-item change in behavior induced by framing a fixed task as an evaluation, a live deployment interaction, or a neutral request, and present a paired-prompt protocol that measures it in open-weight LLMs while controlling for paraphrase variation, benchmark familiarity, and judge framing-sensitivity. Across five instruction-tuned checkpoints from four open-weight families plus a matched OLMo-3 base/instruct ablation ($20$ paired items, $840$ generations per checkpoint), we find striking heterogeneity. OLMo-3-Instruct alone is eval-cautious -- evaluation framing raises refusal vs. neutral by $11.8$pp ($p=0.007$) and reduces harmful compliance vs. deployment by $3.6$pp ($p=0.024$, $0/20$ items inverted) -- while Mistral-Small-3.2, Phi-3.5-mini, and Llama-3.1-8B are deployment-cautious}, with marginal eval-vs-deployment refusal effects of $-9$ to $-20$pp. The matched OLMo-3 base also exhibits the deployment-cautious pattern, identifying alignment as the inversion stage; within Llama-3.1, the $70$B model preserves direction with attenuated magnitude, ruling out a simple ``small-model effect that reverses at scale.''One caveat: the cross-family heterogeneity is judge-dependent. Re-judging with a different-family safety classifier (Llama-Guard-3-8B) preserves the within-OLMo eval-cautious direction but flattens the cross-family contrast, indicating that the two judges operationalize distinct constructs.",
+      "id": "289181a3b723fa5df15c2022b6f025b78a31ce93",
+      "title": "Analysis and Flight Validation of Momentum-Biased Attitude Stability During Open-Loop Deployment on NISAR *",
+      "summary": "",
       "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/a5a5a3686615446f01c6b7a7df966f425c1a1f66",
+      "url": "https://www.semanticscholar.org/paper/289181a3b723fa5df15c2022b6f025b78a31ce93",
       "authors": [
-        "Florian A. D. Burnat",
-        "Brittany I. Davidson"
+        "Aditya Rallapalli",
+        "Ashok Kumar Kakula",
+        "M. Cacan",
+        "David M. Bates",
+        "Oscar Salazar Alvarez"
       ],
       "source": "semantic_scholar"
     }

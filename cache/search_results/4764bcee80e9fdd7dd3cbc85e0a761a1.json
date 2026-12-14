@@ -1,173 +1,150 @@
 {
-  "timestamp": 1796648323.2296526,
+  "timestamp": 1797274379.8529541,
   "source": "arxiv",
   "query": "alignment open deployment behavioral drift",
   "results": [
     {
-      "id": "http://arxiv.org/abs/2612.07984v1",
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
-      "published": "2026-12-04T18:59:56+00:00",
-      "url": "https://arxiv.org/pdf/2612.07984v1",
+      "id": "http://arxiv.org/abs/2612.19032v1",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+      "published": "2026-12-11T18:59:17+00:00",
+      "url": "https://arxiv.org/pdf/2612.19032v1",
       "authors": [
-        "George Stoica",
-        "Yashas Samaga",
-        "Ali Farhadi",
-        "Ranjay Krishna",
-        "Judy Hoffman"
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao",
+        "Heyuan Yao",
+        "Hao Luo",
+        "Zhilong Zhang",
+        "Guanghao Li",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07983v1",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
-      "published": "2026-12-04T18:59:52+00:00",
-      "url": "https://arxiv.org/pdf/2612.07983v1",
+      "id": "http://arxiv.org/abs/2612.19027v1",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+      "published": "2026-12-11T18:58:56+00:00",
+      "url": "https://arxiv.org/pdf/2612.19027v1",
       "authors": [
-        "Jaehyeok Kim",
-        "Dan Xu"
+        "Jenny Kunz"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07982v1",
-      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
-      "summary": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples to the Standard Model neutrinos: as neutrinos become non-relativistic near equality, their energy density sources the field, supplying a physical trigger for the EDE epoch and potentially alleviating the coincidence problem. We investigate several realizations of this mechanism. For convex potentials and trajectories that adiabatically track the effective-potential minimum, the balance between the bare potential and the neutrino coupling bounds the scalar energy density in terms of the neutrino stress-energy trace. Combining this with the effective field theory (EFT) restriction on the coupling yields an estimated upper bound on the peak EDE fraction of order $10^{-2}$ for a benchmark interacting-neutrino mass of $0.5\\,\\mathrm{eV}$, which is below the $f_{\\rm EDE}\\sim0.1$ typically required to appreciably alleviate the Hubble tension. We test this prediction numerically using background-level Monte Carlo Markov Chain (MCMC) analyses for quartic and axion-like potentials, supplemented by background evolution calculations for a sextic potential. The numerical results favor small EDE fractions for the representative models considered, with the inferred Hubble constant remaining close to its $Λ$CDM value. Our results therefore place significant constraints on these realizations of neutrino-assisted EDE, while leaving open the possibility of more general potentials and dynamical trajectories.",
-      "published": "2026-12-04T18:59:47+00:00",
-      "url": "https://arxiv.org/pdf/2612.07982v1",
+      "id": "http://arxiv.org/abs/2612.19017v1",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+      "published": "2026-12-11T18:56:07+00:00",
+      "url": "https://arxiv.org/pdf/2612.19017v1",
       "authors": [
-        "Mary Gerhardinger",
-        "Tanvi Karwal",
-        "Justin Khoury",
-        "Meng-Xiang Lin",
-        "Jeremy Sakstein",
-        "Mark Trodden"
+        "Sabrina Reguyal",
+        "Noah D. Goodman"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07981v1",
-      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
-      "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.",
-      "published": "2026-12-04T18:59:46+00:00",
-      "url": "https://arxiv.org/pdf/2612.07981v1",
+      "id": "http://arxiv.org/abs/2612.19015v1",
+      "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+      "summary": "Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavior which influence the learnability of backdoor attacks remain unaccounted for. In this paper, we argue that a principled metric for measuring sample-specificity is necessary to enable fair and comprehensive evaluation. We first establish a universal representation of the poison sample generation process and theoretically demonstrate that sample-specificity arises exclusively from its nonlinear components. Based on this structural insight, we propose a dual-model evaluation framework, termed Sample-Specific Trigger Complexity (SSTC), which quantifies sample-specificity and supports ordinal comparison across attacks. The SSTC evaluation framework can measure any valid poison sample generation process, including both white-box and black-box ones. It can also exclude all known confounding factors when performing the measurement, including linear transform complexity, trigger appearance, perturbation intensity, showing the SSTC evaluation framework being both universal and accurate. Theoretical analysis and empirical results support the discriminative capability of SSTC and its consistency with the proposed characterization. We therefore advocate the adoption of SSTC in future backdoor attack studies to provide a more complete and structurally grounded evaluation.",
+      "published": "2026-12-11T18:55:43+00:00",
+      "url": "https://arxiv.org/pdf/2612.19015v1",
       "authors": [
-        "Qiushi Lyu",
-        "Qianlan Yang",
-        "Ziqi Pang",
-        "Dongxu Li",
-        "Wentao Wu",
-        "Aleksei Timofeev",
-        "Zhe Gan",
-        "Yu-Xiong Wang",
-        "Liang-Yan Gui"
+        "Jianyao Yin",
+        "Luca Arnaboldi",
+        "Pascal Berrang",
+        "Mark Ryan"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07976v1",
-      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
-      "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from generated frames and re-aims subsequent commands towards the planned trajectory. An online motion-response gain further compensates for generators that move farther than commanded. Evaluated with an independent pose estimator and recorded reference views, Re-Aim reduces position error across all eight tested models, by factors of 3 to 18 on five of them, while generally improving viewpoint agreement. These results establish closed-loop camera feedback as an effective and broadly applicable approach to improving controllability in video world models.",
-      "published": "2026-12-04T18:59:07+00:00",
-      "url": "https://arxiv.org/pdf/2612.07976v1",
+      "id": "http://arxiv.org/abs/2612.19012v1",
+      "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+      "summary": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, δ)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone under DP on real identities by forming groups of identities with a public hash and clipping the gradients per group, with a person and all of their images as the unit of privacy accounting. Unlike regular FR training, FaceDiP computes margin losses over ad-hoc prototypes estimated from the images of each training step, instead of storing class centers. We pretrain FaceDiP on eight synthetic datasets and fine-tune on WebFace42M, to our knowledge the largest FR training under an identity-level DP guarantee. FaceDiP raises the true match rate of its pretrained backbone to 90.31% at a false match rate of $10^{-4}$ on IJB-C at $\\varepsilon=8$, with an accuracy of 99.37% on LFW. At equal budget and compute, FaceDiP exceeds the best of six prior methods by 3.32% at this false match rate on IJB-C. We will release source code.",
+      "published": "2026-12-11T18:55:07+00:00",
+      "url": "https://arxiv.org/pdf/2612.19012v1",
       "authors": [
-        "Alican Karaomer",
-        "Yordanka Velikova",
-        "Liming Kuang",
-        "Luca Collorone",
-        "Sarah Parisot",
-        "Mert Kiray",
-        "Weihang Li",
-        "HyunJun Jung",
-        "Benjamin Busam"
+        "Ünsal Öztürk",
+        "Hatef Otroshi Shahreza",
+        "Sébastien Marcel"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07965v1",
-      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
-      "summary": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
-      "published": "2026-12-04T18:55:48+00:00",
-      "url": "https://arxiv.org/pdf/2612.07965v1",
+      "id": "http://arxiv.org/abs/2612.19002v1",
+      "title": "Protective-Action-Decision-Making during Rapid-Onset Hazards: Critical Decision Sequences and Concerns among Households and Small Businesses in Oklahoma",
+      "summary": "Effective risk communication and timely protective action are critical for reducing disaster risk, particularly during rapid-onset hazards such as tornadoes. This study examines protective-action decision-making during major tornado events in Oklahoma using 109 semi-structured interviews with affected household members and small-business owners. Interview transcripts were analyzed using qualitative thematic analysis to identify key behavioral, social, and contextual factors. Guided by the Protective Action Decision Model (PADM), individual behavioral decision trees were constructed for each interview and subsequently synthesized into consolidated household and small-business decision trees to capture decision pathways from warning reception through post-disaster recovery. Findings reveal that warning delays, unexpected hazard timing, shelter accessibility, household responsibilities, and physical limitations influenced the timing and sequence of protective actions. Trust and community networks supported warning verification and resource sharing played a critical role as well. While households primarily prioritized immediate safety and sheltering, small-business owners faced additional challenges related to infrastructure disruptions, operational continuity, and financial recovery. By integrating qualitative thematic analysis with decision-tree modeling, this study provides an interpretable framework for understanding how behavioral and contextual factors interact across sequential protective-action decisions. The findings offer practical insights for improving risk communication, strengthening community-based support networks, and identifying critical intervention points to enhance household and small-business disaster preparedness, response, and recovery.",
+      "published": "2026-12-11T18:51:37+00:00",
+      "url": "https://arxiv.org/pdf/2612.19002v1",
       "authors": [
-        "Myron Theocharakis",
-        "Hannah Lange",
-        "Tizian Blatz",
-        "Annabelle Bohrdt"
+        "Samiha Karim Subah",
+        "Richa Bhattarai",
+        "Shiko Wanjiku Gachunga",
+        "Hugh Gladwin",
+        "Arif Mohaimin Sadri"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07953v1",
-      "title": "Three Clocks Suffice for Undecidability of Timed Automata with Additive Constraints",
-      "summary": "Bérard and Dufourd studied timed automata whose guards may compare the sum of two clocks with a constant. They showed that emptiness is decidable with two clocks and undecidable with four, and left the case of three clocks open. We show that three clocks suffice for undecidability, by a reduction from the Post correspondence problem.",
-      "published": "2026-12-04T18:47:16+00:00",
-      "url": "https://arxiv.org/pdf/2612.07953v1",
+      "id": "http://arxiv.org/abs/2612.19001v1",
+      "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+      "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at known positions can remove this drift, as each detection provides an absolute, drift-free geometric constraint. Several recent systems still keep VIO alongside the gates, with its cost and blur sensitivity, while gate-only pipelines are limited by how precisely gates are detected and how fully their geometry is used. We present a gate-only real-time system using just a monocular rolling-shutter camera and an inertial measurement unit, with three contributions. First, we introduce a gate-corner detector trained predominantly on synthetic imagery, with domain adaptation to bridge the sim-to-real gap and a keypoint loss for geometric precision. Second, we propose a multi-gate global Perspective-n-Point formulation that fuses the corners of all visible gates into a single, well-conditioned pose. Third, we develop a dual-state Kalman filter that compensates for perception latency and shields the flight controller from the abrupt corrections of sparse updates. On a public high-speed racing dataset, the system achieves decimetre-level accuracy, comparable to the strongest prior monocular approach but without a VIO front-end, whereas inertial and visual-inertial baselines drift by metres. A robustness study shows graceful degradation as detections worsen. Deployed onboard at the Abu Dhabi Autonomous Racing League (A2RL), the system ran in real time and completed full multi-lap races from qualifying to the finals.",
+      "published": "2026-12-11T18:50:37+00:00",
+      "url": "https://arxiv.org/pdf/2612.19001v1",
       "authors": [
-        "Shankaranarayanan Krishna",
-        "Durgam Latha",
-        "Dion Reji"
+        "Rodrigo Da-Silva-Gomez",
+        "Javier Melero-Deza",
+        "Rafael Perez-Segui",
+        "Miguel Fernandez-Cortizas",
+        "Martín Molina",
+        "Pascual Campoy"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07943v1",
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
-      "published": "2026-12-04T18:41:24+00:00",
-      "url": "https://arxiv.org/pdf/2612.07943v1",
+      "id": "http://arxiv.org/abs/2612.19000v1",
+      "title": "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes",
+      "summary": "We establish a new framework for nonergodic quantum dynamics: many-body chiral pinning. We motivate two organizing principles behind this phenomenon: (P1) the presence of zero modes protected by chiral symmetries and (P2) the emergence of structured mobility in Krylov space in certain parameter regimes of the considered models, which enhances the overlap of certain initial configurations with the zero-mode subspace. We demonstrate this phenomenology in three families of spin models: Hamiltonian XY and scalar chiral ladders, as well as XY Floquet circuits. We numerically demonstrate that both the Loschmidt echo and the local magnetization retain an order-one memory of certain initial states, and show that this is robust to (local) disorder. Deep Krylov-space calculations reveal a core-halo structure that explains the exceptionally long-lived memory. Finally, we show that the effect persists for very large systems, and rigorous variational lower bounds establish that an order-one memory survives to very long times even in the thermodynamic limit, where its infinite-time fate remains open.",
+      "published": "2026-12-11T18:50:21+00:00",
+      "url": "https://arxiv.org/pdf/2612.19000v1",
       "authors": [
-        "Raphaël Couronné",
-        "Nicolas Berkouk",
-        "Benoît Marion",
-        "Javier Rojas Balderrama",
-        "Aurélien Bellet",
-        "Antoine Boutet",
-        "Patrick Bordes",
-        "Tudor Cebere",
-        "Nicolas Charbonnier",
-        "Mathieu Dagréou",
-        "Thomas Darricau",
-        "Gohar Dashyan",
-        "Romain Darous",
-        "Gaspard Defréville",
-        "Cédric Eichler",
-        "Micha Gorelick",
-        "Corentin Larroche",
-        "Lucas Magnana",
-        "Hugo Mania",
-        "Mohamed Maouche",
-        "Hanene Brachemi Meftah",
-        "César Pichon",
-        "Tom Seimandi",
-        "Lucas Serrano"
+        "Pavel Kos",
+        "Kristian Knakkergaard Nielsen"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07942v1",
-      "title": "Composition-pressure topological phase diagram of TlBi(S$_{1-x}$Se$_x$)$_2$ calibrated against photoemission: Band inversions at $Γ$ and $F$ and the origin of the Raman anomalies",
-      "summary": "We determine the bulk topological phase diagram of rhombohedral TlBi(S$_{1-x}$Se$_x$)$_2$ as a function of Se content $x$ and hydrostatic pressure from relativistic density-functional theory with all lattice degrees of freedom relaxed, and we place it on the experimental pressure axis. In PBE the strong-topological-insulator (STI) phase occupies a window of about 4 GPa bounded by the loss of the $Γ$ inversion and by the simultaneous inversion of the three $F$ points; leave-one-out tests fix both boundaries to within 0.04-0.7 GPa. PBE nevertheless classifies every composition as an STI at its equilibrium and at its measured lattice, in conflict with photoemission (ARPES), which finds a transition near $x=0.5$. We resolve this conflict with a single gap correction $Δ$ that opens the inverted gap at $Γ$ and the normal gap at $F$ by the same amount and that is evaluated at the measured lattices. Anchoring $Δ$ to the ARPES critical composition alone gives $Δ=0.38\\pm0.02$ eV. Without further adjustment, the calibrated phase diagram reproduces the bulk gaps of TlBiS$_2$ (0.19 eV) and TlBiSe$_2$ (0.19 eV at $Γ$, with the band edges at $Γ$), and it predicts the $Γ$ inversion of TlBiS$_2$ at $1.8_{-0.2}^{+0.3}$ GPa and the $F$ inversion of TlBiSe$_2$ at $2.5_{-0.3}^{+0.3}$ GPa, coinciding with the two Raman anomalies at 1.8 and 2.5 GPa. TlBiS$_2$ therefore turns from trivial into an STI under pressure and reaches the $Γ+3F$ phase only above its structural transition, whereas the 0.5 GPa Raman feature lies below every band inversion. The $Γ+3F$ phase has $Z_4=0$ and an even mirror Chern number, and it is the cation-ordered descendant of the SnTe-class topological crystalline insulator, with in-gap surface states on the mirror line.",
-      "published": "2026-12-04T18:41:22+00:00",
-      "url": "https://arxiv.org/pdf/2612.07942v1",
+      "id": "http://arxiv.org/abs/2612.18996v1",
+      "title": "Simple analyses of linear probing hashing with full and limited randomness",
+      "summary": "We provide simple analyses of linear probing hashing with full and with limited randomness. Our first result is a short proof of the exact linear probing formulas obtained by Knuth (1962) for the full randomness case. This is done by supplying a simple direct proof of a recurrence relation from which the results follow. Obtaining such a simple direct proof was explicitly mentioned by Knuth (1974) as an open problem. Next, we obtain a simple, {asymptotically tight} analysis of linear probing hashing when the hash function is chosen from a $5$-independent family of hash functions. This simplifies previous analyses given by Pagh, Pagh and Ružić (2009), and by Pătraşcu and Thorup (2015). Using a coupling argument, we then reduce the analysis of linear probing with almost-uniform hash functions to that with uniform hash functions of the same degree of independence on a smaller table. Finally, we extend our simple full-randomness analysis to an ordered variant of linear probing. The main purpose of this note is expository.",
+      "published": "2026-12-11T18:48:42+00:00",
+      "url": "https://arxiv.org/pdf/2612.18996v1",
       "authors": [
-        "Zahra Raeisdanaei",
-        "Mohammad Hossein Amirkhani",
-        "Amirhossein Ahmadkhan Kordbacheh"
+        "Uri Zwick"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.07939v1",
-      "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
-      "summary": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discretization and approximation techniques. Our solution leverages a visibility-based marching architecture with continuous analytical expressions for propagating the Reeds-Shepp distance function. We introduce a model to identify reachable and unreachable regions for Reeds-Shepp vehicles, accompanied by a comprehensive representation of the Reeds-Shepp distance function in both cases. Unlike existing approaches, our method computes locally optimal distances and smooth paths globally without discretizing vehicle orientations, motion primitives, or the PDE, and without gradient descent (GD) backtracking, ensuring both accuracy and computational efficiency. Extensive simulations in various environments demonstrate effective improvements over state-of-the-art methods, particularly in complex obstacle-rich scenarios. To facilitate adoption, we provide an open-source solver implemented in C++.",
-      "published": "2026-12-04T18:39:07+00:00",
-      "url": "https://arxiv.org/pdf/2612.07939v1",
+      "id": "http://arxiv.org/abs/2612.18995v1",
+      "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
+      "summary": "Since the early days of ultrafast pulse shaping technology, scientists have sought to tailor laser pulses to precisely control molecular dynamics. Theoretical calculations have played a key role towards this goal by providing insights into the control mechanisms. However, accurately modeling the laser-driven quantum dynamics in molecules remains a challenge and particularly so for the outstanding problem of spectroscopically differentiating the dynamics of isotopologues containing heavy elements. In this work, we present a theoretical framework for isotope-selective quantum control of ultrafast vibrational processes in the uranyl ion, enabling us to design optimally shaped IR pulses that steer the dynamics in a manner that enhances, on demand, a spectroscopic signature of $^{235}$UO$_{2}^{2+}$ over $^{238}$UO$_{2}^{2+}$ or vice versa. Our approach combines high-level electronic structure theory, simulations of vibrational quantum dynamics driven by a time-dependent IR pulse in a non-perturbative regime, and global methods for multiobjective optimization. Through this numerical analysis, we discover an optimal control mechanism that employs ultrafast vibrational excitation of the IR-active asymmetric stretch mode of UO$_{2}^{2+}$ followed by isotope-selective de-excitation, producing a large relative difference in the residual population of the first excited vibrational state between the two isotopologues. This effect, which can be detected spectroscopically, is stronger if ions are initially aligned by a preliminary pulse. While the isotope-selective spectral enhancement reported here is calculated in a small, gas-phase model system, the key findings can translate to larger uranyl complexes and condensed-phase environments, provided that vibrational coherence times are extended to about $2$~ps by cooling.",
+      "published": "2026-12-11T18:48:27+00:00",
+      "url": "https://arxiv.org/pdf/2612.18995v1",
       "authors": [
-        "Ibrahim Ibrahim",
-        "Wilm Decré",
-        "Jan Swevers"
+        "Juan E. Arias-Martinez",
+        "Mi'Kayla Word",
+        "Patrick J. Skrodzki",
+        "Pamela Bowlan",
+        "Mark W. Smith",
+        "Laura M. McCaslin",
+        "Constantin Brif"
       ],
       "source": "arxiv"
     }
