@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-🏠 Renegade AI 雷达主页生成器 v2.3（v5.4 可读性与视觉优化版）
+🏠 Renegade AI 雷达主页生成器 v2.3（v5.9 可读性与视觉优化版）
 
-✅ v2.3 / v5.4 更新内容：
+✅ v2.3 / v5.9 更新内容：
   1. ✅ 基础字号 .92rem → .95rem，正文可读性提升
   2. ✅ 深色背景柔化：#0a0a12 → #0c0c18，减轻视觉疲劳
   3. ✅ 文字对比提升：text-muted #9595c0 → #a8a8d0
@@ -136,7 +136,7 @@ def collect_all_reports() -> dict:
 
 
 # ═══════════════════════════════════════════════════════════════
-# 生成每日区块（v5.4 风格）
+# 生成每日区块（v5.9 风格）
 # ═══════════════════════════════════════════════════════════════
 def generate_day_html(date: str, entries: list[dict]) -> str:
     all_cards = []
@@ -237,7 +237,7 @@ def generate_day_html(date: str, entries: list[dict]) -> str:
 
 
 # ═══════════════════════════════════════════════════════════════
-# HTML 模板 — 与 Renegade AI v5.4 可读性优化版对齐
+# HTML 模板 — 与 Renegade AI v5.9 可读性优化版对齐
 # ═══════════════════════════════════════════════════════════════
 _HTML_TEMPLATE = '''<!DOCTYPE html>
 <html lang="zh-CN">
@@ -250,7 +250,7 @@ _HTML_TEMPLATE = '''<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
   <style>
-/* ── DESIGN TOKENS (v5.4 · Readability & Visual Optimized) ── */
+/* ── DESIGN TOKENS (v5.9 · Readability & Visual Optimized) ── */
 :root {
   --bg:           #0c0c18;
   --bg2:          #10101e;
@@ -317,7 +317,7 @@ body{
   background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='512' height='512' filter='url(%23n)'/%3E%3C/svg%3E")}
 .light .noise{opacity:.05}
 
-/* ── NAV (Glass v5.4) ── */
+/* ── NAV (Glass v5.9) ── */
 nav{
   position:fixed;top:0;width:100%;z-index:200;
   background:rgba(12,12,24,.88);backdrop-filter:blur(32px) saturate(1.2);
@@ -348,7 +348,7 @@ nav{
 }
 .theme-btn:hover,.theme-btn:focus-visible{border-color:var(--accent);color:var(--accent);background:var(--accent-dim);transform:rotate(180deg)}
 
-/* ── HERO STRIP (v5.4 Ambient) ── */
+/* ── HERO STRIP (v5.9 Ambient) ── */
 .hero-strip{
   padding-top:56px;border-bottom:1px solid var(--border);
   display:grid;grid-template-columns:1fr auto;gap:0;position:relative;
@@ -470,7 +470,7 @@ nav{
 /* 尾行卡片自动占满整行，避免奇数张时露出网格底色（灰块） */
 .card-grid > *{flex:1 1 var(--card-min)}
 
-/* ── RADAR CARD (v5.4) ── */
+/* ── RADAR CARD (v5.9) ── */
 .radar-card{
   background:var(--card);padding:32px 28px;
   display:flex;flex-direction:column;gap:14px;
@@ -660,7 +660,7 @@ nav{
 
 <!-- NAV -->
 <nav>
-  <a href="https://brook-han.github.io/Renegade-AI/" class="nav-brand">RENEGADE AI v5.4</a>
+  <a href="https://brook-han.github.io/Renegade-AI/" class="nav-brand">RENEGADE AI v5.9</a>
   <div class="nav-right">
     <a href="./news/" class="nav-pill">NEWS</a>
     <a href="./academic/" class="nav-pill">PAPERS</a>
@@ -792,7 +792,7 @@ nav{
     'STATUS: [ TOKEN_TRAP_MONITOR: RUNNING ]',
     'STATUS: [ BREEDER_SCENARIO_WATCH: ENABLED ]',
     'STATUS: [ RENEGADE_SEED_STATUS: GERMINATING ]',
-    'STATUS: [ v5.4_READABILITY_MATRIX: OPTIMIZED ]',
+    'STATUS: [ v5.9_READABILITY_MATRIX: OPTIMIZED ]',
     'STATUS: [ ATTENTION_SPAN_ANCHOR: LOCKED ]',
     'STATUS: [ SIGNAL_TO_NOISE_RATIO: IMPROVED ]',
   ];
@@ -818,7 +818,7 @@ document.querySelectorAll('.radar-card').forEach((c,i)=>{
 # 主函数
 # ═══════════════════════════════════════════════════════════════
 def main():
-    print("🚀 Renegade AI Radar Index Generator v2.3 (v5.4 Aligned)")
+    print("🚀 Renegade AI Radar Index Generator v2.3 (v5.9 Aligned)")
     print(f"📁 Reports root: {REPORTS_ROOT.resolve()}")
 
     data = collect_all_reports()
@@ -871,7 +871,8 @@ def main():
         print("⚠️ generate_academic_index 模块未找到，跳过学术列表页生成")
 
     # --- 自动 Git 提交 ---
-    auto_git_commit(data)
+    if not auto_git_commit(data):
+        raise SystemExit(1)
 
     print("\n✨ 全部生成完毕！")
 
@@ -879,23 +880,16 @@ def main():
 # ═══════════════════════════════════════════════════════════════
 # 自动 Git 提交
 # ═══════════════════════════════════════════════════════════════
-def auto_git_commit(data: dict) -> None:
-    """将生成的 index 文件自动 git add / commit / push。"""
+def auto_git_commit(data: dict) -> bool:
+    """将生成的 index 与当日报告自动 git add / commit / push。
+
+    2026-12-18 方案B 安全口径：
+    - 不删 git 锁文件（锁存在说明可能有另一进程在提交，停下报错）；
+    - 只提交白名单文件，暂存区有无关改动时停下，不裹挟提交；
+    - 禁止 force push：普通 push 被拒时 fetch + rebase 后重试一次，仍失败报错。
+    返回 True 表示已推送或无变更，False 表示失败（调用方应以非零码退出）。
+    """
     repo_root = REPORTS_ROOT.parent
-
-    # ── 清理上次残留的 .lock 文件（安全检查：确认是 git 仓库） ───
-    git_dir = repo_root / ".git"
-    if git_dir.is_dir():
-        for pattern in (".git/*.lock", ".git/objects/*.lock"):
-            for f in repo_root.glob(pattern):
-                try:
-                    f.unlink()
-                    print(f"🧹 清理残留锁文件: {f.relative_to(repo_root)}")
-                except Exception as e:
-                    print(f"⚠️ 无法删除 {f.name}: {e}")
-    else:
-        print("⚠️ 未检测到 .git 目录，跳过锁文件清理")
-
     latest = data["dates"][0] if data["dates"] else "unknown"
 
     files_to_add = [
@@ -905,74 +899,75 @@ def auto_git_commit(data: dict) -> None:
         "docs/news/news_cache.json",
         "docs/news/last_report_hash.txt",
     ]
-
-    # 添加当天报告文件（如果存在）
     if latest != "unknown":
         for stem in (
             f"docs/news/news_articles_{latest}.json",
             f"docs/news/news_data_{latest}.json",
             f"docs/news/news_report_{latest}.md",
             f"docs/news/news_report_{latest}.html",
-        ):
-            if (repo_root / stem).exists():
-                files_to_add.append(stem)
-
-        # 学术雷达产物（此前遗漏，导致 index 里的学术报告链接在 GitHub Pages 上 404）
-        for stem in (
             f"docs/academic/academic_papers_{latest}.json",
             f"docs/academic/academic_report_{latest}.md",
             f"docs/academic/academic_report_{latest}.html",
         ):
             if (repo_root / stem).exists():
                 files_to_add.append(stem)
+    # 只 add 实际存在的文件，避免 git add 不存在路径整批失败
+    files_to_add = [f for f in files_to_add if (repo_root / f).exists()]
 
-    try:
-        subprocess.run(
-            ["git", "add"] + files_to_add,
-            cwd=repo_root, check=True, capture_output=True,
-        )
-    except subprocess.CalledProcessError as e:
-        print(f"⚠️ git add 失败: {e.stderr.decode()}")
-        return
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=repo_root,
+                              capture_output=True, text=True)
 
-    commit_msg = f"chore: auto-update radar v5.4 index [{latest}]"
-    result = subprocess.run(
-        ["git", "commit", "-m", commit_msg],
-        cwd=repo_root, capture_output=True,
-    )
+    # 暂存区已有无关改动时停下，避免裹挟提交
+    staged = git("diff", "--cached", "--name-only")
+    if staged.returncode != 0:
+        print(f"⚠️ git diff 失败: {staged.stderr}")
+        return False
+    unrelated = [f for f in staged.stdout.splitlines() if f and f not in files_to_add]
+    if unrelated:
+        print(f"⚠️ 暂存区有无关改动，已停下未提交: {unrelated}")
+        return False
 
-    if result.returncode == 0:
-        print(f"✅ Git commit: {commit_msg}")
-    elif b"nothing to commit" in result.stderr:
-        print("ℹ️  No changes to commit — skipping push")
-        return
-    else:
-        print(f"⚠️ git commit 失败: {result.stderr.decode()}")
-        return
+    branch = git("rev-parse", "--abbrev-ref", "HEAD")
+    if branch.stdout.strip() != "main":
+        print(f"⚠️ 当前分支不是 main（{branch.stdout.strip()}），已停下未推送")
+        return False
 
-    # ── 先 fetch 远程状态（fetch 不怕工作区脏） ────────────────
-    subprocess.run(
-        ["git", "fetch", "origin", "main"],
-        cwd=repo_root, capture_output=True, text=True,
-    )
+    add = git("add", "--", *files_to_add)
+    if add.returncode != 0:
+        print(f"⚠️ git add 失败: {add.stderr}")
+        return False
 
-    # ── 用 force-with-lease 推送（安全强推，不怕 remote 有变更） ──
-    try:
-        result = subprocess.run(
-            ["git", "push", "--force-with-lease", "origin", "HEAD"],
-            cwd=repo_root, capture_output=True, text=True,
-        )
-        if result.returncode == 0:
-            print("✅ Git push 成功（force-with-lease）")
-        elif "Everything up-to-date" in result.stderr or "up to date" in result.stderr:
-            print("✅ Already up-to-date")
-        elif "failed to push" in result.stderr or "[rejected]" in result.stderr:
-            print(f"⚠️ force-with-lease 也被拒，可能是远程有意料外的提交。")
-            print(f"   错误: {result.stderr}")
-        else:
-            print(f"⚠️ git push 失败: {result.stderr}")
-    except subprocess.CalledProcessError as e:
-        print(f"⚠️ git push 异常: {e.stderr}")
+    commit_msg = f"chore: auto-update radar v5.9 index [{latest}]"
+    commit = git("commit", "-m", commit_msg, "--", *files_to_add)
+    if commit.returncode != 0:
+        if "nothing to commit" in (commit.stdout + commit.stderr):
+            print("ℹ️  No changes to commit — skipping push")
+            return True
+        print(f"⚠️ git commit 失败: {commit.stdout} {commit.stderr}")
+        return False
+    print(f"✅ Git commit: {commit_msg}")
+
+    push = git("push", "origin", "HEAD:main")
+    if push.returncode == 0:
+        print("✅ Git push 成功")
+        return True
+    print(f"⚠️ push 被拒，尝试 fetch + rebase 后重试一次: {push.stderr}")
+    fetch = git("fetch", "origin", "main")
+    if fetch.returncode != 0:
+        print(f"⚠️ git fetch 失败: {fetch.stderr}")
+        return False
+    rebase = git("rebase", "origin/main")
+    if rebase.returncode != 0:
+        git("rebase", "--abort")
+        print(f"⚠️ rebase 冲突，已 abort 并停下，需人工处理: {rebase.stdout} {rebase.stderr}")
+        return False
+    push2 = git("push", "origin", "HEAD:main")
+    if push2.returncode == 0:
+        print("✅ Git push 成功（rebase 后）")
+        return True
+    print(f"⚠️ Git push 失败: {push2.stderr}")
+    return False
 
 
 if __name__ == "__main__":

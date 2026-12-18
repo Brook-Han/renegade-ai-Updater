@@ -6,6 +6,16 @@
 # ═══════════════════════════════════════════════════════════════
 set -uo pipefail  # 故意不加 -e，让单个步骤失败不影响后续
 
+# ── 2026-12-18 方案B：launchd/本地日报停用 ─────────────────────
+# WorkBuddy 为唯一新闻日报生产者；学术雷达由 GitHub Actions 每周一运行。
+# 本脚本默认直接退出，避免与 WorkBuddy 双写同一批产物。
+# 确需手动本地运行时：RADAR_LOCAL_ENABLE=1 bash scripts/daily_update.sh
+# （手动前先确认 WorkBuddy 当日未运行。）
+if [ "${RADAR_LOCAL_ENABLE:-0}" != "1" ]; then
+    echo "⏸️ 本地雷达已停用（方案B，2026-12-18）。手动运行请加 RADAR_LOCAL_ENABLE=1。"
+    exit 0
+fi
+
 # ── 路径 ──────────────────────────────────────────────────────
 SCRIPT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 LOG_DIR="$SCRIPT_DIR/logs"
@@ -22,11 +32,11 @@ log() {
 check_deps() {
     log "🔍 检查 Python 依赖..."
     local MISSING=0
-    python3 -c "import openai" 2>/dev/null || { log "   ❌ 缺少 openai"; MISSING=1; }
-    python3 -c "import feedparser" 2>/dev/null || { log "   ❌ 缺少 feedparser"; MISSING=1; }
-    python3 -c "import dotenv" 2>/dev/null || { log "   ❌ 缺少 python-dotenv"; MISSING=1; }
-    python3 -c "import requests" 2>/dev/null || { log "   ❌ 缺少 requests"; MISSING=1; }
-    python3 -c "import lxml" 2>/dev/null || { log "   ❌ 缺少 lxml"; MISSING=1; }
+    venv/bin/python3 -c "import openai" 2>/dev/null || { log "   ❌ 缺少 openai"; MISSING=1; }
+    venv/bin/python3 -c "import feedparser" 2>/dev/null || { log "   ❌ 缺少 feedparser"; MISSING=1; }
+    venv/bin/python3 -c "import dotenv" 2>/dev/null || { log "   ❌ 缺少 python-dotenv"; MISSING=1; }
+    venv/bin/python3 -c "import requests" 2>/dev/null || { log "   ❌ 缺少 requests"; MISSING=1; }
+    venv/bin/python3 -c "import lxml" 2>/dev/null || { log "   ❌ 缺少 lxml"; MISSING=1; }
 
     if [ "$MISSING" -ne 0 ]; then
         log ""
@@ -48,7 +58,7 @@ run_news_radar() {
     log "═══════════════════════════════════════════"
 
     cd "$SCRIPT_DIR"
-    python3 news_radar.py --force >> "$LOG_FILE" 2>&1
+    venv/bin/python3 news_radar.py --force >> "$LOG_FILE" 2>&1
     local RC=$?
 
     if [ $RC -eq 0 ]; then
@@ -76,7 +86,7 @@ run_academic_radar() {
     [ "$TODAY_DOW" != "1" ] && return
 
     cd "$SCRIPT_DIR"
-    python3 academic_radar.py --force >> "$LOG_FILE" 2>&1
+    venv/bin/python3 academic_radar.py --force >> "$LOG_FILE" 2>&1
     local RC=$?
 
     if [ $RC -eq 0 ]; then
@@ -95,7 +105,7 @@ run_index_generator() {
     log "═══════════════════════════════════════════"
 
     cd "$SCRIPT_DIR"
-    python3 radar_index_generator.py 2>&1 | tee -a "$LOG_FILE"
+    venv/bin/python3 radar_index_generator.py 2>&1 | tee -a "$LOG_FILE"
     local RC=${PIPESTATUS[0]}
 
     if [ $RC -eq 0 ]; then
