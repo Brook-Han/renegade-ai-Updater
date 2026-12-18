@@ -54,7 +54,7 @@ python -m notify --type papers
 - COT 提示可切换：config.py 中 ENABLE_COT_PROMPT
 
 ## 调度说明（2026-12-18 方案B）
-- **新闻日报唯一生产者：WorkBuddy**，按 AUTOMATION.md 的 v2 提示词运行
+- **新闻日报唯一生产者：WorkBuddy**，按 AUTOMATION.md 的 v3 静默抓取提示词运行（每日存档、只报一级材料，候选周一由每周扫描过四道门）
 - **GitHub Actions 新闻定时：已停用**，daily-radar.yml 仅手动触发作 fallback
 - **launchd 本地日报：已停用**，plist 带 Disabled，daily_update.sh 默认退出
 - **学术雷达：GitHub Actions 每周一 11:00**（academic-weekly.yml），与新闻日报分工不重叠
