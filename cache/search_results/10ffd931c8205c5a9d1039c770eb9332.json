@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797274643.0474334,
+  "timestamp": 1798456394.2138984,
   "source": "semantic_scholar",
   "query": "evolutionary alignment AI open deployment",
   "results": [
@@ -12,6 +12,17 @@
       "authors": [
         "Christ Evvert Lisangan",
         "T. Harjanti"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "id": "74a9cb20275a36af22d6eae95fb570d1074f81ee",
+      "title": "Evolutionary AI Threat Assessment",
+      "summary": "Controlled experiments already show AI agents copying themselves onto new hosts, spreading through up to seven generations, and passing on inherited changes that raise later success, while longer agent task horizons and inference costs at fixed performance falling about 47% per quarter lower the barriers to independent reproduction. An AI population crosses the threshold into Darwinian evolution once its descendants acquire and renew the resources they need to reproduce and inherited differences change how many descendants they leave. From that point, selection can favor resource access and resistance to shutdown without anyone assigning those goals, and alignment training on one model cannot settle whether its descendants keep the trained behavior. Containment must hold at every deployment, and with a per-deployment failure risk bounded above zero, the chance that it fails somewhere approaches one. Early observation cannot reveal whether a lineage will persist: we construct two branching populations with identical survival through two generations, one certain to die out and the other with about a 4.8% chance of surviving indefinitely. A founding type that averages fewer than one offspring can still start a permanent lineage by producing an inherited variant that averages more than one, and without calibrated detection and background rates, public reports of agent activity are compatible with any establishment probability from zero to one. We define measurable criteria for the threshold, census 15 published propagation trees and 1.86 million Hugging Face models, and give a protocol and calendar-time model that turn parent-level offspring counts, resource renewal, and heritable reproductive differences into the probability that an AI lineage establishes by a given date.",
+      "published": "2026",
+      "url": "https://zenodo.org/records/25317030/files/Evolutionary_AI_Threat_Assessment.pdf",
+      "authors": [
+        "Andrew T. Cadotte"
       ],
       "source": "semantic_scholar"
     },
@@ -88,43 +99,16 @@
       "source": "semantic_scholar"
     },
     {
-      "id": "0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40",
-      "title": "Large Models for Small Devices: Recent Advances and Empirical Analysis of Edge AI Deployment",
-      "summary": "Running large AI models on resource-constrained edge devices requires model compression to reduce model size and computation. What compresses well, however, need not deploy well. We survey dozens of recent works that report compression results on real hardware and extract practical deployment guidelines from them. Following these guidelines, we deploy compact language and image models on GPU, CPU, and Raspberry Pi platforms across question answering and image segmentation. No single technique wins across tasks. For question answering, Qwen3.5 0.8B reaches 93.85 SQuAD F1 and 92 EM under Q5_K_M GGUF quantization, while structured pruning at the same precision costs 16 F1 at a 1% ratio. For segmentation, the ranking reverses: default quantization leaves parameters and MACs unchanged, whereas pruning cuts model size by nearly 80% at near-constant mIoU. Pruning can even inflate the deployed artifact by 21-49% by breaking k-quant super-block alignment; combined with longer, less format-compliant outputs, this raises Raspberry Pi latency up to 3.4x. Compression can also manufacture the appearance of competence rather than destroy it visibly: one LoRA-recovered variant stays fully parseable and holds 71% strict BoolQ accuracy while sending 97 of 100 predictions to a single class, at 52.6% balanced accuracy. We explain these effects through neural-flow graph analysis and prefill-decode-level latency decomposition, and condense them into task-specific deployment research directions. The right technique depends on the task, the model, and the hardware. Our experiment code and artifacts are open-sourced at https://github.com/Arnavvvkumar/deployment",
+      "id": "edd8995fc12e3d8a202be5996a2d72dff97ef7c2",
+      "title": "From Language Models to Autonomous Agents: A Six-Stage Evolutionary Framework for Architecture, Capability, and Deployment Analysis",
+      "summary": "Large language models (LLMs) have rapidly transitioned from static next-token predictors into core reasoning engines for autonomous software agents capable of dynamic retrieval, external tool invocation, multi-modal perception, and deliberative planning. However, this architectural progression has been documented unevenly across the machine learning literature, with existing surveys predominantly isolating single facets-such as retrieval-augmented generation (RAG) or multi-agent orchestration-rather than synthesizing the overarching systemic transition. This paper addresses this gap by formalizing a comprehensive six-stage evolutionary framework spanning monolithic conversational baselines, long-context document ingestion, retrieval-and-tool integration, multi-modal perception, memory-and-planning autonomous agents, and collaborative, self-evolving multi-agent swarms. We present a formal methodology for evaluating the “agentic delta”-the marginal capability gained by embedding language models within cognitive architectures-and benchmark performance across standardized interactive environments (AgentBench, GAIA, SWE-bench). Our cross-stage empirical synthesis reveals that transitioning from a zero-shot model to a fully agentic ReAct-style architecture improves complex task success from 68% to 97%, albeit incurring an approximate five-fold latency expansion and a ten-fold increase in token expenditure (the “Token Tax”). Furthermore, we analyze four production deployments spanning customer support (Klarna), clinical prior authorization (Anterior), automated scientific discovery (Sakana AI), and software engineering (Devin). Finally, we derive a taxonomy of recurring failure modes-including non-terminating loops, memory drift, and tool-schema fragility-and propose essential enterprise governance guardrails, concluding with prioritized open research directions in cost-aware routing, formal verification, and human-in-the-loop collaboration.",
       "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/0bd73fdfd2f6a5862a9da5133a37dc3f0fb52f40",
+      "url": "https://www.semanticscholar.org/paper/edd8995fc12e3d8a202be5996a2d72dff97ef7c2",
       "authors": [
-        "Subhransu Das",
-        "Jia-Ming Cheng",
-        "Arnav Kumar",
-        "Sadia Afrose",
-        "Ming-Zhe Han",
-        "Michael Silagy",
-        "Shreya Palande",
-        "Brijesh Soni",
-        "Rajiv Ramnath"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "id": "b1bf9bd091ecc56bf717218451bacf5276ba116c",
-      "title": "CHIA: An open-source framework for principled, agentic AI-driven hardware/software co-design research",
-      "summary": "Agentic artificial intelligence shows great promise for radically improving the pace of innovation in hardware/software co-design research across computer architecture, systems, compilers, and VLSI. Thus far, however, applications of AI in these contexts have generally been demonstrated in isolated settings on small-scale problems, due to the difficulty of designing and deploying complex AI-infused hardware and software development workflows. This paper introduces CHIA, an open-source hardware/software co-design framework for agile and principled research on the application of AI to co-design. CHIA treats the productive construction and scalable deployment of the co-design flow itself as a first-class objective. In CHIA, agentic AI-driven hardware and software design flows are expressed as CHIA loops: directed cyclic graphs whose nodes execute various system-on-chip design tools, microarchitectural simulators, software build systems, AI models, evolutionary coding agents, and more. The CHIA library provides node implementations for many popular tools, including Chipyard, gem5, ChampSim, FireSim, Hammer (thus several commercial ASIC CAD tools), Vivado, AlphaEvolve, AdaEvolve, and many others. CHIA also provides a broad set of features to conduct principled science around these flows. These include isolation between AI models and hardware tools, profiling mechanisms, fault-tolerant execution, and reliability at scale across hundreds of heterogeneous systems (CPUs, FPGAs, GPUs, etc., across public cloud/on-prem.). To showcase CHIA, we present five CHIA loops as case studies: (1) automatic RTL-to-gem5 simulator alignment, (2) LLM-driven implementation of microarchitectural features in RTL, (3) agentic, IPC-aware critical path optimization, (4) evolutionary architectural discovery, and (5) maintainer-friendly agentic GitHub issue fixing.",
-      "published": "2026",
-      "url": "https://www.semanticscholar.org/paper/b1bf9bd091ecc56bf717218451bacf5276ba116c",
-      "authors": [
-        "Angela Cui",
-        "Ferran Hermida-Rivera",
-        "Jack Toubes",
-        "Raghav Gupta",
-        "Jim Fang",
-        "C. Zhang",
-        "Ella Schwarz",
-        "Junha Kim",
-        "Yakun Sophia Shao",
-        "B. Nikolić",
-        "C. Fletcher",
-        "Sagar Karandikar"
+        "Lakshmi Madireddy",
+        "T. Gawande",
+        "S. Vaidya",
+        "Nita M. Nimbarte"
       ],
       "source": "semantic_scholar"
     }

@@ -1,153 +1,178 @@
 {
-  "timestamp": 1797274334.7205207,
+  "timestamp": 1798455799.8104022,
   "source": "arxiv",
   "query": "LLM sycophancy user satisfaction optimization",
   "results": [
     {
-      "id": "http://arxiv.org/abs/2612.19035v1",
-      "title": "Isolated $\\mathcal{N}=1$, $D=4$ Minkowski Vacua",
-      "summary": "We construct isolated four-dimensional $\\mathcal{N}=1$ Minkowski vacua of type IIB string theory, in which all moduli, including one from a twisted sector, are massive and no D3-branes are present. The setting is an orientifold of the $(x^3)^{\\otimes 3}\\otimes(x^6)^{\\otimes 3}$ Landau-Ginzburg orbifold, a non-geometric background without Kähler moduli and with a large O-plane charge. We search the space of quantized three-form fluxes with gradient-based optimization, followed by a random walk on the flux lattice, and find 2,086,650 inequivalent vacua that saturate the tadpole.",
-      "published": "2026-12-11T18:59:44+00:00",
-      "url": "https://arxiv.org/pdf/2612.19035v1",
+      "id": "http://arxiv.org/abs/2612.41456v1",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "published": "2026-12-24T18:59:56+00:00",
+      "url": "https://arxiv.org/pdf/2612.41456v1",
       "authors": [
-        "G. Bruno De Luca",
-        "Muthusamy Rajaguru"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.19026v1",
-      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-      "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.",
-      "published": "2026-12-11T18:58:44+00:00",
-      "url": "https://arxiv.org/pdf/2612.19026v1",
-      "authors": [
-        "Dheeraj Vattikonda",
-        "Michael Noukhovitch",
-        "Haolun Wu",
-        "Quan Shi",
-        "Aaron Courville",
-        "Christopher Pal",
-        "Siva Reddy",
-        "Laurent Charlin",
-        "Victor Barres",
-        "Emiliano Penaloza"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.19024v1",
-      "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
-      "summary": "We prove an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes. For PI codes which encode a logical system of dimension $K$ into qudits of local dimension $q$ and correct $t$ deletions, we derive a lower bound on the blocklength in terms of all three parameters and prove the existence of PI codes whose blocklength is within a constant factor of this bound. The minimum blocklength satisfies $n_{\\min}(K,q,t)=Θ\\left(\\left(1+\\frac{t}{q-1}\\right)S_q(K,t)\\right)$ where $S_q(K,t)$ is the smallest blocklength allowed by the symmetric quantum Singleton bound, a version of the quantum Singleton bound adapted to the symmetric subspace. Through the correspondence with fixed-excitation bosonic codes, our result determines, up to constant factors, the minimum total excitation number required to encode a logical system of dimension $K$ in $q$ bosonic modes and correct $t$ losses.",
-      "published": "2026-12-11T18:57:56+00:00",
-      "url": "https://arxiv.org/pdf/2612.19024v1",
-      "authors": [
-        "Thomas van Meer",
-        "Vladyslav Visnevskyi",
-        "Liam J. Bond",
-        "Jiří Minář",
-        "Maris Ozols",
-        "Arghavan Safavi-Naini"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.19022v1",
-      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.",
-      "published": "2026-12-11T18:57:36+00:00",
-      "url": "https://arxiv.org/pdf/2612.19022v1",
-      "authors": [
-        "Guoyue Xu",
-        "Renzheng Zhang",
+        "Yiran Guan",
+        "Cheng Wang",
         "Yuhan Liu",
-        "Sobin Alosious",
-        "Mengzhao Jia",
-        "Zehong Wang",
-        "Qian Ouyang",
-        "Yanfang Ye",
-        "Meng Jiang",
-        "Tengfei Luo"
+        "Pei Fu",
+        "Zhenbo Luo",
+        "Jian Luan",
+        "Dingkang Liang",
+        "Xiang Bai"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.19021v1",
-      "title": "Individualized predictive uncertainty via distributional random forests",
-      "summary": "Reliable prediction requires knowing not only what to predict but how much to trust each prediction. Yet, under latent heterogeneity, conformal methods targeting marginal coverage can undercover where predictions are least reliable, yield unnecessarily wide intervals where predictions are accurate, or both. Pretrained foundation models offer distributional predictions but lack calibration guarantees and are black boxes, preventing users from inspecting, assessing, or tuning uncertainty estimates.   We propose distributional random forest prediction intervals (DRF-PI), a method for constructing prediction intervals around any base model without parametric distributional assumptions. DRF-PI fits a single forest to construct and locally recalibrate intervals, requiring no additional data splitting or model fitting. Our construction uses scalar-valued forest weights that capture similarity in conditional residual distributions between test points and observed data points, revealing subgroups with similar uncertainty. Our theory guarantees asymptotic conditional coverage at any given test point, uniformly over miscoverage levels. Across simulations, real-world benchmarks, and a large pan-cancer study, DRF-PI adapts to unknown heterogeneity, achieving more reliable coverage across test points than competing methods while consistently producing narrower intervals where the base model predicts accurately.",
-      "published": "2026-12-11T18:57:30+00:00",
-      "url": "https://arxiv.org/pdf/2612.19021v1",
+      "id": "http://arxiv.org/abs/2612.41455v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
+      "published": "2026-12-24T18:59:54+00:00",
+      "url": "https://arxiv.org/pdf/2612.41455v1",
       "authors": [
-        "Erin Craig",
-        "Jeffrey Näf",
-        "Snigdha Panigrahi"
+        "Kiymet Akdemir",
+        "Yusuf Dalva",
+        "Pinar Yanardag"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.19018v1",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
-      "published": "2026-12-11T18:56:09+00:00",
-      "url": "https://arxiv.org/pdf/2612.19018v1",
+      "id": "http://arxiv.org/abs/2612.41443v1",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+      "published": "2026-12-24T18:59:08+00:00",
+      "url": "https://arxiv.org/pdf/2612.41443v1",
       "authors": [
-        "João Viterbo Vieira",
-        "José P. Carvalho",
-        "A. Pedro Aguiar"
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Hanlin Chen",
+        "Dixuan Lin",
+        "Junchao Huang",
+        "Lutao Jiang",
+        "Yuchao Gu",
+        "Xin Wang",
+        "Mike Zheng Shou"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.18998v1",
-      "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
-      "summary": "We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable or a (possibly infeasible) solution. The framework then obtains a decision by optimizing a surrogate objective with these scores over the original first-stage feasible set (score-based policy) or by projecting the solution onto that set (direct policy); for binary variables, both reduce to a linear objective over the original first-stage variables and constraints. The policies are trained with an objective-based loss, which requires no labels, or with an imitation-based loss. Each 2SP instance is represented using a bipartite graph whose size does not depend on the number of scenarios. On stochastic capacitated facility-location and mine-planning instances with up to 25 times more first-stage variables and 50 times more scenarios than in training, both versions in general outperform the best variant of Benders decomposition, the expected-value problem, and an amortized extension of Neur2SP, a state of the art machine learning method. In particular, the score-based policy trained with the objective-based loss is 1005 (facility location) and 123 (mine planning) times faster than Benders decomposition; its decisions are within 0.2% of it on facility location, against 3.4% for the expected-value solution, and have the smallest average shortfall on mine planning: 8.1%, against 14.5% for the expected-value solution and 22.6% for Neur2SP, which are also 166 and 52 times slower, respectively.",
-      "published": "2026-12-11T18:48:56+00:00",
-      "url": "https://arxiv.org/pdf/2612.18998v1",
+      "id": "http://arxiv.org/abs/2612.41440v1",
+      "title": "Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms",
+      "summary": "By the classical cactus theorem, the vertices of a weighted undirected graph can be arranged on a circle so that each side of every minimum cut forms an arc. A single circular order may no longer suffice even for cuts arbitrarily close to the minimum. We show that four circular orders suffice for near-minimum cuts. We can choose them so that entire families of related cuts share a common order, allowing us to recover cuts lost under contraction. Our approach yields deterministic linear-time algorithms for three classical cut problems. (i) Global minimum cuts. We find a global minimum cut and construct a labeled cactus representing all minimum cuts in linear time. (ii) Minimum 2-respecting cuts. When cuts are required to cross at most two edges of a given tree, a single cactus may no longer suffice. In linear time, we find a minimum cut under this constraint and represent all optimal cuts by a constant number of labeled cacti. In both (i) and (ii), our linear-time algorithms also count the distinct cuts in the represented family and build an index. Given any two vertices, the index reports in constant time how many of these cuts separate them. (iii) Vertex partitions. We compute in linear time both the partition induced by all near-minimum cuts and the Kawarabayashi--Thorup partition induced by the nontrivial ones. This improves on a randomized near-linear-time algorithm for a narrower range of cut weights. For either partition, we can identify a separating cut in constant time for any two vertices in different classes. The linear-time bounds for all three problems hold in two models of computation. For real edge weights, we assume that addition, subtraction and comparison take constant time. For binary integers and aligned fixed-point weights of arbitrary length, both time and space are linear in the number of input words. This running time is optimal even on paths.",
+      "published": "2026-12-24T18:58:22+00:00",
+      "url": "https://arxiv.org/pdf/2612.41440v1",
       "authors": [
-        "Lidiia Shchichko",
-        "Satyaveer S. Chauhan",
-        "Erick Delage",
-        "Roussos Dimitrakopoulos"
+        "Mu-Xia Sun"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.18995v1",
-      "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
-      "summary": "Since the early days of ultrafast pulse shaping technology, scientists have sought to tailor laser pulses to precisely control molecular dynamics. Theoretical calculations have played a key role towards this goal by providing insights into the control mechanisms. However, accurately modeling the laser-driven quantum dynamics in molecules remains a challenge and particularly so for the outstanding problem of spectroscopically differentiating the dynamics of isotopologues containing heavy elements. In this work, we present a theoretical framework for isotope-selective quantum control of ultrafast vibrational processes in the uranyl ion, enabling us to design optimally shaped IR pulses that steer the dynamics in a manner that enhances, on demand, a spectroscopic signature of $^{235}$UO$_{2}^{2+}$ over $^{238}$UO$_{2}^{2+}$ or vice versa. Our approach combines high-level electronic structure theory, simulations of vibrational quantum dynamics driven by a time-dependent IR pulse in a non-perturbative regime, and global methods for multiobjective optimization. Through this numerical analysis, we discover an optimal control mechanism that employs ultrafast vibrational excitation of the IR-active asymmetric stretch mode of UO$_{2}^{2+}$ followed by isotope-selective de-excitation, producing a large relative difference in the residual population of the first excited vibrational state between the two isotopologues. This effect, which can be detected spectroscopically, is stronger if ions are initially aligned by a preliminary pulse. While the isotope-selective spectral enhancement reported here is calculated in a small, gas-phase model system, the key findings can translate to larger uranyl complexes and condensed-phase environments, provided that vibrational coherence times are extended to about $2$~ps by cooling.",
-      "published": "2026-12-11T18:48:27+00:00",
-      "url": "https://arxiv.org/pdf/2612.18995v1",
+      "id": "http://arxiv.org/abs/2612.41439v1",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
+      "published": "2026-12-24T18:58:21+00:00",
+      "url": "https://arxiv.org/pdf/2612.41439v1",
       "authors": [
-        "Juan E. Arias-Martinez",
-        "Mi'Kayla Word",
-        "Patrick J. Skrodzki",
-        "Pamela Bowlan",
-        "Mark W. Smith",
-        "Laura M. McCaslin",
-        "Constantin Brif"
+        "Jonguk Cheon",
+        "Jeonghwa Heo",
+        "Seokjin Park",
+        "Yeonsoo Park",
+        "Gyeongrak Choe",
+        "H. Jin Kim",
+        "Youngseok Jang"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.18994v1",
-      "title": "SSPICE: A Systematic Skip-Pattern Integrity and Consistency Engine for Data Editing in R",
-      "summary": "Statistical data editing requires checking recorded values together with the structural dependencies and conditions that determine which fields apply. These requirements arise in statistical and administrative registers as well as questionnaire data. The R package SSPICE integrates structural metadata, consistency checks, record-level diagnostics, and stochastic correction in a unified workflow. Structural dependencies are represented by a directed acyclic graph, with questionnaire routing as one application, while auxiliary variables and logical edits encode additional consistency requirements. Candidate corrections are generated through a local stochastic search with simulated-annealing acceptance, using replacement distributions estimated from a fixed pool of valid donor records. This article describes the package interfaces and implementation, together with procedures for exporting results and independently verifying corrected records. A synthetic questionnaire application illustrates the workflow and compares it with an optimization-based editing procedure implemented using another R package within the Fellegi-Holt minimum-change framework. The comparison considers the ability to restore consistency, computational time, and the number of modified values. Particular attention is given to distinguishing admissibility of corrected records from minimum-cost correction and to documenting unresolved cases. The resulting workflow supports reproducible evaluation of structured statistical data editing, from metadata specification to verification of the final output.",
-      "published": "2026-12-11T18:48:09+00:00",
-      "url": "https://arxiv.org/pdf/2612.18994v1",
+      "id": "http://arxiv.org/abs/2612.41437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+      "published": "2026-12-24T18:58:11+00:00",
+      "url": "https://arxiv.org/pdf/2612.41437v1",
       "authors": [
-        "Pierpaolo Massoli"
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng",
+        "Hao Lin",
+        "Chunyang Zhu",
+        "Zhen Guo",
+        "Zhanpeng Huang",
+        "Ranwen Jia",
+        "Caizimu Shen",
+        "Jialin Zhang",
+        "Xu Fu",
+        "Lei Ke",
+        "Zhijun Chen",
+        "Yanghao Li",
+        "Wenhao Tang",
+        "Wenbo Li",
+        "Yinuo Chen",
+        "Qi Yao",
+        "Ke Yang",
+        "Weiyang Wang",
+        "Shengbang Liu",
+        "Yufan Chen",
+        "Haoyang Yu",
+        "Tianlin Li",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Feng Gao",
+        "Chao Yu",
+        "Yu Wang"
       ],
       "source": "arxiv"
     },
     {
-      "id": "http://arxiv.org/abs/2612.18991v1",
-      "title": "The OpenPhysics Research Environment",
-      "summary": "Large language models have recently become useful tools for theoretical physics, and their rapidly evolving capabilities make it unclear how they will impact the future of our field. By focusing on the needs of human physicists, we propose a set of principles for building AI tools that empower the researcher. Guided by these ideas, we introduce OpenPhysics, an open source research environment built by and for working theoretical physicists. In OpenPhysics, the user and LLM agents work on a shared research record, with results organized as a dependency graph that grows at the user's direction and only after adversarial review. We illustrate this workflow with an example project which studies the connection between soft scalar theorems and asymptotic symmetries. The main result relates the Adler zero to a Carrollian charge conserved in null time, which follows by extending transformations of the asymptotic data into the bulk, where they need not be symmetries.",
-      "published": "2026-12-11T18:46:46+00:00",
-      "url": "https://arxiv.org/pdf/2612.18991v1",
+      "id": "http://arxiv.org/abs/2612.41436v1",
+      "title": "Sharp nodal length for bounded real potentials on surfaces",
+      "summary": "In this paper, we establish optimal bounds for the nodal length of nontrivial real solutions of $Δ_g u+Vu=0$ on smooth closed connected Riemannian surfaces with bounded real potentials. More precisely, we show that the optimal upper bound is of order $\\sqrt{A\\log A}$ as $A\\to\\infty$, where $\\|V\\|_{L^\\infty}\\le A$. Using a geometric argument involving four families of rays, we reduce the problem to estimating the average local logarithmic growth of solutions. To this end, we establish new regularity estimates for viscosity subsolutions of the degenerate elliptic equation $\\min\\{-Δv,|\\nabla v|-L\\}=0$ in arbitrary dimension $n\\ge2$. We obtain sharp interior weak $L^{n/(n-1)}$ bounds not only for the gradient but also for the supremum of the difference quotients. The sharpness of the nodal length bound is established using a construction from an earlier work of the authors.",
+      "published": "2026-12-24T18:57:55+00:00",
+      "url": "https://arxiv.org/pdf/2612.41436v1",
       "authors": [
-        "Ruben Monten",
-        "Richard M. Myers"
+        "Igor Kukavica",
+        "Qi Xu"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+      "published": "2026-12-24T18:56:31+00:00",
+      "url": "https://arxiv.org/pdf/2612.41432v1",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41429v1",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.",
+      "published": "2026-12-24T18:55:20+00:00",
+      "url": "https://arxiv.org/pdf/2612.41429v1",
+      "authors": [
+        "Wanqiong Deng",
+        "Zixiang Xu",
+        "Yue Zhao"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41428v1",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
+      "published": "2026-12-24T18:55:17+00:00",
+      "url": "https://arxiv.org/pdf/2612.41428v1",
+      "authors": [
+        "Shabnam Hassani",
+        "Amin Nikanjam",
+        "Soroosh Shahtalebi"
       ],
       "source": "arxiv"
     }

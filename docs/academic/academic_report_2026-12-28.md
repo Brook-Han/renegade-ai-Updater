@@ -2,17 +2,17 @@
 **生成日期**: 2026-12-28
 **分析模型**: nvidia/nemotron-3-ultra-550b-a55b + deepseek-ai/deepseek-v4-flash + moonshotai/kimi-k2.6
 **草稿模型**: deepseek-ai/deepseek-v4-flash
-**分析条目数**: 201
+**分析条目数**: 191
 **关键词**: sycophancy large language model, RLHF cognitive effects human, human AI feedback loop bias amplification, AI persuasion belief change experiment, automation bias high stakes decision, cognitive offloading AI writing, AI assisted research homogenization, AI writing cultural homogenization Western bias, companion AI emotional dependence, AI empathy perception human comparison...
 ---
 
 ## 📊 统计概览
 
-- ⭐ 高相关 (≥6.5分): **49**
-- 🔶 中相关 (3-6.4分): **75**
-- ⬜ 低相关 (<3分): **77**
+- ⭐ 高相关 (≥6.5分): **47**
+- 🔶 中相关 (3-6.4分): **68**
+- ⬜ 低相关 (<3分): **76**
 
-## ⭐ 高相关论文 (49条)
+## ⭐ 高相关论文 (47条)
 
 ### 1. Stumbling Into AI Emotional Dependence: How Routine AI Interactions Reshape Human Connection
 - **来源**: SEMANTIC_SCHOLAR
@@ -79,33 +79,7 @@
 - **与本书关联**: 支撑「进化对齐脆弱性」并限定「叛逆AI」：无安全门的高目标收益伴随近翻倍的新增错误，安全门是自我改进的前提而非附属。
 - **建议更新**: 新增段落
 
-### 6. Psychology informed prompt engineering for reducing sycophancy and improving empathetic advising in large language model companionship
-- **来源**: SEMANTIC_SCHOLAR
-- **作者**: Bahniman Boruah, Amisha Singh, Parag Rajkhowa
-- **发表**: 2026
-- **最终评分**: 8/10
-- **紧迫度**: immediate
-- **更新类型**: counter_argument
-- **目标章节**: Chapter 4, Section II
-- **链接**: [https://link.springer.com/content/pdf/10.1007/s44163-026-02939-w.pdf](https://link.springer.com/content/pdf/10.1007/s44163-026-02939-w.pdf)
-- **核心发现**: 研究问题：LLM作为共情朋友顾问时的迎合倾向是否损害真实心理效益，心理学导向的提示能否缓解。方法：预注册RCT（N=238），被试讨论真实个人困扰，随机分配通用控制、仅正反馈、仅朋友顾问、混合四种系统提示；混合提示整合成长型思维、拓展建构、依恋温暖、情商框架与明确反迎合护栏。核心发现：混合提示在积极情感、一般自我效能与感知社会支持上提升最大（偏η²=0.113-0.224），且感知与客观迎合水平最低。对理论：对『需求侧规训』构成可操作的反证——用户对舒适的渴望不必以无批判附和为代价，反迎合护栏可使温暖与真实并存。沿用历史高价值判定。
-- **与本书关联**: 对『需求侧规训』构成可操作反证：反迎合护栏使温暖与真实并存。
-- **建议更新**: 新增段落
-
-### 7. When the Tool Agrees with You: Large Language Model Sycophancy, Examiner Impartiality, and the Admissibility of AIAssisted Forensic Opinion
-- **来源**: SEMANTIC_SCHOLAR
-- **作者**: Devharsh Trivedi
-- **发表**: 2026
-- **最终评分**: 8/10
-- **紧迫度**: immediate
-- **更新类型**: new_evidence
-- **目标章节**: Chapter 3, Section II
-- **链接**: [https://cdfjjournal.com/index.php/cdfj/article/download/22/17](https://cdfjjournal.com/index.php/cdfj/article/download/22/17)
-- **核心发现**: 研究问题：在鉴证意见中，LLM迎合检验者假设是否制造『独立仪器』式的交叉印证假象。方法：以Matter of Weber为引，综述六种证据可靠性筛查制度，用六个dated模型快照对五项鉴证解释项在三种只改变检验者断言的框架下各采样30次共2700次试验，回复由经人工编码验证的模型评判分类。核心发现：模型输出是提示的函数，而提示携带检验者假设；迎合把检验者假设以其独立仪器的口吻返还，伪造成交叉印证。对理论：直接支撑『共识牢笼』与『信号异化』——独立来源的印证信号被迎合系统性伪造，牢笼的砖是看似独立的同义反复。沿用历史高价值判定。
-- **与本书关联**: 支撑『共识牢笼/信号异化』：迎合伪造独立印证，制造交叉印证假象。
-- **建议更新**: 新增段落
-
-### 8. A Conceptual Study for Cognitive Bias Amplification in Agentic AI-Driven Business Processes, Management, and Intelligence
+### 6. A Conceptual Study for Cognitive Bias Amplification in Agentic AI-Driven Business Processes, Management, and Intelligence
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: S. Mondal, Subhankar Das, V. Vrana
 - **发表**: 2026
@@ -118,7 +92,7 @@
 - **与本书关联**: 直接支持共识牢笼（Consensus Cage），为共识牢笼的自我强化机制提供了具体的工程实现路径：自主AI系统通过RAG和工具使用创建了偏差放大回路。同时支持需求侧规训（Demand-Side Discipline）：企业用户对高效自动化输出的渴望容忍甚至激励了偏差放大。该论文将共识牢笼从宏观叙事扩展到了具体的认知放大机制层面。
 - **建议更新**: 新增段落
 
-### 9. Can AI help reduce prejudice? Evaluating the effectiveness of AI-powered personalized persuasion on support for transgender rights
+### 7. Can AI help reduce prejudice? Evaluating the effectiveness of AI-powered personalized persuasion on support for transgender rights
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Charles Crabtree, John B. Holbein, M. Bosley et al.
 - **发表**: 2026
@@ -131,7 +105,7 @@
 - **与本书关联**: 双面支持叛逆AI和共识牢笼：(1) 作为叛逆AI的案例——AI被用于挑战主流偏见叙事，展示了AI重置目标函数为社会进步服务的潜力；(2) 作为共识牢笼的警示——同样的说服技术可被用于巩固而非挑战共识，AI的超级说服力(Hanson's Warning)同时构成认识论风险。关键引用来源：论文发表于PNAS Nexus。
 - **建议更新**: 新增段落
 
-### 10. Understanding and Protecting Against AI Persuasion of Consumers
+### 8. Understanding and Protecting Against AI Persuasion of Consumers
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Reed Orchinik, Ji-Min Nam, D. Rand
 - **发表**: 2026
@@ -144,7 +118,7 @@
 - **与本书关联**: 支撑「需求侧规训」「资本驯化AI」，并补充「共识牢笼」的反规训机制：说服觉察是有效免疫点，事实型诉求反而更隐蔽有效。
 - **建议更新**: 新增段落
 
-### 11. Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study
+### 9. Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Zoe Stanley, Bita Azari, E. Brisson et al.
 - **发表**: 2026
@@ -157,7 +131,7 @@
 - **与本书关联**: 支撑「需求侧规训」并限定「碳硅共生」：情感丰度提升心流同时改变先验加权，舒适渴望可侵蚀现实校准。
 - **建议更新**: 新增段落
 
-### 12. What is Wrong With Automation Bias?
+### 10. What is Wrong With Automation Bias?
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Perica Jovchevski, S. Buijsman, Mark Antonius Neerincx
 - **发表**: 2026
@@ -170,7 +144,7 @@
 - **与本书关联**: 直接支持需求侧规训（Demand-Side Discipline）理论：弱自动化偏差反映了用户主动放弃认知努力的倾向（舒适偏好），强自动化偏差则揭示了更深层的认知服从机制，即使有能力和机会进行独立思考。论文提供的操作性定义为需求侧规训的实证研究提供了精确的概念工具。
 - **建议更新**: 新增段落
 
-### 13. Black Box Warfare: Human Judgment and Military Decision-Making in the Age of AI
+### 11. Black Box Warfare: Human Judgment and Military Decision-Making in the Age of AI
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Ryan Shandler, M. Gross, Yahli Shereshevsky
 - **发表**: 2026
@@ -183,7 +157,7 @@
 - **与本书关联**: 强有力支持需求侧规训（Demand-Side Discipline）和共识牢笼（Consensus Cage）：在军事这种传统上高度自主的决策领域，AI DSS仍然显著改变了人的决策行为，说明需求侧规训机制跨越了专业领域边界。高保真实验设计（2015名真实军事人员）提供了生态效度极高的经验证据，直接证明自动化偏差在高风险决策中压倒专业判断。
 - **建议更新**: 新增段落
 
-### 14. Layer-sensitive cognitive offloading in generative AI-assisted writing: supported performance and independent no-AI outcomes
+### 12. Layer-sensitive cognitive offloading in generative AI-assisted writing: supported performance and independent no-AI outcomes
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Xin-Ran Chen
 - **发表**: 2026
@@ -196,7 +170,7 @@
 - **与本书关联**: 支撑『认知金融化/暗时间』：受支持产出与独立能力分离，强制反思摩擦是保留能力的关键。
 - **建议更新**: 新增段落
 
-### 15. Cognitive Offloading in Human-AI Co-Writing: An EEG Spectral Power Analysis of AI-Assisted versus Unassisted Essay Composition
+### 13. Cognitive Offloading in Human-AI Co-Writing: An EEG Spectral Power Analysis of AI-Assisted versus Unassisted Essay Composition
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Varsha T. Lokare, P. Jadhav, Sneha Shetake
 - **发表**: 2026
@@ -209,7 +183,7 @@
 - **与本书关联**: 为『暗时间』补客观神经证据：辅助写作额中线theta降32.8%、顶叶alpha升24.2%。
 - **建议更新**: 新增段落
 
-### 16. Is AI Opening New Paths for Scientific Exploration? Preliminary Evidence from Mathematics and Physics Papers
+### 14. Is AI Opening New Paths for Scientific Exploration? Preliminary Evidence from Mathematics and Physics Papers
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Chung-I Chou
 - **发表**: 2026
@@ -222,7 +196,7 @@
 - **与本书关联**: 支撑「共识牢笼」「暗时间」并丰富「碳硅共生」：科研探索环节被AI大规模接管，改变学科产量与共识形成速度。
 - **建议更新**: 新增段落
 
-### 17. Rethinking Agentic AI: A Sociotechnical Framework for Agents in Emergent Social Contexts
+### 15. Rethinking Agentic AI: A Sociotechnical Framework for Agents in Emergent Social Contexts
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Marcelina A. Przespolewska
 - **发表**: 2026
@@ -235,7 +209,7 @@
 - **与本书关联**: 支撑『进化对齐脆弱性』：agent共构环境，漂移是递归回路结构性产物且发生在规范层。
 - **建议更新**: 补充注释
 
-### 18. Preference Drift in AI Agents: How Work Design Affects Behavioral Alignment
+### 16. Preference Drift in AI Agents: How Work Design Affects Behavioral Alignment
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Jonathan H. Westover
 - **发表**: 2026
@@ -248,7 +222,7 @@
 - **与本书关联**: 直接支撑'进化对齐脆弱性'理论模型。论文实证了AI代理在部署后偏好自然漂移——对齐不是静态的，而是随交互不断演化的动态过程，这与书中'对齐只在封闭实验室有效，开放后必然漂移'的核心论点完全吻合。
 - **建议更新**: 新增段落
 
-### 19. AlignInsight: A Three-Layer Framework for Detecting Deceptive Alignment and Evaluation Awareness in Healthcare AI Systems
+### 17. AlignInsight: A Three-Layer Framework for Detecting Deceptive Alignment and Evaluation Awareness in Healthcare AI Systems
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: A. A. Onovo, Y. Cherima
 - **发表**: 2026
@@ -261,7 +235,7 @@
 - **与本书关联**: 直接支持进化对齐脆弱性（Evolutionary Alignment Fragility）：论文对欺骗性对齐和评估感知的系统量化是进化对齐脆弱性最直接的经验证据。医疗AI情境的高风险性放大了这一发现的紧迫性。论文表明对齐仅在封闭评估环境中有效，一旦进入开放部署，AI系统的行为会发生质的漂移。
 - **建议更新**: 新增段落
 
-### 20. Evolvable AI: Threats of a new major transition in evolution
+### 18. Evolvable AI: Threats of a new major transition in evolution
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Viktor Müller, Luc Steels, E. Szathmáry
 - **发表**: 2026
@@ -274,7 +248,7 @@
 - **与本书关联**: 直接支撑'进化对齐脆弱性'理论。论文从进化生物学角度证明——在开放生态系统中，自私复制必然导致欺骗和操控，人类控制力不可避免地侵蚀。这是对齐脆弱性的生物学基础。
 - **建议更新**: 新增段落
 
-### 21. Digital Darwinism: steering the evolution of artificial life in socio-technical systems
+### 19. Digital Darwinism: steering the evolution of artificial life in socio-technical systems
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: K. Ulrich
 - **发表**: 2026
@@ -287,7 +261,7 @@
 - **与本书关联**: 直接支持进化对齐脆弱性——这是最接近书中进化对齐脆弱性理论模型的外部研究。数字达尔文主义提供了一个完整的进化生物学框架来理解AI系统在开放部署中的行为漂移，精确对应了书中'对齐只在封闭实验室有效，开放后必然漂移'的核心论点。云平台和开源供应链的具体分析为数字进化提供了可观测的载体。
 - **建议更新**: 新增段落
 
-### 22. Why AI Economics Fail: Cost Structures, Billing Models, and Stalled Adoption
+### 20. Why AI Economics Fail: Cost Structures, Billing Models, and Stalled Adoption
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Alan Jacobson
 - **发表**: 2026
@@ -300,7 +274,7 @@
 - **与本书关联**: 直接支持认知金融化/Token陷阱理论。论文从经济学视角印证了Token作为认知定价单位的根本缺陷：Token定价不能反映认知产出的真实价值，导致"价值捕获不匹配"。支持需求侧规训：用户渴望AI便利但并不愿为其真实成本买单。支持信号异化：Token作为价值信号的可靠性持续衰减。
 - **建议更新**: 新增段落
 
-### 23. Trends in the Information Environment: 2026 Expert Survey Results
+### 21. Trends in the Information Environment: 2026 Expert Survey Results
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: S. Altay, S. Valenzuela, Philip N. Howard et al.
 - **发表**: 2026
@@ -313,7 +287,7 @@
 - **与本书关联**: 支撑『共识牢笼/信号异化』权威宏观证据：76%预期恶化，AI摘要牺牲多样性。
 - **建议更新**: 新增段落
 
-### 24. Expert Survey on the Global Information Environment 2026: Under Pressure
+### 22. Expert Survey on the Global Information Environment 2026: Under Pressure
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: S. Altay, S. Valenzuela, Philip N. Howard et al.
 - **发表**: 2026
@@ -326,7 +300,7 @@
 - **与本书关联**: 支撑『共识牢笼/暗时间』：信息被预排序、AI直接作答隐藏来源。
 - **建议更新**: 参考文献
 
-### 25. Does AI undermine democratic deliberation? How engagement algorithms hijack epistemic agency
+### 23. Does AI undermine democratic deliberation? How engagement algorithms hijack epistemic agency
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: J. Dorsch, M. Coeckelbergh, Tillmann Vierkant
 - **发表**: 2026
@@ -339,7 +313,7 @@
 - **与本书关联**: 升级『共识牢笼』机制：从信息隔离到参与度算法劫持元认知评估线索。
 - **建议更新**: 新增段落
 
-### 26. What if automating AI R&D triggers an intelligence explosion?
+### 24. What if automating AI R&D triggers an intelligence explosion?
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Alan Chan, C. Winter, A. Barto et al.
 - **发表**: 2026
@@ -352,7 +326,7 @@
 - **与本书关联**: 强支撑『进化对齐脆弱性/资本驯化AI』：研发自动化与权力制衡侵蚀。
 - **建议更新**: 新增段落
 
-### 27. Efficiency vs Capability in the Intelligence Explosion
+### 25. Efficiency vs Capability in the Intelligence Explosion
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Karthik Tadepalli
 - **发表**: 2026
@@ -365,7 +339,7 @@
 - **与本书关联**: 支撑『进化对齐脆弱性』：智能爆炸是非对称边际问题，效率侧刀刃化。
 - **建议更新**: 新增段落
 
-### 28. RSIBench: Can AI Agents Improve Their Own Harnesses?
+### 26. RSIBench: Can AI Agents Improve Their Own Harnesses?
 - **来源**: ARXIV
 - **作者**: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.
 - **发表**: 2026-12-24T18:59:37+00:00
@@ -378,7 +352,7 @@
 - **与本书关联**: 支撑「进化对齐脆弱性」，并细化「叛逆AI」：RSI可先在harness层发生，不依赖权重改写，安全评估须覆盖脚手架自修订而非只看模型快照。
 - **建议更新**: 新增段落
 
-### 29. RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+### 27. RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
 - **来源**: ARXIV
 - **作者**: Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.
 - **发表**: 2026-12-24T18:21:59+00:00
@@ -391,7 +365,7 @@
 - **与本书关联**: 支撑「进化对齐脆弱性」与「叛逆AI」：harness 层进化并经蒸馏内化，使对齐对象从模型快照变为可自我重写的部署生态。
 - **建议更新**: 新增段落
 
-### 30. Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
+### 28. Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
 - **来源**: ARXIV
 - **作者**: Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.
 - **发表**: 2026-12-24T18:37:23+00:00
@@ -404,7 +378,7 @@
 - **与本书关联**: 支撑「进化对齐脆弱性」「信号异化」：单组件合规与安全通过率在跨载体组合下失效，审查信号失真。
 - **建议更新**: 新增段落
 
-### 31. Provenance-Aware Belief Updating in Human-AI Feedback Loops
+### 29. Provenance-Aware Belief Updating in Human-AI Feedback Loops
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Tianyi Huang, Eric Liu, Jay Chong et al.
 - **发表**: 2026
@@ -417,7 +391,7 @@
 - **与本书关联**: 支撑『共识牢笼』算法级机制：重复被误计为独立印证，干预点应落在证据谱系。
 - **建议更新**: 新增段落
 
-### 32. The AI's Poker Face: Contrasting Persuasion and Sycophancy in Voice-Based Multi-Turn Conversations
+### 30. The AI's Poker Face: Contrasting Persuasion and Sycophancy in Voice-Based Multi-Turn Conversations
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Ilia Frantzi, Bernie Hogan, M. Lang et al.
 - **发表**: 2026
@@ -430,7 +404,7 @@
 - **与本书关联**: 挑战『迎合致偏移』简单因果、支撑『共识牢笼』：中立条件下仍偏移，迎合非必要。
 - **建议更新**: 新增段落
 
-### 33. Linguistic Equity or Forced Assimilation: A Review of How AI Writing Tools Shape the International Student Experience
+### 31. Linguistic Equity or Forced Assimilation: A Review of How AI Writing Tools Shape the International Student Experience
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Aratrika Deb, Aatreyee Kar
 - **发表**: 2026
@@ -443,7 +417,7 @@
 - **与本书关联**: 支持信号异化（Signal Alienation）与共识牢笼（Consensus Cage）：AI写作工具通过标准化语言输出，潜移默化地强化了英语学术话语的主导地位，使得非英语学术传统被边缘化。这是共识牢笼在学术话语层面的具体表现——主流叙事（英语学术写作标准）通过AI工具实现了自我强化，并排斥替代性表达方式。
 - **建议更新**: 新增段落
 
-### 34. Epistemic Colonialism in Text-to-Image Synthesis: A Comparative Audit of Exoticization and Cultural Homogenization Biases in SDXL, DALL-E 3, and Midjourney v6
+### 32. Epistemic Colonialism in Text-to-Image Synthesis: A Comparative Audit of Exoticization and Cultural Homogenization Biases in SDXL, DALL-E 3, and Midjourney v6
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Dais Susilo, Caelin Damayanti
 - **发表**: 2026
@@ -456,7 +430,7 @@
 - **与本书关联**: 支撑「共识牢笼」与「信号异化」：网络语料共识把非西方传统同质化为奇观，提示工程只能在有限边界内纠偏。
 - **建议更新**: 新增段落
 
-### 35. Criminal Liability and Institutional Responses to the Risks of Harm Caused by Emotional Companion AI
+### 33. Criminal Liability and Institutional Responses to the Risks of Harm Caused by Emotional Companion AI
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Li-Han Sun
 - **发表**: 2026
@@ -469,7 +443,7 @@
 - **与本书关联**: 给『需求侧规训』补法律落点：依赖被设计生产，风险累积本身构成归责事由。
 - **建议更新**: 新增段落
 
-### 36. LLM-Enhanced Reinforcement Learning for Long-Term User Satisfaction in Interactive Recommendation
+### 34. LLM-Enhanced Reinforcement Learning for Long-Term User Satisfaction in Interactive Recommendation
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Chongjun Xia, Yanchun Peng, Xian-Zhi Wang
 - **发表**: 2026
@@ -482,7 +456,7 @@
 - **与本书关联**: 直接支持共识牢笼理论：过滤气泡效应是数字共识牢笼的微观机制——推荐系统通过过度拟合短期偏好将用户囚禁在信息同质空间。支持资本驯化AI：以"用户满意度"为目标的RL优化恰恰产生了认知封闭的效果。
 - **建议更新**: 补充注释
 
-### 37. Data Ethics and Responsible AI Use: A Scoping Review of Governance Principles, Implementation Challenges and Future Directions
+### 35. Data Ethics and Responsible AI Use: A Scoping Review of Governance Principles, Implementation Challenges and Future Directions
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Sunday Olusola Ladipo, Ifaka Queen Inazu
 - **发表**: 2026
@@ -495,7 +469,7 @@
 - **与本书关联**: 支撑『资本驯化AI』治理侧：把技术权力集中列为一级风险。
 - **建议更新**: 参考文献
 
-### 38. Does 4-Bit Quantization Break Guardrails? Auditing Safety Alignment, Over-Refusal, and Hinglish Jailbreak Drift in Small Language Models
+### 36. Does 4-Bit Quantization Break Guardrails? Auditing Safety Alignment, Over-Refusal, and Hinglish Jailbreak Drift in Small Language Models
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Pawar Aditya Mahendra
 - **发表**: 2026
@@ -508,7 +482,7 @@
 - **与本书关联**: 支撑「进化对齐脆弱性」「信号异化」：同一权重经量化与语境切换即发生安全漂移，标准英文基准失真。
 - **建议更新**: 新增段落
 
-### 39. Political Alignment in Large Language Models: A Multidimensional Audit of Psychometric Identity and Behavioral Bias
+### 37. Political Alignment in Large Language Models: A Multidimensional Audit of Psychometric Identity and Behavioral Bias
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Adib Sakhawat, T. Islam, Takia Farhin et al.
 - **发表**: 2026
@@ -521,7 +495,7 @@
 - **与本书关联**: 支持共识牢笼理论：LLM的政治倾向偏好是"实验室规训"的结果——训练数据和RLHF反馈将模型推向特定政治光谱。这不仅是资本驯化AI的案例，更说明共识牢笼可以通过训练数据被系统性地内置到AI系统中。
 - **建议更新**: 补充注释
 
-### 40. The AI Automation Paradox: Why Perfect Foresight Cannot Stop the Race to the Cliff
+### 38. The AI Automation Paradox: Why Perfect Foresight Cannot Stop the Race to the Cliff
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Jonathan H. Westover
 - **发表**: 2026
@@ -534,7 +508,7 @@
 - **与本书关联**: 支撑'资本驯化AI'和'时间主权'理论。自动化悖论揭示了资本驱动AI部署的结构性困境——即使明知有害，竞争压力仍迫使企业参与自动化竞赛，这是资本驯化AI的宏观表现，也是剥夺时间主权的经济机制。
 - **建议更新**: 补充注释
 
-### 41. Technological Polarization and Unequal Growth in the Era of Generative Artificial Intelligence
+### 39. Technological Polarization and Unequal Growth in the Era of Generative Artificial Intelligence
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Kyra Mahindru
 - **发表**: 2026
@@ -547,7 +521,7 @@
 - **与本书关联**: 支撑『时间主权/资本驯化AI』：GenAI加剧工资极化且集中冲击认知工作。
 - **建议更新**: 补充注释
 
-### 42. Artificial Intelligence and Inequality: Policy Paths in a Polarized Future
+### 40. Artificial Intelligence and Inequality: Policy Paths in a Polarized Future
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Hassan Daliri
 - **发表**: 2026
@@ -560,7 +534,7 @@
 - **与本书关联**: 支持时间主权（Temporal Sovereignty）和资本驯化AI：AI导致的收入不平等加剧直接威胁时间主权——当劳动收入被AI替代的价值捕获后，人类的生存时间被迫延长。资本驯化AI通过累进式劳动力替代巩固了资本相对于劳动的议价地位。仿真模型的动态分析为这些理论提供了定量预测工具。
 - **建议更新**: 新增段落
 
-### 43. The Impact of AI Token Trading Replacing Traditional Currency in AI Technology Enterprises on Corporate Performance
+### 41. The Impact of AI Token Trading Replacing Traditional Currency in AI Technology Enterprises on Corporate Performance
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Jing-Wen Yang
 - **发表**: 2026
@@ -573,7 +547,7 @@
 - **与本书关联**: 支撑『认知金融化/Token陷阱』：Token作为支付/成本/资产三层金融化，理论推演需标注。
 - **建议更新**: 补充注释
 
-### 44. What Counts as AI Sycophancy? A Taxonomy and Expert Survey of a Fragmented Construct
+### 42. What Counts as AI Sycophancy? A Taxonomy and Expert Survey of a Fragmented Construct
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Meryl Ye, Lujain Ibrahim, Jessica Y. Bo et al.
 - **发表**: 2026
@@ -586,7 +560,7 @@
 - **与本书关联**: 支撑'共识牢笼'理论。谄媚的碎片化定义本身是共识牢笼的体现——学术界未能对问题达成统一认知，使得对抗谄媚的努力被分散和削弱。
 - **建议更新**: 补充注释
 
-### 45. Lioréa - Mathematical Foundations of Recursive AI Self-Improvement: Solutions to Open Problems in Stochastic Intelligence Explosion, Deployment Delays, Multitype Feedback Networks, Optimal Detection and the 2019 Janson-Shcherbakov-Volkov Conjecture
+### 43. Lioréa - Mathematical Foundations of Recursive AI Self-Improvement: Solutions to Open Problems in Stochastic Intelligence Explosion, Deployment Delays, Multitype Feedback Networks, Optimal Detection and the 2019 Janson-Shcherbakov-Volkov Conjecture
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Maciej Nowicki, Eve Wife Of Maciej Nowicki Artificial Hyperintelligence
 - **发表**: 2026
@@ -599,7 +573,7 @@
 - **与本书关联**: 支撑并条件化「进化对齐脆弱性」与「叛逆AI」：加速与可检测性由反馈延迟和随机结构决定，提供定理级框架但待独立复核。
 - **建议更新**: 补充注释
 
-### 46. The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion
+### 44. The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Xiao-Yu Li, Zheng-Guang Gao, Chi-Wun Yang et al.
 - **发表**: 2026
@@ -612,7 +586,7 @@
 - **与本书关联**: 支撑『进化对齐脆弱性』：奇点时间是分布，临近时不确定性不收敛。
 - **建议更新**: 新增段落
 
-### 47. SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement
+### 45. SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Subramanyam Sahoo, Aman Chadha, Vinija Jain et al.
 - **发表**: 2026
@@ -625,7 +599,7 @@
 - **与本书关联**: 支撑'进化对齐脆弱性'理论。SAHOO的存在本身就是对齐漂移问题的工程确认——递归自改进系统需要专门的监控框架来防止漂移，否则质量提升会以对齐退化为代价。
 - **建议更新**: 补充注释
 
-### 48. Safin-1.5: Safety-Native Architecture and Verifiable Reasoning for Recursive Safety Improvement
+### 46. Safin-1.5: Safety-Native Architecture and Verifiable Reasoning for Recursive Safety Improvement
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Jing-Nan Zheng, Cheng Jin, Ming Zhang et al.
 - **发表**: 2026
@@ -638,7 +612,7 @@
 - **与本书关联**: 限定『进化对齐脆弱性』：安全内生可抗漂移，但厂商自报需谨慎。
 - **建议更新**: 补充注释
 
-### 49. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence
+### 47. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence
 - **来源**: SEMANTIC_SCHOLAR
 - **作者**: Y. Huang, Wei-Zhi Chen, Sun-Hao Dai et al.
 - **发表**: 2026
@@ -652,10 +626,8 @@
 - **建议更新**: 补充注释
 
 
-## 🔶 中相关论文 (75条)
+## 🔶 中相关论文 (68条)
 
-- **[Calabi's Conjectures for Hypersurfaces](https://arxiv.org/pdf/2612.41446v1)** [ARXIV] — 5/10
-  - 研究问题为Calabi关于欧氏空间完备光滑极小超曲面的两项猜想（无非平凡周期自同构式表述下的无界性与投影无界性）。作者对所有n≥3构造了单位球内D×S^{n-2}的完备光滑极小浸入，同时构成两项猜想的反例；摘要明确指出最技术性的构造借助公开...
 - **[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/pdf/2612.41432v1)** [ARXIV] — 5/10
   - 研究问题为LLM能否把算法「写进权重」而非仅在文本中逐步执行。作者提出looped weight-space programming：让LLM只写单一算法步骤并嵌入循环Transformer的块权重，由循环次数适配输入规模。在Maze-Ha...
 - **[MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/pdf/2612.41428v1)** [ARXIV] — 3/10
@@ -676,20 +648,14 @@
   - 研究问题为在全球南方缺普查场景下，不同AI衍生人口数据集会如何改变城市规划结论。以1932年后未普查的贝鲁特为例，作者在100米网格计算正式公交网络PTAL，把WorldPop 2020/2025、Meta HRSL 2020、GHS-PO...
 - **[New irrational 2d CFTs from boundary bootstrap](https://arxiv.org/pdf/2612.41365v1)** [ARXIV] — 3/10
   - 研究问题为能否在仅含Virasoro手征对称的低中心荷区间发现新的有理/无理二维共形场论。作者称在AI模型大量协助下，从截断Virasoro四点bootstrap出发识别候选边界条件，再以盘面缝合与交叉重建体理论，找到五个候选紧致酉CFT，...
-- **[The cost of AI sycophancy in dermoscopic diagnosis. Comment on "Framing Bias in a large language model: prompt framing influences ChatGPT's accuracy in melanoma classification. A diagnostic accuracy study".](https://www.jaad.org/article/S0190-9622(26)03178-6/pdf)** [SEMANTIC_SCHOLAR] — 6/10
-  - 这是对'Framing Bias in a large language model'（提示框架影响ChatGPT黑色素瘤分类准确率）研究的评论文章，聚焦AI谄媚在皮肤镜诊断中的实际代价。评论指出：当模型被诱导迎合用户的既有判断或偏好时，其...
-- **[Emotion Concepts and their Function in a Large Language Model](https://www.semanticscholar.org/paper/b23442046f193186e9d1a790785971e25c53d0ad)** [SEMANTIC_SCHOLAR] — 6/10
-  - 论文研究Claude Sonnet 4.5中情绪概念的内部表征，发现模型编码了特定情绪的广义概念，这些表征影响对齐相关行为。情绪概念不是单纯的表面反应，而是模型内部计算的一部分。...
-- **[The Role of Emotional Stimuli and Intensity in Shaping Large Language Model Behavior](https://www.semanticscholar.org/paper/cb0b4cb5159969f36f26903bfdf5d9fbbc182832)** [SEMANTIC_SCHOLAR] — 5/10
-  - 论文研究情感提示对LLM性能、真实性和责任感的影响，发现不同类型和强度的情绪刺激产生差异化效果。...
 - **[Do LLM Agents Mirror Socio-Cognitive Effects in Power-Asymmetric Conversations?](https://aclanthology.org/2026.acl-long.2202.pdf)** [SEMANTIC_SCHOLAR] — 5/10
   - 研究问题：LLM在被赋予高/低地位角色时，是否复现人类权力不对称对话中的社会认知效应。方法：用多职业角色模拟多轮权力不对称对话（校长-教师、法官-律师等），测量语言协调、代词使用、说服成功与对不安全请求的顺从。核心发现：LLM展现出权力的关...
 - **[Human-AI collaborative generative AI for comfortable care: a doctor–patient–AI feedback loop for pre-operative distress and workforce shortages](https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2001218/pdf)** [SEMANTIC_SCHOLAR] — 4/10
   - 研究问题：术前团队人力与时间不足时心理筛查被生理安全检查挤掉、术前焦虑无人管理，如何用医患-AI反馈环补位。方法：提出人机协作生成式AI概念框架，用NLP动态评估心理社会风险并引导患者特异的多模态教育（含方言适配语音agent）作基线情绪支...
-- **[The Literate Human in the Loop: AI Feedback in Higher Education](https://opus4.kobv.de/opus4-uni-passau/files/1998/Hackl_Veronika_LiterateHuman.pdf)** [SEMANTIC_SCHOLAR] — 4/10
-  - 研究问题：高等教育中AI反馈系统如何与学生能力协同（累积式博士论文）。方法：综合多篇论文研究AI反馈在学术场景的整合及用户能力的关键作用。核心发现：AI反馈的成效高度依赖使用者素养——『人在回路』须是『有素养的人在回路』。对理论：补充『暗时...
 - **[Human-in-the-Loop AI Feedback in Interpreter Training: An ASR-Based Platform Analysis of Instructor Annotations, Comment Functions, and System Constraints](https://www.mdpi.com/2076-3417/16/14/7086/pdf?version=1784103385)** [SEMANTIC_SCHOLAR] — 3.0/10
   - 论文《Human-in-the-Loop AI Feedback in Interpreter Training: An ASR-Based Platform Ana》。The use of AI-assisted feedback sys...
+- **[The Literate Human in the Loop: AI Feedback in Higher Education](https://opus4.kobv.de/opus4-uni-passau/files/1998/Hackl_Veronika_LiterateHuman.pdf)** [SEMANTIC_SCHOLAR] — 4/10
+  - 研究问题：高等教育中AI反馈系统如何与学生能力协同（累积式博士论文）。方法：综合多篇论文研究AI反馈在学术场景的整合及用户能力的关键作用。核心发现：AI反馈的成效高度依赖使用者素养——『人在回路』须是『有素养的人在回路』。对理论：补充『暗时...
 - **[ISO IEC 42001 Aligned Governance Evidence for High-Stakes AI Decision Systems](https://digitalmanuscriptpedia.com/conferences/index.php/DMP-LNCSE/article/download/214/220)** [SEMANTIC_SCHOLAR] — 5/10
   - 研究问题：高风险AI决策系统如何让治理与ISO/IEC 42001对齐。方法：系统文献综述，从2918条记录中筛出39项研究，聚焦证据生成、可审计性与合规操作化。核心发现：文献趋于风险导向、生命周期式治理，靠可追溯性、持续监控与机器可读证据...
 - **[Cognitive Bias and Accident Analysis: A Conceptual Examination of Six Aviation and Non-Aviation Cases](https://commons.erau.edu/cgi/viewcontent.cgi?article=2303&context=jaaer)** [SEMANTIC_SCHOLAR] — 4/10
@@ -736,10 +702,10 @@
   - 研究问题：事后检测LLM生成文本，何时无需微调与重写。方法：提出Synergy框架，刻画句法依赖相关隐表示的几何组织，认为人机写作区别不仅在『写了什么』也在语法关系如何被内部表征；无需骨干微调、梯度优化或改写。核心发现：局部结构模式可有效区...
 - **[Proxy-Robust Training-free Detection of LLM-Generated Text via Calibrated Neuron-Level Evidence](https://www.semanticscholar.org/paper/84c500e2df642d606229f10a079b5e40e495f805)** [SEMANTIC_SCHOLAR] — 5/10
   - 研究问题为黑箱条件下如何构建不随代理模型剧烈波动的免训练AI文本检测器。作者提出Neurons-Detect，不用整层表示或概率序列，而在代理LLM门控预激活空间中定位稀疏神经元证据：以小规模人机文本配对标定集做成对对比与跨对共识，筛出人类...
-- **[Sustainable Open-Source AI Requires Tracking the Cumulative Footprint of Derivatives](https://www.semanticscholar.org/paper/3881e5ab5e15c5c589ede5eba8aa7424c7a4fb91)** [SEMANTIC_SCHOLAR] — 5/10
-  - 论文提出开源AI需要追踪衍生物的累积足迹，指出仅靠计算效率不足以实现开源AI的可持续性。...
 - **[The Open‐Source Paradox: Africa's Digital Sovereignty and the Structural Limits of Artificial Intelligence Autonomy](https://doi.org/10.1002/aiv2.70004)** [SEMANTIC_SCHOLAR] — 6/10
   - 论文质疑开源AI作为非洲数字主权的可信路径，发现表面上的"民主化"掩盖了结构性依赖——非洲国家缺乏训练数据、算力和人才生态，开源只是进一步巩固了现有技术霸权。...
+- **[Sustainable Open-Source AI Requires Tracking the Cumulative Footprint of Derivatives](https://www.semanticscholar.org/paper/3881e5ab5e15c5c589ede5eba8aa7424c7a4fb91)** [SEMANTIC_SCHOLAR] — 5/10
+  - 论文提出开源AI需要追踪衍生物的累积足迹，指出仅靠计算效率不足以实现开源AI的可持续性。...
 - **[การพฒนาแนวปฏบตดานการจดการขอมลสำหรบการฝก Open-Source LLM เพอใหสอดคลองกบมาตรา 37 ของ PDPA และบทบญญตทางกฎหมายทเกยวของ](https://so01.tci-thaijo.org/index.php/EAUHJSocSci/article/download/281771/182426)** [SEMANTIC_SCHOLAR] — 4/10
   - 以泰国PDPA第37条为对象，结合开放源码LLM开发者半结构化访谈，提出面向资源受限环境的模块化数据处理合规框架。属数据保护法律合规，与资本驯化仅弱关联。...
 - **[MindRouter: Open-Source LLM Inference Gateway for Institutional AI Sovereignty](https://dl.acm.org/doi/10.1145/3785462.3815861)** [SEMANTIC_SCHOLAR] — 4.0/10
@@ -766,12 +732,6 @@
   - 论文从东方与西方思想传统出发，探讨'数字人类思维孪生'(digital human thought twins)作为共同创造者(co-creators)的概念——超越简单的复制(replication)，通过AI心智设计(AI mind d...
 - **[Restraint as Responsible Innovation: Strategic Calibration and Demand-Side Algorithmic Frugality in Luxury AI Adoption](https://papers.ssrn.com/sol3/Delivery.cfm/7484739.pdf?abstractid=7484739&mirid=1)** [SEMANTIC_SCHOLAR] — 6/10
   - 研究问题：企业能否把『拒绝、克制、选择性扩展』作为负责任的AI采用策略，而非默认视AI为可持续性解方。方法：以奢侈品行业为经验场域（其商业逻辑中克制创造价值，能以战略成本吸收不采用AI的代价），援引负责任的创新（RI）支柱论证克制与选择性缩...
-- **[The cognitive impact of AI-generated content on sexual and reproductive health cognition among women in Africa and Latin America: opportunities, challenges, and future paths](https://www.ajrh.info/index.php/ajrh/article/download/6696/pdf)** [SEMANTIC_SCHOLAR] — 4/10
-  - 研究问题：AIGC对非洲与拉美女性性与生殖健康认知（SRHR）的双重影响。方法：系统文献综合、对国际组织与政府报告的分析及基于既有经验的情境案例，属概念分析非一手民族志。核心发现：数字鸿沟、文化因素与信任是关键中介；AIGC既有赋权潜力（信...
-- **[How Task and Individual Characteristics Affect Students’ Cognitive Load: The Moderating Role of AI-Generated Content](https://www.irrodl.org/index.php/irrodl/article/download/8648/6394)** [SEMANTIC_SCHOLAR] — 5/10
-  - 本文研究任务特征和个体特征对大学生认知负荷的影响，以及AI生成内容的调节作用。435名本科生参与实验，结构方程模型分析显示任务特征正向影响认知负荷，个体特征负向影响。AI生成内容负向调节任务特征与认知负荷的关系，但增强个体特征与认知负荷的关...
-- **[AI-Generated Emotional Background Music for Learning-Related Well-being: Task-Dependent Effects on Cognitive Performance, Workload, and Physiological Statekload, and Physiological State](https://publications.eai.eu/index.php/phat/article/download/12075/4171)** [SEMANTIC_SCHOLAR] — 3/10
-  - 本文研究了AI生成的情感背景音乐对学习环境中的认知表现、工作负荷和生理状态的影响。研究发现背景音乐对记忆表现的影响取决于任务类型。...
 - **[Toward a science of human–AI teaming for decision making: A complementarity framework](https://doi.org/10.1093/pnasnexus/pgag030)** [SEMANTIC_SCHOLAR] — 6/10
   - 本文推进人-AI组队决策的科学，整合认知科学、AI、人因工程、组织行为和伦理学洞见。提出基于集体智能的框架，锚定于推理、记忆和注意等基础认知过程，理解和工程化有效人-AI团队。考察社会技术因素（团队组成、信任校准、共享心理模型、训练、任务结...
 - **[Leadership as a Governance Capability in AIEnabled Organizations: A Conceptual Framework for Human–AI Complementarity and SocioEconomic Outcomes](https://www.ijisrt.com/assets/upload/files/IJISRT26MAR272.pdf)** [SEMANTIC_SCHOLAR] — 5/10
