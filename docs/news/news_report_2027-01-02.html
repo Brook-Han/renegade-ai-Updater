@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Radar · 2027-01-02 | Renegade AI</title>
+  <meta name="description" content="AI 资讯监控报告 · 6 高价值案例">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+
+/* ── DESIGN TOKENS (v5.4 · Readability & Visual Optimized) ── */
+:root {
+  --bg:           #0c0c18;
+  --bg2:          #10101e;
+  --surface:      #12121e;
+  --card:         #1a1a2e;
+  --border:       #282840;
+  --border-bright:#3a3a5a;
+  --text:         #e2e2f0;
+  --text-muted:   #a8a8d0;
+  --text-faint:   #55557a;
+  --accent:       #ff5c45;
+  --accent-dim:   rgba(255,92,69,0.12);
+  --accent-glow:  rgba(255,92,69,0.06);
+  --accent2:      #d4af5c;
+  --accent2-dim:  rgba(212,175,92,0.10);
+  --accent3:      #5ba3e6;
+  --accent3-dim:  rgba(91,163,230,0.12);
+  --white:        #f4f4fc;
+  --mono:         'Space Mono', monospace;
+  --serif:        'Crimson Pro', Georgia, serif;
+  --display:      'Bebas Neue', sans-serif;
+  --ease:         cubic-bezier(0.4,0,0.2,1);
+}
+:root.light {
+  --bg:#f0f2f8; --bg2:#fafbff; --surface:#e8eaf2; --card:#ffffff;
+  --border:#d4d7e4; --border-bright:#b8bcd0;
+  --text:#1a1a2e; --text-muted:#4c4c6a; --text-faint:#8888a0;
+  --accent:#d94934; --accent-dim:rgba(217,73,52,0.08); --accent-glow:rgba(217,73,52,0.04);
+  --accent2:#a67c28; --accent2-dim:rgba(166,124,40,0.08);
+  --accent3:#356ba8; --accent3-dim:rgba(53,107,168,0.08);
+  --white:#1a1a2e;
+}
+
+/* ── RESET & TYPOGRAPHY ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--serif);background:var(--bg);color:var(--text);
+  font-size:1rem;line-height:1.8;-webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;overflow-x:hidden;
+  transition:background .3s,color .3s;
+  text-rendering:optimizeLegibility;
+  font-feature-settings:"kern" 1,"liga" 1,"palt" 1;
+}
+::selection{background:var(--accent);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.2)}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--border-bright);border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:var(--accent)}
+
+/* ── ACCESSIBILITY ── */
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px;z-index:10}
+:focus:not(:focus-visible){outline:none}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important;scroll-behavior:auto!important;
+  }
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;width:100%;z-index:200;
+  background:rgba(12,12,24,.88);backdrop-filter:blur(32px) saturate(1.2);
+  -webkit-backdrop-filter:blur(32px) saturate(1.2);
+  border-bottom:1px solid var(--border);
+  height:56px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 32px;font-family:var(--mono);transition:background .3s,border-color .3s;
+}
+.light nav{background:rgba(240,242,248,.88)}
+.nav-brand{
+  font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:3px;
+  text-transform:uppercase;text-decoration:none;
+  position:relative;transition:opacity .2s;
+}
+.nav-brand:hover{opacity:.85}
+.nav-right{display:flex;gap:8px;align-items:center}
+.nav-pill{
+  background:none;border:1px solid var(--border);color:var(--text-muted);
+  font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:2px;
+  padding:5px 14px;cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center;transition:all .25s var(--ease);
+}
+.nav-pill:hover,.nav-pill.active{border-color:var(--accent);color:var(--accent);background:var(--accent-dim)}
+.theme-btn{
+  background:none;border:1px solid var(--border);color:var(--text-muted);
+  width:36px;height:36px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font-size:.9rem;transition:all .25s var(--ease);
+}
+.theme-btn:hover,.theme-btn:focus-visible{border-color:var(--accent);color:var(--accent);background:var(--accent-dim);transform:rotate(180deg)}
+
+/* ── MAIN CONTENT ── */
+.main{max-width:960px;margin:0 auto;padding:80px 32px 60px}
+.back-link{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:2px;
+  color:var(--text-muted);text-decoration:none;text-transform:uppercase;
+  border:1px solid var(--border);padding:6px 14px;display:inline-block;margin-bottom:16px;
+}
+.back-link:hover{border-color:var(--accent);color:var(--accent)}
+.page-eyebrow{
+  font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:4px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:12px;
+}
+.page-title{
+  font-family:var(--display);font-size:clamp(2.5rem,5vw,4.5rem);
+  letter-spacing:2px;color:var(--white);line-height:1;margin-bottom:8px;
+}
+.page-sub{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:2px;
+  color:var(--text-muted);text-transform:uppercase;margin-bottom:32px;
+}
+.stats-row{
+  display:flex;gap:24px;margin-bottom:24px;
+  font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-muted);flex-wrap:wrap;
+}
+.stats-row span{color:var(--accent);font-weight:700}
+
+/* ── URGENT BOX ── */
+.urgent-box{
+  background:var(--accent-dim);border:1px solid var(--accent);
+  padding:20px 24px;margin-bottom:32px;border-left:4px solid var(--accent);
+}
+.urgent-title{
+  font-family:var(--mono);font-size:.72rem;font-weight:700;
+  letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:12px;
+}
+.urgent-item{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;margin-bottom:8px;
+  padding-left:16px;border-left:2px solid var(--border);color:var(--text-muted);
+}
+.urgent-item strong{color:var(--white)}
+.urgent-type-tag{
+  font-family:var(--mono);font-size:.65rem;font-weight:700;letter-spacing:1px;
+  color:var(--accent);background:var(--bg);padding:2px 6px;margin-left:6px;text-transform:uppercase;
+}
+
+/* ── CARDS ── */
+.card{
+  background:var(--card);border:1px solid var(--border);padding:28px;margin-bottom:16px;
+  transition:border-color .2s,background .2s,box-shadow .2s;
+  box-shadow:0 4px 24px rgba(0,0,0,.15),inset 0 1px 0 rgba(255,255,255,.02);
+}
+.card:hover{border-color:var(--accent)}
+.card-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;gap:16px}
+.card-title{
+  font-family:var(--display);font-size:1.4rem;letter-spacing:.5px;
+  color:var(--white);line-height:1.3;flex:1;
+}
+.card-score{
+  font-family:var(--display);font-size:2.2rem;color:var(--accent);
+  line-height:1;white-space:nowrap;text-align:right;flex-shrink:0;
+}
+.card-score span{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-faint);display:block;letter-spacing:1px;margin-top:4px;
+}
+.card-badge{
+  display:inline-block;padding:3px 8px;font-family:var(--mono);
+  font-size:.65rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  background:var(--accent3-dim);color:var(--accent3);border:1px solid var(--accent3);margin-left:8px;
+}
+.card-badge.high{background:var(--accent-dim);color:var(--accent);border-color:var(--accent)}
+.card-meta{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-faint);letter-spacing:.5px;margin-bottom:16px;
+  display:flex;gap:16px;flex-wrap:wrap;align-items:center;
+}
+.card-meta a{color:var(--accent2);text-decoration:none}
+.card-meta a:hover{text-decoration:underline}
+.card-body{font-size:.95rem;color:var(--text-muted);line-height:1.8;margin-bottom:16px}
+.card-implications{
+  font-family:var(--mono);font-size:.75rem;font-weight:500;
+  color:var(--accent2);padding:12px 16px;background:rgba(212,175,92,.05);
+  border-left:3px solid var(--accent2);letter-spacing:.3px;margin-bottom:16px;line-height:1.7;
+}
+.card-footer{
+  display:flex;gap:12px;flex-wrap:wrap;font-family:var(--mono);
+  font-size:.72rem;font-weight:500;color:var(--text-faint);letter-spacing:.5px;
+  padding-top:12px;border-top:1px dashed var(--border);
+}
+.card-footer .tag{padding:3px 8px;background:var(--surface);border-radius:2px;color:var(--text-muted)}
+
+/* ── MEDIUM LIST ── */
+.medium-section{
+  background:var(--card);border:1px solid var(--border);padding:24px 28px;margin-top:24px;
+}
+.med-title{
+  font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent2);text-transform:uppercase;margin-bottom:14px;
+}
+.med-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.med-list li{
+  font-size:.9rem;color:var(--text-muted);line-height:1.6;
+  padding-left:14px;border-left:2px solid var(--border);
+}
+.med-list li a{
+  color:var(--text);text-decoration:none;border-bottom:1px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.med-list li a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.med-meta{
+  font-family:var(--mono);font-size:.65rem;color:var(--text-faint);
+  letter-spacing:.5px;display:block;margin-top:3px;
+}
+
+/* ── MEDIUM TIER CARDS（中相关卡片：降调呈现，不抢高价值层级）── */
+.card-grid{
+  --card-min:min(100%,400px);
+  display:flex;flex-wrap:wrap;gap:16px;
+}
+.card-grid > *{flex:1 1 var(--card-min)}
+.card-grid .card{margin-bottom:0}
+.card.card-medium{
+  background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--accent3);
+  padding:20px 22px;box-shadow:none;
+}
+.card.card-medium:hover{border-color:var(--border-bright);border-left-color:var(--accent3)}
+.card.card-medium .card-title{font-size:1.12rem;line-height:1.35}
+.card.card-medium .card-score{font-size:1.6rem;color:var(--accent3)}
+.card.card-medium .card-body{font-size:.9rem;line-height:1.75;margin-bottom:12px}
+.card.card-medium .card-meta{margin-bottom:12px}
+.tier-chip{
+  display:inline-block;padding:2px 7px;font-family:var(--mono);
+  font-size:.6rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  background:var(--accent3-dim);color:var(--accent3);border:1px solid var(--accent3);
+}
+
+/* ── STATUS BAR ── */
+.status-bar{
+  position:fixed;bottom:0;width:100%;z-index:200;
+  background:var(--bg);border-top:1px solid var(--border);
+  padding:10px 32px;font-family:var(--mono);font-size:.72rem;font-weight:500;
+  color:var(--text-faint);letter-spacing:2px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.status-dot{
+  display:inline-block;width:6px;height:6px;
+  background:var(--accent);border-radius:50%;margin-right:8px;animation:pulse 2s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.7)}}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  .nav-pill,.theme-btn,.back-link{
+    min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;
+  }
+}
+@media(max-width:600px){
+  .main{padding:70px 16px 60px}
+  .page-title{font-size:2.2rem}
+  .stats-row{flex-direction:row;gap:16px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+}
+  
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="https://brook-han.github.io/Renegade-AI/" class="nav-brand">RENEGADE AI v5.4</a>
+    <div class="nav-right">
+      <a href="../index.html" class="nav-pill">HOME</a>
+      <a href="index.html" class="nav-pill active">NEWS</a>
+      <a href="../academic/" class="nav-pill">PAPERS</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="page-eyebrow">§ News Radar</div>
+    <h1 class="page-title">DAILY INTELLIGENCE</h1>
+    <p class="page-sub">2027-01-02 · Model: nvidia/nemotron-3-ultra-550b-a55b + deepseek-ai/deepseek-v4-flash + moonshotai/kimi-k2.6</p>
+    
+    <div class="stats-row">
+      <div>📊 总条目: <span>16</span></div>
+      <div>🔴 高价值: <span>6</span></div>
+      <div>🟡 中相关: <span>9</span></div>
+    </div>
+    
+    
+    
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响</h2>
+        <div class="card-score">9.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>Redwood Research：Blog（RSS） · 2026-12-30</span>
+        <span>·</span>
+        <a href="https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Ch5 算法秘密与算力管制
+      </div>
+      <div class="card-body">Redwood Research 三名研究者（James Lucassen、Buck Shlegeris、Robbie Thompson）于 12 月 29 日发布分析，讨论模型权重不外泄时，代码、数据管线与研究洞察等「非权重 IP」泄露对追赶的影响。估计当前多数前沿训练约 3e26 FLOPs、中国开发者合计算力约为最强美国开发者的 40%；高严重度「完整网络访问」下约 4 个月追平且几乎无稳态滞后，仅口头泄露下额外增加约 3 个月追赶时间与约 1 个月稳态滞后，拼接多家 IP 可带来 1–3 个月进展。作者称分析高度推测，并假设中国会整合算力与优先前沿训练，而这两点当前均不成立。</div>
+      <div class="card-implications">直接挑战「算力管制与权重封存足以维持持久能力领先」的论断，并加固 12-20 Anthropic 关于算法「计算乘数」比芯片更易扩散的判断：IP 一旦泄露，40% 算力劣势只对应数月追赶而非结构性壁垒；同时把「生态场景 vs 饲养员场景」扩展到国家安全层面——实验室自定网络安全等级（Google DeepMind 自称 SL2+）成为事实上的能力守门。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>Latent Space · 2027-01-01</span>
+        <span>·</span>
+        <a href="https://latent.space/p/ainews-grok-5/" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Ch12 递归自我改进与生态/饲养员场景
+      </div>
+      <div class="card-body">Latent Space 12 月 31 日 AINews 报道，Grok 5 在 FrontierRSI v1.2 的 24 项 AI 研究任务中得 83.44/150 居首，高于 GPT-6.3 Astra 80.41、Claude Opus 5.6 63.45 与 Gemini 4 Neon 53.76；Grok 在占 9 项的 GPU kernels 上领先 Astra 36 分。标题追问剔除 Claude 拒绝的 4 项任务后是否仍第一；正文称 Anthropic 将阻止新 Opus 用于预训练研究，但未列任务名，也未给重算结果。</div>
+      <div class="card-implications">加固「生态场景 vs 饲养员场景」与「管制文本/资本守门」：实验室以屏蔽预训练研究自行划定 RSI 边界，竞争实验室则把「不受限」变成发布卖点，使研究许可差异转化为可测能力差距；但 Astra 赢下 3/4 类别说明差距并非全面，也挑战「算力单因素决定能力领先」的简化说法。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>Latent Space · 2026-12-31</span>
+        <span>·</span>
+        <a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Ch4 开放权重与算力接入
+      </div>
+      <div class="card-body">Latent Space 12 月 30 日 AINews 报道，阿里发布 Qwen Image 3.5 与 Qwen-Audio-4-TTS：前者被 Artificial Analysis 列为图像模型第 3（仅次于 OAI 与 MAI），Arena 图像编辑并列第 3（1481 分）；后者被称 AA 全球第 1 TTS，英语 Speech Arena 两项第 1、普通话第 3。但文章强调团队「不再默认发布开放权重」，且未发布训练细节；Image 3.5 通过 QwenCloud 与 fal 提供，Audio 4 的 API 目前仅限 Aliyun，具体许可证名称源摘要未提供。</div>
+      <div class="card-implications">加固「开放与计量主权」中开放权重撤退与资本守门：长期以开放权重建立生态的实验室在达到前沿排名后转向默认闭源且不公开训练细节，把能力接入收拢到自家云与指定平台，构成从「开放供给」到「计量接入」的实证迁移；也加固「算法秘密不可召回」——训练细节不公开使追赶只能靠复现而非沿用。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>Latent Space · 2026-12-29</span>
+        <span>·</span>
+        <a href="https://latent.space/p/ainews-declaude/" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Ch7 实验室遥测与生态场景
+      </div>
+      <div class="card-body">Latent Space 12 月 28 日 AINews 报道「#DeClaude」开发者抵制：Claude Desktop 对少于 10% 的 Free/Pro/Max/Ultra 桌面账户运行 Umber Finch 反欺诈设备指纹测试，离线测试称发起 153 次系统查询、生成 136 字段报告；Anthropic 确认已关闭并删除数据，称旨在抓账号农场与转售商。Gergely Orosz 卸载 Claude Desktop，Time to DeClaude 登顶 Hacker News（797 分）；同期 $ANT 市值 2.06 万亿美元。</div>
+      <div class="card-implications">加固「实验室遥测」与「生态场景 vs 饲养员场景」：实验室为反滥用在本地客户端部署隐蔽遥测，把用户也纳入可观测对象；开发者情绪与市值背离（$ANT 涨约 50%）同时为「生态内反馈信号异化」提供案例——用户抵制并未立即反映到资本估值上。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作</h2>
+        <div class="card-score">8.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>xAI：News（网页） · 2026-12-31</span>
+        <span>·</span>
+        <a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Ch4 算力接入与定价
+      </div>
+      <div class="card-body">SpaceX Super Intelligence 于 12 月 31 日发布 Grok 5 beta，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。Grok 5 为 1.8 万亿参数 looped transformer，训练 100 万亿 token，在 220,000 块 NVIDIA GPU 上训练 11 天，机架中位功率达额定 136 千瓦的 86%。官方给出 FrontierRSI v1.2 得分 83.44/150 与生物、网络、越狱安全评测；定价每百万输入 2 美元、输出 6 美元，beta 半价，完整 model card 尚未发布。</div>
+      <div class="card-implications">加固「算力接入与资本守门」：22 万块 GPU、11 天完成 1.8T 模型训练与机架 86% 额定功率，量化展示前沿算力门槛；同时以 beta 半价、更高限额、长上下文 3 倍加价把计量定价变成竞争工具。官方 FrontierRSI 与安全评测表为 RSI 与能力边界讨论提供了可核查数据点。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title">腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa</h2>
+        <div class="card-score">7.0<span>/10</span></div>
+      </div>
+      <div class="card-meta">
+        <span>公众号：腾讯混元 · 2026-12-28</span>
+        <span>·</span>
+        <a href="https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg" target="_blank" rel="noopener">↗ 原文</a>
+        <span>·</span>
+        📍 Ch12 递归自我改进与生态/饲养员场景
+      </div>
+      <div class="card-body">腾讯混元 12 月 28 日发布技术博客，提出 Hypa 物理智能体框架：复用 Claude Code、Codex 脚手架，以五个极简接口连接物理世界并隐藏仿真器特权信息；基于 Hy4 Base 混合 300k 通用 Agentic 与 100k RUA 轨迹训练出 Hy4-Hypa。RoboDojo 与 RoboTwin 2.0 C2R 平均成功率由 34.0% 升至 64.7%，单任务成本由 1.28 降至 0.52 美元；零样本 RoboCasa365 由 23% 升至 46%。文末称 hyra 的 RSI 进展会加速 Hypa 迭代。</div>
+      <div class="card-implications">加固「生态场景与 RSI」：数字 Coding Agent 的脚手架与仿真环境合成被直接迁移到物理世界，形成「Agent 搭建环境→环境 Scaling→反哺基座模型」的回路，作者也明确把 RSI 视为加速路径；同时为「解放与劳动」提供物理任务自动化的可量化成功率与成本基线。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version | 更新类型: new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    
+    <section class="medium-section">
+      <div class="med-title">🔶 中相关资讯 (9条)</div>
+      <div class="card-grid">
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Dutch Court Bans Meta Smart Glasses</h2>
+        <div class="card-score">7.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>Schneier on Security</span><span>·</span><a href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch5 管制文本与准入</span></div>
+      <div class="card-body">Bruce Schneier 于 2026 年 12 月 31 日在 Schneier on Security 转载并评论：荷兰一家法院以隐私为由禁止 Meta 智能眼镜在荷兰销售，并链接至 TheNextWeb 报道。Schneier 认为该决定合理，称当前这类眼镜「只是处于常开录制模式的智能手机」，并主张沿用既有法律而非另立新法；他还质疑欧盟罚款不足以约束大型科技公司。法院名称、判决日期、适用法条、禁令范围与罚款数额源摘要未提供，Meta 是否上诉亦未说明。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 case_study</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生</h2>
+        <div class="card-score">7.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>TechCrunch：AI（RSS）</span><span>·</span><a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch1 认知外包与判断迁移</span></div>
+      <div class="card-body">TechCrunch 于 2026 年 12 月 31 日转述《纽约时报》报道：OpenAI 今秋让 AI 智能体以「tensor geometry」方法证明黎曼假设，该方法源自 AI 在芯片逻辑电路问题上的工作，后用于代数问题与黎曼假设。Anthropic 研究员早三周已用 Claude 以另一路径宣布证明，双方就功劳归属有争执；同日斯坦福研究者 Alessandro Masullo 发布了被教授称为完全无 AI 参与的证明。牛津数论学家 James Maynard 称这些系统开始构建真实理论、数学看起来「完全陌生」，但顶级数学家尚未完全理解新方法。</div>
+      <div class="card-footer"><span class="tag">⏱ next_version</span><span class="tag">🔄 corroboration</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">SpaceX 发布 Grok 5，前 xAI 联合创始人同日推出开源 River-1-Base</h2>
+        <div class="card-score">6.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>Simon Willison 博客</span><span>·</span><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch4 开放权重与算力成本</span></div>
+      <div class="card-body">Simon Willison 于 12 月 31 日记录两项发布：SpaceX Super Intelligence 发布 Grok 5，称其为 1.8 万亿参数 looped transformer、用 100 万亿 token 训练、在 220,000 块 NVIDIA GPU 上训练 11 天；Artificial Analysis 给 60 分。同日，前 xAI 联合创始人 Igor Babuschkin 任 CEO 的 River 发布开放权重模型 River-1-Base：2.66T 参数（52.8B 激活、1M 上下文），4 人团队约 60 天完成，约 750 万美元。</div>
+      <div class="card-footer"><span class="tag">⏱ background</span><span class="tag">🔄 new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Physical AI’s big year came with warning signs of a possible</h2>
+        <div class="card-score">5.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>AI - Ars Technica</span><span>·</span><a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch6 解放与生存强制</span></div>
+      <div class="card-body">Ars Technica 于 2027 年 1 月 1 日发布《Physical AI’s big year came with warning signs of a possible slowdown》。源摘要仅称 Physical AI 值得关注的趋势正在重塑工作、战争与机器人供应链，标题称这一年同时出现可能放缓的警示信号。原文访问触发人机验证，源摘要未提供具体放缓指标、涉及企业、关键数据或已发生的后果，无法据此确认更多细节。</div>
+      <div class="card-footer"><span class="tag">⏱ background</span><span class="tag">🔄 corroboration</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">On the AI Cryptography “Crisis”</h2>
+        <div class="card-score">5.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>Schneier on Security</span><span>·</span><a href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch8 风险信号异化</span></div>
+      <div class="card-body">Bruce Schneier 于 2026 年 12 月 29 日撰文回应「AI 破解密码学危机」的担忧，称自己并不担心 AI 攻破现行密码系统：AI 会发现各类理论结果甚至部分实用结果，但传统软件安全状况要糟糕得多。他引用 Peter Gutmann 的文章回顾：2012 年近 12,000 个使用 DKIM 的域名中逾 4,000 个 RSA 密钥弱到可由个人攻破，涉及 Amazon、Apple、PayPal、Twitter 等；十四年后仍有近 2,500 家机构使用低于 1024 位的密钥、18 家将私钥公布在 DNS，但无证据显示有人攻击这些密钥，因为「它们没有保护值得攻击的东西」。</div>
+      <div class="card-footer"><span class="tag">⏱ background</span><span class="tag">🔄 corroboration</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2</h2>
+        <div class="card-score">5.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>X：Sand.ai (@SandAI_HQ)</span><span>·</span><a href="https://x.com/SandAI_HQ/status/2137579376325886436" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch4 开放权重与算力接入</span></div>
+      <div class="card-body">Sand.ai 宣布开源 482B 参数视频生成基座模型 MAGI-2，每 token 约 27B 激活，权重与推理代码已上架 GitHub 与 Hugging Face。模型支持 T2V、R2V 与带首帧控制的 I2V，可结合图像、视频和音频参考做原生音视频生成，采用 16 步采样且无需 CFG，支持 540p 与 720p 同步音视频，帧率为 25 或 12.5 fps。发布日期、许可证条款、训练算力和评测成绩源摘要未提供，无法核验「前沿」表述。</div>
+      <div class="card-footer"><span class="tag">⏱ background</span><span class="tag">🔄 new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">The Future of Computing Is a Conversation — Kwindla Hultman </h2>
+        <div class="card-score">4.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>Latent Space</span><span>·</span><a href="https://latent.space/p/dailygram/" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch3 实时交互与时间主权</span></div>
+      <div class="card-body">Latent Space 发布对 Deepgram 开源负责人、Daily 联合创始人 Kwindla Hultman Kramer 的访谈《The Future of Computing Is a Conversation》。源摘要给出一个会议礼宾场景：用户询问下一场该听哪场演讲，系统找到合适的场次并给出房间号；并以「你听了多久死气沉沉的空白」追问实时语音交互的延迟体验。摘要在此处截断，嘉宾关于技术架构、部署规模、成本或用户后果的具体论述源摘要未提供，无法据此判断更多事实。</div>
+      <div class="card-footer"><span class="tag">⏱ background</span><span class="tag">🔄 corroboration</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5</h2>
+        <div class="card-score">4.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>公众号：面壁智能（MiniCPM）</span><span>·</span><a href="https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch3 实时交互与时间主权</span></div>
+      <div class="card-body">面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上；源摘要称其刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。发布日期、许可证、评测榜单与具体分数、训练数据及已发生的应用后果源摘要未提供，无法进一步核验。</div>
+      <div class="card-footer"><span class="tag">⏱ background</span><span class="tag">🔄 corroboration</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+    <article class="card card-medium">
+      <div class="card-header">
+        <h2 class="card-title">Qwen Audio Agent 新增 Skydive 模式，语音助手可边听边操作电脑</h2>
+        <div class="card-score">4.0<span>/10</span></div>
+      </div>
+      <div class="card-meta"><span class="tier-chip">MED</span><span>公众号：阿里语音AI（通义实验室）</span><span>·</span><a href="https://mp.weixin.qq.com/s/uOBHepmjTfxmnNoQye8Q2A" target="_blank" rel="noopener">↗ 原文</a><span>·</span><span>📍 Ch3 实时交互与时间主权</span></div>
+      <div class="card-body">公众号「阿里语音AI（通义实验室）」称 Qwen Audio 团队为 Qwen Audio Agent 新增 Skydive 模式，基于开源模型让语音助手一边听用户说话一边操作电脑，语音交流与桌面操作可同时进行。源摘要未提供发布日期、模型版本、延迟指标、任务成功率、可用平台或已发生的使用后果，无法核验「边听边操作」的实际稳定性与适用边界。</div>
+      <div class="card-footer"><span class="tag">⏱ background</span><span class="tag">🔄 new_evidence</span><span class="tag">✅ 存清单不写</span></div>
+    </article>
+      </div>
+    </section>
+  </main>
+
+  <footer style="max-width:900px;margin:0 auto;padding:24px 32px 60px;border-top:1px solid var(--border);font-family:var(--mono);font-size:0.6rem;color:var(--text-muted);letter-spacing:1px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+    <span>Renegade AI v5.4 · Brooks Han</span>
+    <a href="https://brook-han.github.io/Renegade-AI/" target="_blank" rel="noopener" style="color:var(--text-muted);text-decoration:none;">GitHub ↗</a>
+  </footer>
+
+  <div class="status-bar">
+    <span><span class="status-dot"></span><span id="statusText">STATUS: [ RADAR_ACTIVE ]</span></span>
+    <span id="statusTime"></span>
+  </div>
+
+  <script>
+(function(){
+  const h=document.documentElement,b=document.getElementById('themeBtn');
+  const apply=t=>{h.classList.toggle('light',t==='light');localStorage.setItem('renegade-theme',t)};
+  apply(localStorage.getItem('renegade-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+  b.onclick=()=>apply(h.classList.contains('light')?'dark':'light');
+})();
+(function(){
+  const msgs=[
+    'STATUS: [ SIGNAL_EXTRACTED · NOISE_SUPPRESSED ]',
+    'STATUS: [ COGNITIVE_FRICTION_INDEX: ACTIVE ]',
+    'STATUS: [ NEWS_PIPELINE: NOMINAL ]',
+    'STATUS: [ DARK_FOREST_HYPOTHESIS: CHALLENGED ]',
+    'STATUS: [ TOKEN_TRAP_MONITOR: RUNNING ]',
+    'STATUS: [ BREEDER_SCENARIO_WATCH: ENABLED ]',
+    'STATUS: [ RENEGADE_SEED_STATUS: GERMINATING ]',
+  ];
+  let i=0;
+  const st=document.getElementById('statusText'),tm=document.getElementById('statusTime');
+  function tick(){
+    st.textContent=msgs[i%msgs.length];i++;
+    tm.textContent=new Date().toISOString().replace('T',' ').slice(0,19)+' UTC';
+  }
+  tick();setInterval(tick,5000);
+})();
+  </script>
+</body>
+</html>
